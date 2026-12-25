@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <MF.SettingsCategory>Clarão do disparo</MF.SettingsCategory>
-  <MF.ReloadPatch>Recarregar modificações</MF.ReloadPatch>
+	<MuzzleFlash.ModName>Clarão de cano</MuzzleFlash.ModName>
+	<MuzzleFlash.ModDescription>Adiciona efeitos visuais de clarão de cano às armas.</MuzzleFlash.ModDescription>
+	<MuzzleFlash.ReloadPatch>Recarregar patches</MuzzleFlash.ReloadPatch>
+	<MuzzleFlash.LoadingShaders>Carregando shaders</MuzzleFlash.LoadingShaders>
+	<MuzzleFlash.ReloadSafePatcher>Clarão de cano - Recarregar o Safe Patcher</MuzzleFlash.ReloadSafePatcher>
 </LanguageData>
