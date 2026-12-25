@@ -1,533 +1,287 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <!-- Geral -->
   <ABILITIES>Habilidades</ABILITIES>
-  <ACTIVATEPLACINGMODE>Ativar modo de posicionamento</ACTIVATEPLACINGMODE>
-  <ADD>Adicionar</ADD>
-  <ADD_GENE>Adicionar gene</ADD_GENE>
-  <ADD_HEDIFF>Condições de saúde</ADD_HEDIFF>
-  <ADD_THOUGHT>Criar memória</ADD_THOUGHT>
-  <ADD_TRAIT>Características</ADD_TRAIT>
+  <ADD_HEDIFF>Adicionar afecção</ADD_HEDIFF>
+  <ADD_THOUGHT>Adicionar pensamento</ADD_THOUGHT>
+  <ADD_TRAIT>Adicionar característica</ADD_TRAIT>
   <ADD_WEAPON>Adicionar arma</ADD_WEAPON>
-  <ADDICTIONCHANCEFACTOR>Fator de chance de dependência</ADDICTIONCHANCEFACTOR>
-  <ADDONS_INFO>Os valores de índice são específicos do peão. DrawSize e gênero ativo são específicos da raça. </ADDONS_INFO>
-  <ADDONS_INFO2> - alterações específicas da raça duram apenas uma sessão de jogo!</ADDONS_INFO2>
   <ADDSTAT>Adicionar atributo</ADDSTAT>
   <ALL>Todos</ALL>
-  <ALLCUSTOMSWILLBEDELEATED>Todos os textos personalizados serão excluídos, incluindo armas, roupas e itens personalizados. Tem certeza?</ALLCUSTOMSWILLBEDELEATED>
-  <ALLSLOTSWILLBECLEARED>Todos os espaços serão limpos. Tem certeza?</ALLSLOTSWILLBECLEARED>
-  <ALLSOUNDS>todos os sons</ALLSOUNDS>
-  <ALWAYS_SKIP>Não perguntar novamente</ALWAYS_SKIP>
-  <ANAESTHETIZE>Anestesiar</ANAESTHETIZE>
-  <ANIMAL>Animal</ANIMAL>
-  <ANIMALDENSITY>Densidade de animais</ANIMALDENSITY>
-  <APPARELLAYER>Camadas de vestuário</APPARELLAYER>
-  <APPARELTAGS>Tags de vestuário</APPARELTAGS>
-  <APPLYDAMAGETOEXPLOSIONCELLNEIGHBORS>Aplicar dano às células vizinhas da explosão</APPLYDAMAGETOEXPLOSIONCELLNEIGHBORS>
-  <APTITUDE>Aptidão de habilidade</APTITUDE>
-  <ARCHITECAPSULES>Cápsulas arquitetônicas</ARCHITECAPSULES>
-  <ATTENTION>ATENÇÃO</ATTENTION>
-  <AUFDERKARTE>No mapa</AUFDERKARTE>
-  <BACKUPCONTAINER>Contêiner interestelar</BACKUPCONTAINER>
-  <BEAMDAMAGEDEF>Definição de dano do raio </BEAMDAMAGEDEF>
-  <BEAMFULLWIDTHRANGE>Alcance de largura total do raio</BEAMFULLWIDTHRANGE>
-  <BEAMSTREUUNG>Dispersão do raio</BEAMSTREUUNG>
-  <BEAMTARGETGROUND>Alvo terrestre do raio</BEAMTARGETGROUND>
-  <BEARD>Barba</BEARD>
-  <BEARDTAGS>Tags de barba</BEARDTAGS>
-  <BIOAGE>Idade biológica</BIOAGE>
-  <BIOCODED> Biocodificado</BIOCODED>
-  <BIRTHDAY>Aniversário</BIRTHDAY>
-  <BLADELINKTRAITS>Características da arma vinculada à lâmina</BLADELINKTRAITS>
-  <BODYPARTGROUPS>Partes do corpo cobertas</BODYPARTGROUPS>
-  <BODYSIZEFACTOR>Fator de tamanho corporal</BODYSIZEFACTOR>
-  <BODYWIDTH>Largura do corpo</BODYWIDTH>
-  <BROW>Sobrancelha</BROW>
-  <BUILDINGPREREQUISITES>Pré-requisitos de construção</BUILDINGPREREQUISITES>
-  <BULLET_SPEED>Velocidade do projétil</BULLET_SPEED>
-  <BUY>Comprar</BUY>
-  <BUY_1>Comprar {0} por {1} de prata. Confirmar?</BUY_1>
-  <CANGENERATEINGENESET>Pode ser criado no conjunto genético</CANGENERATEINGENESET>
-  <CANTREMOVELAYER>A última camada de vestuário não pode ser removida. Pelo menos uma camada precisa permanecer.</CANTREMOVELAYER>
-  <CAPACITIES>Modificador de capacidade</CAPACITIES>
-  <CARAVANRIDEABLE>Montável em caravanas</CARAVANRIDEABLE>
-  <CAUSESNEED>Causa necessidade</CAUSESNEED>
-  <CHANGE_FACTION>Alterar facção</CHANGE_FACTION>
-  <CHANGERACE>Alterar raça</CHANGERACE>
-  <CHARACTER>Personagem</CHARACTER>
-  <CHOOSE_PAWN>Escolher peão</CHOOSE_PAWN>
-  <CHRONOAGE>Idade cronológica</CHRONOAGE>
-  <CLASSICMORTAR> (morteiro clássico)</CLASSICMORTAR>
-  <CLICKTOOPENLIST>Clique para abrir a lista</CLICKTOOPENLIST>
-  <CLONE_PAWN>clonar peão</CLONE_PAWN>
-  <CLOSE_FACIAL>Atualizar peão</CLOSE_FACIAL>
-  <COLONISTS>Colonistas</COLONISTS>
-  <COLONISTS_ONLY>Apenas colonistas</COLONISTS_ONLY>
-  <COLONYANIMALS>Animais da colônia</COLONYANIMALS>
-  <COLORA>Cor A</COLORA>
-  <COLORB>Cor B</COLORB>
-  <COMPLEXITY>Complexidade</COMPLEXITY>
-  <CONFIRM_RACE_CHANGE>Confirmar alteração de raça.</CONFIRM_RACE_CHANGE>
-  <CONSUMEFUELPERBURST>Combustível consumido por rajada</CONSUMEFUELPERBURST>
-  <CONSUMEFUELPERSHOT>Combustível consumido por disparo</CONSUMEFUELPERSHOT>
-  <COSTS>Custos de fabricação</COSTS>
-  <COSTSTUFFCOUNT>Custos de criação - quantidade de material: </COSTSTUFFCOUNT>
-  <COUNT>Quantidade: </COUNT>
+  <APPLY>Aplicar</APPLY>
+  <Apply>Aplicar</Apply>
+  <apply>aplicar</apply>
+  <ARMORY>Armaria</ARMORY>
+  <BUY_1>Comprar</BUY_1>
+  <Cancel>Cancelar</Cancel>
+  <CLEAR>Limpar</CLEAR>
+  <Clear>Limpar</Clear>
+  <clear>limpar</clear>
+  <CLOSE>Fechar</CLOSE>
+  <Close>Fechar</Close>
+  <COPY>Copiar</COPY>
+  <COPYTOCLIPBOARD>Copiar para a área de transferência</COPYTOCLIPBOARD>
+  <COPYPAWN>Copiar personagem</COPYPAWN>
+  <PASTE>Colar</PASTE>
   <CREATE>Criar</CREATE>
-  <CUSTOMEFFECTDESCRIPTIONS>Descrições de efeitos personalizados</CUSTOMEFFECTDESCRIPTIONS>
-  <DAMAGEAMOUNTBASE>Valor-base de dano</DAMAGEAMOUNTBASE>
-  <DAMAGEDEF>Definição de dano </DAMAGEDEF>
-  <DAMAGEFACTOR>Fator de dano</DAMAGEFACTOR>
-  <DAUER>Duração</DAUER>
-  <DAY>Dia</DAY>
-  <DAYS>Dias</DAYS>
-  <DELETE_CUSTOMS>Excluir personalizados</DELETE_CUSTOMS>
-  <DELETE_PAWN>remover peão</DELETE_PAWN>
-  <DELETE_SLOTS>Excluir espaços</DELETE_SLOTS>
-  <DESC_CASCET>Modelador humanoide da Zombrella Industries</DESC_CASCET>
-  <DESC_GRAVE>Modelador humanoide da Zombrella Industries</DESC_GRAVE>
+  <CREATEPAWN>Criar personagem</CREATEPAWN>
+  <DELETE>Excluir</DELETE>
   <DESTROY>Destruir</DESTROY>
-  <DISABLEDNEEDS>Necessidades desativadas</DISABLEDNEEDS>
-  <DISABLEDSKILLS>Habilidades desativadas</DISABLEDSKILLS>
-  <DISABLEDWORKTAGS>Tags de trabalho desativadas</DISABLEDWORKTAGS>
-  <DISLIKESSUNLIGHT>Não gosta de luz solar</DISLIKESSUNLIGHT>
-  <DISPLAYODERINCATEGORY>Ordem na categoria</DISPLAYODERINCATEGORY>
-  <DONTMINDRAWFOOD>Não se importa com comida crua</DONTMINDRAWFOOD>
-  <DRAWSIZE>Tamanho de desenho: </DRAWSIZE>
-  <DROP>Local de pouso da cápsula para </DROP>
-  <ENDOGENECATEGORY>Categoria endógena</ENDOGENECATEGORY>
-  <ENSLAVE>Escravizar</ENSLAVE>
-  <ENTER_ZOMBGRELLA>Entrar na Zombgrella</ENTER_ZOMBGRELLA>
-  <ENTROPY>Entropia</ENTROPY>
-  <EQUIPSTATS>Atributos ao equipar</EQUIPSTATS>
-  <EXCLUSIONTAGS>Tags de exclusão</EXCLUSIONTAGS>
-  <EXPL_RADIUS>Raio da explosão</EXPL_RADIUS>
-  <EXPLOSIONDELAY>Atraso da explosão</EXPLOSIONDELAY>
-  <EXPLOSIONEFFECT>Efeito da explosão </EXPLOSIONEFFECT>
   <EXPORT>Exportar</EXPORT>
-  <EXPORT_SLOTS>Exporta peões para um arquivo na área de trabalho</EXPORT_SLOTS>
-  <EXTRAS>Miscelânea</EXTRAS>
-  <EYECOLOR>Cor dos olhos</EYECOLOR>
-  <EYESIZEFACTOR>Fator de tamanho dos olhos</EYESIZEFACTOR>
-  <FACETATTOO>Tatuagem facial: </FACETATTOO>
-  <FACIAL>Rosto</FACIAL>
-  <FILTERCATEGORY>Filtrar categoria </FILTERCATEGORY>
-  <FILTERTYPE>Filtrar tipo </FILTERTYPE>
-  <FIND_PAWN>Encontrar peão</FIND_PAWN>
-  <FLYOVERHEAD>Projétil sobrevoa obstáculos</FLYOVERHEAD>
-  <FOCUS>Foco</FOCUS>
-  <FOODMAXFACTOR>Fator máximo de comida</FOODMAXFACTOR>
-  <FORCEDHEADTYPES>Tipos de cabeça forçados</FORCEDHEADTYPES>
-  <FORCEDTRAITS>Características forçadas</FORCEDTRAITS>
-  <FORDIFFICULTY> para dificuldade</FORDIFFICULTY>
-  <FORM>Forma</FORM>
-  <FRISUR>Estilo</FRISUR>
-  <FULLHEAL>Curar completamente</FULLHEAL>
-  <FULLNEEDS>Maximizar</FULLNEEDS>
-  <FULLYPROTECTEDFROM>Proteção</FULLYPROTECTEDFROM>
-  <GASTYPE>Tipo de gás </GASTYPE>
-  <GENECATEGORY>Categoria genética</GENECATEGORY>
-  <GENERATE_PAWN>Gerar peão</GENERATE_PAWN>
-  <GENETICBODYTYPE>Tipo de corpo genético</GENETICBODYTYPE>
-  <GENETICS>Genética</GENETICS>
-  <GRAPHICS>Dados gráficos</GRAPHICS>
-  <GUNSTATS>Atributos de combate à distância</GUNSTATS>
-  <HA_INFO>Ajuste o controle deslizante para alterar os gráficos dos complementos. Alguns só podem ser vistos de determinados lados (lateral ou traseiro). Alguns complementos podem não ser alteráveis.</HA_INFO>
-  <HAIR>Cabelo</HAIR>
-  <HAIRCOLOR>Cabelo</HAIRCOLOR>
-  <HAIRCOLOROVERRIDE>Substituição da cor do cabelo</HAIRCOLOROVERRIDE>
-  <HAIRTAGS>Tags de cabelo</HAIRTAGS>
-  <HB_All>Todos</HB_All>
-  <HB_ALLADDICTIONS>Dependência ou droga</HB_ALLADDICTIONS>
-  <HB_ALLDISEASES>Doença ou condição</HB_ALLDISEASES>
-  <HB_ALLIMPLANTS>Implante</HB_ALLIMPLANTS>
-  <HB_ALLINJURIES>Ferimento</HB_ALLINJURIES>
-  <HB_ALLTIME>Baseado em tempo</HB_ALLTIME>
-  <HB_Arm>Braço</HB_Arm>
-  <HB_Brain>Cérebro</HB_Brain>
-  <HB_Clavicle>Clavícula</HB_Clavicle>
-  <HB_Ear>Orelha</HB_Ear>
-  <HB_Eye>Olho</HB_Eye>
-  <HB_Femur>Fêmur</HB_Femur>
-  <HB_Finger>Dedo da mão</HB_Finger>
-  <HB_Foot>Pé</HB_Foot>
-  <HB_Hand>Mão</HB_Hand>
-  <HB_Head>Cabeça</HB_Head>
-  <HB_Heart>Coração</HB_Heart>
-  <HB_Humerus>Úmero</HB_Humerus>
-  <HB_Jaw>Mandíbula</HB_Jaw>
-  <HB_Kidney>Rim</HB_Kidney>
-  <HB_Leg>Perna</HB_Leg>
-  <HB_Liver>Fígado</HB_Liver>
-  <HB_Lung>Pulmão</HB_Lung>
-  <HB_Neck>Pescoço</HB_Neck>
-  <HB_Nose>Nariz</HB_Nose>
-  <HB_Pelvis>Pelve</HB_Pelvis>
-  <HB_Radius>Rádio</HB_Radius>
-  <HB_Shoulder>Ombro</HB_Shoulder>
-  <HB_Skull>Crânio</HB_Skull>
-  <HB_Spine>Coluna</HB_Spine>
-  <HB_Sternum>Esterno</HB_Sternum>
-  <HB_Stomach>Estômago</HB_Stomach>
-  <HB_Tibia>Tíbia</HB_Tibia>
-  <HB_Toe>Dedo do pé</HB_Toe>
-  <HB_Torso>Tronco</HB_Torso>
-  <HB_Utility>Utilidade</HB_Utility>
-  <HB_UtilitySlot>Espaço de utilidade</HB_UtilitySlot>
-  <HB_WholeBody>Corpo inteiro</HB_WholeBody>
-  <HB_WITHLEVEL>Baseado em nível</HB_WITHLEVEL>
-  <HEAD_ADDONS>Complementos</HEAD_ADDONS>
-  <HEADSIZEFACTOR>Fator de tamanho da cabeça</HEADSIZEFACTOR>
-  <HEAL>Curar</HEAL>
-  <HEALTHSCALEFACTOR>Fator de escala de saúde</HEALTHSCALEFACTOR>
-  <HISTORYEVENTONDEATH>Evento histórico ao morrer</HISTORYEVENTONDEATH>
-  <HOUR>Hora</HOUR>
-  <HOURS>Horas</HOURS>
-  <HUMANOID>Humanoide</HUMANOID>
-  <HUNGERRATEFACTOR>Fator de taxa de fome</HUNGERRATEFACTOR>
-  <HURT>Ferir</HURT>
-  <ICONPATH>Caminho do ícone</ICONPATH>
-  <IMMUNETO>Imune a</IMMUNETO>
-  <IMMUNETOTOXGASEXPOSURE>Imune à exposição a gás tóxico</IMMUNETOTOXGASEXPOSURE>
+  <EXPORT_SLOTS>Exportar espaços</EXPORT_SLOTS>
   <IMPORT>Importar</IMPORT>
-  <IMPORT_SLOTS>Importa peões de um arquivo para os espaços</IMPORT_SLOTS>
-  <INFINITE>∞</INFINITE>
-  <INFO>Informações</INFO>
-  <INFOD_APPAREL>A roupa selecionada não pode ser tingida. Confirme para permitir que ela seja tingida temporariamente. Para tornar isso permanente, ative a opção correspondente nas configurações do mod e reinicie o jogo.</INFOD_APPAREL>
-  <INFOD_WEAPON>A arma selecionada não pode ser colorida. Confirme para permitir que ela seja colorida temporariamente.</INFOD_WEAPON>
-  <INFOT_MAKECOLORABLE>Tornar colorível?</INFOT_MAKECOLORABLE>
-  <INGESTIBLEMOD>Modificador de ingestão</INGESTIBLEMOD>
-  <INSPIRATIONS>Inspirações</INSPIRATIONS>
-  <INTERSTELLARLINK>Conexão interestelar</INTERSTELLARLINK>
-  <INTERSTELLARLINK_DESC>Alternar entre cápsula de fuga e conexão interestelar</INTERSTELLARLINK_DESC>
-  <IS>é</IS>
-  <ISEXPLOSIVEREADONLY>É explosivo (somente leitura)</ISEXPLOSIVEREADONLY>
-  <KAPSELCONTAINER>Contêiner de cápsula</KAPSELCONTAINER>
-  <LABELADJ>Adjetivo do rótulo</LABELADJ>
-  <LANDEDEFFECT>Efeito de pouso </LANDEDEFFECT>
-  <LAYER>Camada</LAYER>
-  <LID>Tampa</LID>
-  <LIFESTAGE>Estágio de vida</LIFESTAGE>
+  <IMPORT_SLOTS>Importar espaços</IMPORT_SLOTS>
   <LOAD>Carregar</LOAD>
-  <LOAD_DESC>Carregar o contêiner interestelar com todos os objetos presentes no mapa</LOAD_DESC>
-  <LOADSLOT>Carregar do espaço </LOADSLOT>
-  <LOADXENOTYPEKEEP>Carregar xenótipo\nMantenha [CTRL] pressionado para preservar os genes atuais</LOADXENOTYPEKEEP>
-  <LOVINMTBFACTOR>Fator de intervalo entre tentativas amorosas</LOVINMTBFACTOR>
-  <MAGAZIN>Tamanho do carregador</MAGAZIN>
-  <MAINBUTTON_DESCR>Iniciar o Editor de Personagens</MAINBUTTON_DESCR>
-  <MAP_NOTLOADED>O mapa não está carregado!</MAP_NOTLOADED>
-  <MARKETFACTOR>Fator de valor de mercado</MARKETFACTOR>
-  <MARKETVALUEFACTOR>Valor de mercado</MARKETVALUEFACTOR>
-  <MAX_RANDOM_BRIGHTNESS>Brilho máximo</MAX_RANDOM_BRIGHTNESS>
-  <MEDICATE>Medicar</MEDICATE>
-  <MELEE>Combate corpo a corpo</MELEE>
-  <MELEEDAMAGEFACTOR>Fator de dano corpo a corpo</MELEEDAMAGEFACTOR>
-  <MENTAL>Mental</MENTAL>
-  <MENTALBREAKCHANCEFACTOR>Fator de chance de colapso mental</MENTALBREAKCHANCEFACTOR>
-  <MENTALBREAKMTBDAYS>Intervalo de colapso mental</MENTALBREAKMTBDAYS>
-  <METABOLICEFFICIENCY>Eficiência metabólica</METABOLICEFFICIENCY>
-  <MIN>Mín.</MIN>
-  <MIN_RANDOM_BRIGHTNESS>Brilho mínimo</MIN_RANDOM_BRIGHTNESS>
-  <MODIFICATIONLOADED>modificação carregada</MODIFICATIONLOADED>
-  <MOUTH>Boca</MOUTH>
-  <NEEDS>Necessidades</NEEDS>
-  <NEVERGRAYHAIR>Nunca ficar grisalho</NEVERGRAYHAIR>
-  <NO_BLOCKING_SKILLS>sem bloqueio de habilidade</NO_BLOCKING_SKILLS>
-  <NOMEMORIES>Sem memórias</NOMEMORIES>
-  <NONE>Nenhum</NONE>
-  <NOT_COMPATIBLE_APPAREL>Vestuário incompatível</NOT_COMPATIBLE_APPAREL>
-  <NUMEXTRAHITCELLS>Número de células de acerto extras</NUMEXTRAHITCELLS>
-  <O_AUTOMOVEINCOMPATIBLE>Remover automaticamente vestuário incompatível</O_AUTOMOVEINCOMPATIBLE>
-  <O_AUTOSAVECOLORS>Salvar cores automaticamente</O_AUTOSAVECOLORS>
-  <O_CHAOSABILITY>Usar efeito visual no teletransporte</O_CHAOSABILITY>
-  <O_CHARACTEREDITORUI>Interface do Editor de Personagens</O_CHARACTEREDITORUI>
-  <O_COMPCOLORABLE>Tornar todo vestuário colorível</O_COMPCOLORABLE>
-  <O_COPYTOCLIPBOARD>copiar para a área de transferência</O_COPYTOCLIPBOARD>
-  <O_CREATENOINV>Criar sem inventário inicial</O_CREATENOINV>
-  <O_CREATENOWEAPON>Criar sem arma inicial</O_CREATENOWEAPON>
-  <O_CREATENUDE>Criar sem roupas</O_CREATENUDE>
-  <O_CREATERACESPECIFIC>Criar com roupas específicas da raça</O_CREATERACESPECIFIC>
-  <O_CUSTOMCOLOR>Cores salvas</O_CUSTOMCOLOR>
-  <O_DESC_AUTOMOVEINCOMPATIBLE>Ativo = roupas incompatíveis são movidas automaticamente para o inventário. Inativo = as roupas permanecem vestidas. Padrão = desativado</O_DESC_AUTOMOVEINCOMPATIBLE>
-  <O_DESC_AUTOSAVECOLORS>Ativado = as cores de todos os colonistas são salvas automaticamente ao salvar o jogo. Padrão = ativado</O_DESC_AUTOSAVECOLORS>
-  <O_DESC_CHAOSABILITY>Usar efeito visual no teletransporte</O_DESC_CHAOSABILITY>
-  <O_DESC_CHARACTEREDITORUI>Abre a interface</O_DESC_CHARACTEREDITORUI>
-  <O_DESC_COMPCOLORABLE>Ativo = permite colorir todo vestuário. Inativo = roupas estáticas não podem ser tingidas. A alteração só terá efeito após reiniciar o jogo. Padrão = inativo</O_DESC_COMPCOLORABLE>
-  <O_DESC_CREATENOINV>Ativado = o peão será criado com o inventário vazio. Padrão = desativado</O_DESC_CREATENOINV>
-  <O_DESC_CREATENOWEAPON>Ativado = o peão será criado sem arma inicial. Padrão = desativado</O_DESC_CREATENOWEAPON>
-  <O_DESC_CREATENUDE>Ativado = o peão será criado sem roupas. Padrão = desativado</O_DESC_CREATENUDE>
-  <O_DESC_CREATERACESPECIFIC>Ativado = o peão será criado com roupas específicas da raça. Padrão = ativado</O_DESC_CREATERACESPECIFIC>
-  <O_DESC_CUSTOMCOLOR>As cores de todos os colonistas são salvas aqui. Se não quiser mantê-las ou se houver muitas, o conteúdo deste campo pode ser apagado. Padrão = vazio</O_DESC_CUSTOMCOLOR>
-  <O_DESC_DISABLEOBJ>Ativado = mostra os objetos do editor no menu de arquitetura, em Diversos. Inativo = ocultos. Padrão = ativado</O_DESC_DISABLEOBJ>
-  <O_DESC_DOAPPARELCHECK>Ativado = verifica se faltam texturas nas roupas. Desativado = não verifica (pode causar erros). Padrão = ativado</O_DESC_DOAPPARELCHECK>
-  <O_DESC_EDITALLPAWNS>Ativado = qualquer peão no mapa pode ser alterado. Desativado = apenas o peão na cápsula pode ser alterado. Padrão = ativado</O_DESC_EDITALLPAWNS>
-  <O_DESC_EDITTABS>Ativado = exibe as abas do editor. Desativado = não desenha as abas. Padrão = ativado</O_DESC_EDITTABS>
-  <O_DESC_EXTENDEDCOLORS>Ativado = o valor máximo de cada canal de cor é 510 em vez de 255. Desativado = espaço de cor padrão, com 255 níveis por canal. Padrão = desativado</O_DESC_EXTENDEDCOLORS>
-  <O_DESC_FORCEIMAGE>Ativado = a imagem do peão é atualizada continuamente. Desativado = atualiza apenas quando houver alterações. Padrão = desativado</O_DESC_FORCEIMAGE>
-  <O_DESC_HDR>Ativo = ARGB, inativo = HDR. Padrão = ARGB</O_DESC_HDR>
-  <O_DESC_HOTKEYEDITOR>Tecla para abrir a interface</O_DESC_HOTKEYEDITOR>
-  <O_DESC_HOTKEYTELEPORT>Tecla para teletransportar peões rapidamente</O_DESC_HOTKEYTELEPORT>
-  <O_DESC_KEYCODE>Tecla de atalho</O_DESC_KEYCODE>
-  <O_DESC_MAPSIZE>Ativado = exibe configurações de tamanho do mapa, densidade de plantas e de animais. Desativado = ocultas. Padrão = desativado</O_DESC_MAPSIZE>
-  <O_DESC_MINI>Ativado = visualização minimalista. Padrão = desativado</O_DESC_MINI>
-  <O_DESC_MOREPAWNNAMES>Ativado = adiciona ao banco de nomes os nomes dos arquivos. Desativado = sem nomes adicionais. Padrão = ativado</O_DESC_MOREPAWNNAMES>
-  <O_DESC_NUMCAPSULE>Define quantos espaços de cápsula estarão disponíveis [1..100]. Padrão = 10</O_DESC_NUMCAPSULE>
-  <O_DESC_NUMSLOTS>Define a quantidade de espaços desejada [1..100]. Padrão = 90</O_DESC_NUMSLOTS>
-  <O_DESC_PAUSEGAME>Ativado = pausa o jogo ao abrir o editor. Desativado = o jogo continua. Padrão = ativado</O_DESC_PAUSEGAME>
-  <O_DESC_PAWNLIST>Ativado = exibe a lista de peões. Desativado = oculta a lista. Padrão = ativado</O_DESC_PAWNLIST>
-  <O_DESC_PAWNSLOT>Texto do peão salvo. Não altere se não souber o que está fazendo. Padrão = vazio</O_DESC_PAWNSLOT>
-  <O_DESC_RESOLUTION>Resolução da imagem do peão selecionado. Define a largura; a altura é calculada automaticamente. Padrão = 800</O_DESC_RESOLUTION>
-  <O_DESC_SAVEDARMORCHANGES>Alterações aplicadas após recarregar. Tenha cuidado ao editar este campo manualmente. Padrão = vazio</O_DESC_SAVEDARMORCHANGES>
-  <O_DESC_SAVEDGENECHANGES>Alterações aplicadas após recarregar. Tenha cuidado ao editar este campo manualmente. Padrão = vazio</O_DESC_SAVEDGENECHANGES>
-  <O_DESC_SAVEDITEMCHANGES>Alterações aplicadas após recarregar. Tenha cuidado ao editar este campo manualmente. Padrão = vazio</O_DESC_SAVEDITEMCHANGES>
-  <O_DESC_SAVEDLSCHANGES>Alterações aplicadas após recarregar. Tenha cuidado ao editar este campo manualmente. Padrão = vazio</O_DESC_SAVEDLSCHANGES>
-  <O_DESC_SAVEDWEAPONCHANGES>Alterações aplicadas após recarregar. Tenha cuidado ao editar este campo manualmente. Padrão = vazio</O_DESC_SAVEDWEAPONCHANGES>
-  <O_DESC_SHORTNAME>Ativado = exibe o nome abreviado no canto superior esquerdo. Desativado = exibe o nome completo. Padrão = ativado</O_DESC_SHORTNAME>
-  <O_DESC_SHOWBODYSIZEGENES>Quando desativado, os genes de tamanho corporal não serão usados no jogo. Padrão = ativado</O_DESC_SHOWBODYSIZEGENES>
-  <O_DESC_SHOWBUTTONINSTARTING>Exibe ou oculta o botão do editor na tela inicial. Padrão = ativado</O_DESC_SHOWBUTTONINSTARTING>
-  <O_DESC_SHOWDEADLOGO>Ativado = exibe um ícone de morte nos peões mortos. Desativado = sem ícone. Padrão = ativado</O_DESC_SHOWDEADLOGO>
-  <O_DESC_SHOWICONINSTARTING>Exibe ou oculta o ícone do editor na tela inicial. Padrão = ativado</O_DESC_SHOWICONINSTARTING>
-  <O_DESC_SHOWINMAINTABS>Ativado = permite abrir o Editor de Personagens pelas abas principais. Padrão = ativado</O_DESC_SHOWINMAINTABS>
-  <O_DESC_SHOWPAWNLIST>Mostra ou oculta a lista de peões. Padrão = ativado</O_DESC_SHOWPAWNLIST>
-  <O_DESC_SHOWWEAPON>Ativado = exibe armas na visualização padrão. Desativado = oculta armas. Padrão = desativado</O_DESC_SHOWWEAPON>
-  <O_DESC_SORTEDPAWNLIST>Ativado = ordena a lista de peões. Desativado = não ordena. Padrão = ativado</O_DESC_SORTEDPAWNLIST>
-  <O_DESC_STACKLIMIT>Quantidade máxima na pilha para o controle deslizante de itens [1..9999]</O_DESC_STACKLIMIT>
-  <O_DESC_STAYINCASCET>Ativado = o peão permanece na cápsula até alguém abri-la. Desativado = o peão sai automaticamente</O_DESC_STAYINCASCET>
-  <O_DESC_USEALTERNATIVEHEADFINDER>Ativado = usa um método alternativo para encontrar texturas de cabeça adequadas. Padrão = desativado</O_DESC_USEALTERNATIVEHEADFINDER>
-  <O_DESC_USEFIXEDSHADER>Ativo = usa um shader fixo para a cor da pele e evita alterações em cores personalizadas. Inativo = comportamento padrão, que usa outro shader para cores personalizadas em vez do shader padrão.</O_DESC_USEFIXEDSHADER>
-  <O_DESC_USERIMWORLDPAWNGENERATOR>Ativado = cria o peão com o gerador do RimWorld. Desativado = usa o gerador próprio. Padrão = ativado</O_DESC_USERIMWORLDPAWNGENERATOR>
-  <O_DISABLEOBJ>Objetos no menu de arquitetura</O_DISABLEOBJ>
-  <O_DOAPPARELCHECK>Verificação automática de vestuário</O_DOAPPARELCHECK>
-  <O_EDITALLPAWNS>Editar todos os peões</O_EDITALLPAWNS>
-  <O_EDITTABS>Exibir abas do editor</O_EDITTABS>
-  <O_EXTENDEDCOLORS>Espaço de cor expandido</O_EXTENDEDCOLORS>
-  <O_FORCEIMAGE>Atualização rápida da imagem</O_FORCEIMAGE>
-  <O_HDR>ARGB / HDR</O_HDR>
-  <O_HOTKEYEDITOR>Atalho da interface</O_HOTKEYEDITOR>
-  <O_HOTKEYTELEPORT>Atalho de teletransporte</O_HOTKEYTELEPORT>
-  <O_MAPSIZE>Configurações opcionais do mapa</O_MAPSIZE>
-  <O_MINI>Visualização compacta</O_MINI>
-  <O_MOREPAWNNAMES>Usar arquivos de nomes</O_MOREPAWNNAMES>
-  <O_NUMCAPSULE>Número de espaços de cápsula</O_NUMCAPSULE>
-  <O_NUMSLOTS>Número de espaços de peão</O_NUMSLOTS>
-  <O_PAUSEGAME>O editor pausa o jogo</O_PAUSEGAME>
-  <O_PAWNLIST>Exibir lista de peões</O_PAWNLIST>
-  <O_PAWNSLOT>Espaço de peão {0}</O_PAWNSLOT>
-  <O_RESOLUTION>Resolução</O_RESOLUTION>
-  <O_SAVEDARMORCHANGES>Vestuário salvo</O_SAVEDARMORCHANGES>
-  <O_SAVEDGENECHANGES>Genes salvos</O_SAVEDGENECHANGES>
-  <O_SAVEDITEMCHANGES>Itens salvos</O_SAVEDITEMCHANGES>
-  <O_SAVEDLSCHANGES>Tamanho corporal salvo</O_SAVEDLSCHANGES>
-  <O_SAVEDWEAPONCHANGES>Armas salvas</O_SAVEDWEAPONCHANGES>
-  <O_SETTODEFAULT>restaurar padrão</O_SETTODEFAULT>
-  <O_SHORTNAME>Exibir nome abreviado</O_SHORTNAME>
-  <O_SHOWBODYSIZEGENES>Usar genes de tamanho corporal</O_SHOWBODYSIZEGENES>
-  <O_SHOWBUTTONINSTARTING>Botão do editor na tela inicial</O_SHOWBUTTONINSTARTING>
-  <O_SHOWDEADLOGO>Exibir ícone de morte</O_SHOWDEADLOGO>
-  <O_SHOWICONINSTARTING>Ícone do editor na tela inicial</O_SHOWICONINSTARTING>
-  <O_SHOWINMAINTABS>Exibir nas abas principais</O_SHOWINMAINTABS>
-  <O_SHOWWEAPON>Exibir arma</O_SHOWWEAPON>
-  <O_STACKLIMIT>Limite da pilha</O_STACKLIMIT>
-  <O_STAYINCASCET>Permanecer na cápsula</O_STAYINCASCET>
-  <O_USEALTERNATIVEHEADFINDER>Usar lista alternativa de cabeças</O_USEALTERNATIVEHEADFINDER>
-  <O_USEFIXEDSHADER>Usar shader fixo</O_USEFIXEDSHADER>
-  <O_USERIMWORLDPAWNGENERATOR>Usar gerador de peões do RimWorld</O_USERIMWORLDPAWNGENERATOR>
-  <O_USESORTEDPAWNLIST>Usar lista de peões ordenada</O_USESORTEDPAWNLIST>
-  <OBJECT>Objeto</OBJECT>
-  <ONLYFORSHIELD>Este atributo funciona apenas para escudos</ONLYFORSHIELD>
-  <ONMAP>cinza - exibe peões no mapa\nbranco - exibe peões no mundo</ONMAP>
-  <OPTIONS> CONFIGURAÇÕES DO MOD</OPTIONS>
-  <OTHER>Outro</OTHER>
-  <OUTFITTAGS>Tags de traje padrão</OUTFITTAGS>
-  <OVERDOSECHANCEFACTOR>Fator de chance de overdose</OVERDOSECHANCEFACTOR>
-  <PAINLESS>sem dor</PAINLESS>
-  <PARTS>Na cápsula de resgate</PARTS>
-  <PARTSANIMAL>Na cápsula animal</PARTSANIMAL>
-  <PARTSONMAP>Espalhados</PARTSONMAP>
-  <PASSIONMODADD>Paixão + </PASSIONMODADD>
-  <PASSIONMODSUB>Paixão - </PASSIONMODSUB>
-  <PASSONDIRECTLY>Transmitir diretamente</PASSONDIRECTLY>
-  <PLACE_ITEM>posicionar</PLACE_ITEM>
-  <PLACE_PAWN>posicionar peão</PLACE_PAWN>
-  <PLANTDENSITY>Densidade de plantas</PLANTDENSITY>
-  <POSITIVE_ONLY>Apenas positivos</POSITIVE_ONLY>
-  <POSTEXPLOSIONSPAWNCHANCE>Chance de surgimento após explosão</POSTEXPLOSIONSPAWNCHANCE>
-  <POSTEXPLOSIONSPAWNTHING>Entidade surgida após explosão </POSTEXPLOSIONSPAWNTHING>
-  <POSTEXPLOSIONSPAWNTHINGCOUNT>Quantidade de entidades surgidas após explosão</POSTEXPLOSIONSPAWNTHINGCOUNT>
-  <PREEXPLOSIONSPAWNCHANCE>Chance de surgimento antes da explosão</PREEXPLOSIONSPAWNCHANCE>
-  <PREEXPLOSIONSPAWNTHING>Entidade surgida antes da explosão </PREEXPLOSIONSPAWNTHING>
-  <PREEXPLOSIONSPAWNTHINGCOUNT>Quantidade de entidades surgidas antes da explosão</PREEXPLOSIONSPAWNTHINGCOUNT>
-  <PREREQUISITE>Pré-requisito</PREREQUISITE>
-  <PREVENTPERMANENTWOUNDS>Evitar ferimentos permanentes</PREVENTPERMANENTWOUNDS>
-  <PREVIEW>Pré-visualização</PREVIEW>
-  <PRICE>$</PRICE>
-  <PRISONBREAKINTERVAL>Intervalo entre fugas da prisão</PRISONBREAKINTERVAL>
-  <PSYFOCUS>Foco psíquico</PSYFOCUS>
-  <PSYTALENTE>Talentos psíquicos</PSYTALENTE>
-  <QUADRUM>Quadrum</QUADRUM>
-  <QUALITY>Qualidade: </QUALITY>
-  <QUARTALS>Trimestres</QUARTALS>
-  <RACESPECIFICDRESS>Traje específico da raça</RACESPECIFICDRESS>
-  <RANDOMBRIGHTNESSFACTOR>Fator de brilho aleatório</RANDOMBRIGHTNESSFACTOR>
-  <RANDOMCHOSEN>Escolhido aleatoriamente</RANDOMCHOSEN>
-  <RANGED>À distância</RANGED>
-  <RECIPEPREREQUISITE>Pré-requisito de receita </RECIPEPREREQUISITE>
-  <RECRUIT>Recrutar</RECRUIT>
-  <REDRESS>Vestir</REDRESS>
-  <REEQUIP>Armar</REEQUIP>
-  <REINVENT>Carga</REINVENT>
-  <RELATION_INFO>Apenas relações explícitas podem ser editadas (como mãe, pai ou amante). Relações implícitas (como irmã, filho ou avó) serão geradas automaticamente.</RELATION_INFO>
-  <RELATIONS>Relações</RELATIONS>
-  <RELATIONSOF>Relações de </RELATIONSOF>
-  <RELATIONTO>Relação com:</RELATIONTO>
-  <RELOADTIME>Tempo de recarga CE</RELOADTIME>
-  <REMOVE_ADDONS>Remover complementos</REMOVE_ADDONS>
-  <REMOVE_HEDIFF>Remover condição</REMOVE_HEDIFF>
-  <REMOVEONREDRESS>Remover gene ao criar</REMOVEONREDRESS>
-  <REPRODUCTIVE>Reprodutivo</REPRODUCTIVE>
-  <REQUIRELINEOFSIGHT>Requer linha de visão</REQUIRELINEOFSIGHT>
-  <RESET>Restaurar padrão</RESET>
-  <RESETALL>Restaurar tudo ao padrão</RESETALL>
-  <RESOURCEDESC>Descrição do recurso</RESOURCEDESC>
-  <RESOURCEGIZMOTHRESHOLD>Limites do indicador de recurso</RESOURCEGIZMOTHRESHOLD>
-  <RESOURCELABEL>Rótulo do recurso</RESOURCELABEL>
-  <RESOURCELOSSPERDAY>Consumo de recurso por dia</RESOURCELOSSPERDAY>
-  <RESURRECT>Ressuscitar</RESURRECT>
-  <RETTUNGSKAPSEL>Cápsula de fuga</RETTUNGSKAPSEL>
-  <ROTATION>Rotação</ROTATION>
+  <LOADSLOT>Carregar espaço</LOADSLOT>
   <SAVE>Salvar</SAVE>
-  <SAVESLOT>Salvar no espaço </SAVESLOT>
-  <SELECT_BODYPART>Selecionar parte do corpo</SELECT_BODYPART>
-  <SELECT_COLOR>Selecionar cor</SELECT_COLOR>
-  <SELECT_PAWN>selecionar peão</SELECT_PAWN>
-  <SELECTIONWEIGHT>Fator de seleção</SELECTIONWEIGHT>
-  <SELECTIONWEIGHTDARKSKIN>Fator de seleção para pele escura</SELECTIONWEIGHTDARKSKIN>
-  <SETONCLICK> definido ao clicar</SETONCLICK>
-  <SETONMOUSEOVER> definido ao passar o mouse</SETONMOUSEOVER>
-  <SETROYALTITLE>Conceder título</SETROYALTITLE>
-  <SETTINGSSAVED>modificação salva</SETTINGSSAVED>
-  <SHOW_HIDDEN>Exibir ocultos</SHOW_HIDDEN>
-  <SHOW_IMPLICITE>Exibir relações implícitas</SHOW_IMPLICITE>
-  <SHOWCREATION>exibir botões de criação de peões e funções avançadas</SHOWCREATION>
-  <SILVER_NEAR>Quantidade de prata próxima ao local </SILVER_NEAR>
-  <SILVER_NEEDED>, necessária </SILVER_NEEDED>
-  <SKILLGAINS>Ganhos de habilidade</SKILLGAINS>
-  <SKIN>Pele: </SKIN>
-  <SKINCOLORBASE>Cor-base da pele</SKINCOLORBASE>
-  <SKINCOLOROVERRIDE>Substituição da cor da pele</SKINCOLOROVERRIDE>
-  <SKIP>Pular</SKIP>
-  <SOCIALFIGHTCHANCEFACTOR>Fator de chance de briga social</SOCIALFIGHTCHANCEFACTOR>
-  <SOUNDAIMING>Som de mira </SOUNDAIMING>
-  <SOUNDCALL>Som de chamado</SOUNDCALL>
-  <SOUNDCALLTIP>Clique para ouvir o som selecionado</SOUNDCALLTIP>
-  <SOUNDCAST>Som de conjuração </SOUNDCAST>
-  <SOUNDCASTBEAM>Som de conjuração do raio </SOUNDCASTBEAM>
-  <SOUNDCASTTAIL>Som final da conjuração </SOUNDCASTTAIL>
-  <SOUNDDEATH>Som de morte</SOUNDDEATH>
-  <SOUNDEXPLODE>Som de explosão </SOUNDEXPLODE>
-  <SOUNDIMPACT>Som de impacto </SOUNDIMPACT>
-  <SOUNDLANDING>Som de pouso </SOUNDLANDING>
-  <SOUNDWOUNDED>Som de ferimento</SOUNDWOUNDED>
-  <SPRAYING>Raio de dispersão</SPRAYING>
-  <START>INICIAR</START>
-  <STARTCONTAINER>Escaneamento do local da queda</STARTCONTAINER>
-  <STARTSATAGE>Gene é ativado nesta idade</STARTSATAGE>
-  <STARTTONEWWORLDS>Partir para novos mundos</STARTTONEWWORLDS>
-  <STAT>Atributo</STAT>
-  <STAT_FACTORS>Fator de atributo</STAT_FACTORS>
-  <STAT_OFFSETS>Deslocamento de atributo</STAT_OFFSETS>
-  <STATS>Atributos</STATS>
-  <STATTYPE>Tipo de atributo: </STATTYPE>
-  <STEALABLE>Roubável</STEALABLE>
-  <STERILIZE>Estéril</STERILIZE>
-  <STUFF>Material: </STUFF>
-  <STUFFPROPS>Categorias de material</STUFFPROPS>
-  <STYLE>Estilo: </STYLE>
-  <SUMME>Total</SUMME>
-  <SUPPRESSEDTRAITS>Características suprimidas</SUPPRESSEDTRAITS>
-  <SWAP_TO_PAWN>Alternar para peão</SWAP_TO_PAWN>
-  <TAGS>Tags</TAGS>
-  <TARGET_LOCATION>Terreno-alvo</TARGET_LOCATION>
-  <TARGETGROUND>Terreno-alvo</TARGETGROUND>
-  <TATTOO>Tatuagem: </TATTOO>
-  <TECHLEVEL>Nível tecnológico:</TECHLEVEL>
-  <TEILEIMSCHIFFSWRACK>Partes nos destroços da nave</TEILEIMSCHIFFSWRACK>
-  <TELEPORT>teletransportar</TELEPORT>
-  <TEXPATH>Caminho da textura: </TEXPATH>
-  <TH_MEMORY>Memória</TH_MEMORY>
-  <TH_SITUATIONAL>Situacional</TH_SITUATIONAL>
-  <TH_SOCIAL>Social</TH_SOCIAL>
-  <TH_UNSUPPORTED>Incompatível</TH_UNSUPPORTED>
-  <THOUGHTS>Pensamentos</THOUGHTS>
-  <TIERKAPSEL>Cápsula animal</TIERKAPSEL>
-  <TIP_ADD_APPAREL>adicionar/alterar vestuário</TIP_ADD_APPAREL>
-  <TIP_ADD_CUSTOMPAWN>adiciona um peão do tipo escolhido à lista atual\n[CTRL] posiciona no mapa\n[SHIFT] lança em uma cápsula\n[CAPS] clona</TIP_ADD_CUSTOMPAWN>
-  <TIP_ADD_EQUIP>adicionar/alterar equipamento</TIP_ADD_EQUIP>
-  <TIP_ADD_ITEM>adicionar/alterar itens</TIP_ADD_ITEM>
-  <TIP_ADD_PAWN>adiciona um peão aleatório à lista atual\n[CTRL] posiciona no mapa\n[SHIFT] lança em uma cápsula\n[CAPS] clona</TIP_ADD_PAWN>
-  <TIP_BUILDINGCOSTS>Dica: alguns custos de construção só são atualizados ao reiniciar</TIP_BUILDINGCOSTS>
-  <TIP_CHANGE_NAME>nome aleatório específico da raça</TIP_CHANGE_NAME>
-  <TIP_CHANGE_NAME_ALL>nome totalmente aleatório</TIP_CHANGE_NAME_ALL>
-  <TIP_CLONE>Clonar peão selecionado\n[CTRL] posiciona o clone no mapa\n[SHIFT] lança o clone em uma cápsula\n[CAPS] clona novamente</TIP_CLONE>
-  <TIP_DELETE_PAWN>eliminar peão selecionado</TIP_DELETE_PAWN>
-  <TIP_DESTROYDROP>\n[ALT] para destruir</TIP_DESTROYDROP>
-  <TIP_DLG_RANDOM_COLOR>cor aleatória\n[CTRL] usa cores com alfa</TIP_DLG_RANDOM_COLOR>
-  <TIP_DLG_RANDOMIZE_HAIRANDCOLOR>cabelo e cor aleatórios\n[CTRL] usa cores com alfa</TIP_DLG_RANDOMIZE_HAIRANDCOLOR>
-  <TIP_HEAL>[ALT] cura apenas ferimentos não permanentes e restaura pernas</TIP_HEAL>
-  <TIP_HURT>[ALT] causa ferimentos graves ou permanentes</TIP_HURT>
-  <TIP_LOAD_PAWN_FROM_SLOT>carregar peão do espaço\n[CAPS] para clonar</TIP_LOAD_PAWN_FROM_SLOT>
-  <TIP_QUICKHEAL>ressuscitar e curar completamente\n[ALT] cura, [SHIFT] coloca em uma tenda\n[CTRL] anestesia, [CAPS] fere</TIP_QUICKHEAL>
-  <TIP_RANDOM_APPAREL>vestuário aleatório\n[ALT] cores originais\n[SHIFT] cores aleatórias\n[CTRL] cores aleatórias com alfa</TIP_RANDOM_APPAREL>
-  <TIP_RANDOM_BEARD>barba aleatória</TIP_RANDOM_BEARD>
-  <TIP_RANDOM_BODY>corpo aleatório</TIP_RANDOM_BODY>
-  <TIP_RANDOM_BODYTATTOO>tatuagem corporal aleatória</TIP_RANDOM_BODYTATTOO>
-  <TIP_RANDOM_FACETATTOO>tatuagem facial aleatória</TIP_RANDOM_FACETATTOO>
-  <TIP_RANDOM_HAIR>cabelo aleatório\n[ALT] + cor de cabelo aleatória\n[CTRL] + cor de cabelo aleatória com alfa</TIP_RANDOM_HAIR>
-  <TIP_RANDOM_HAIRCOLOR>cor de cabelo aleatória\n[ALT] cor A aleatória\n[SHIFT] cor B aleatória\n[CTRL] usa cores com alfa</TIP_RANDOM_HAIRCOLOR>
-  <TIP_RANDOM_HEAD>cabeça aleatória</TIP_RANDOM_HEAD>
-  <TIP_RANDOM_SKINCOLOR>cor de pele aleatória\n[ALT] cor A da pele\n[SHIFT] cor B da pele\n[CTRL] usa cores com alfa</TIP_RANDOM_SKINCOLOR>
-  <TIP_RANDOMIZE_BIO>mantém o peão e aleatoriza biografia (nome, habilidades, características e história)</TIP_RANDOMIZE_BIO>
-  <TIP_RANDOMIZE_BODYPARTS>mantém o peão e aleatoriza gênero, cabeça, corpo, cabelo, pele, barba e tatuagem\n[ALT] feminino\n[CAPS] masculino</TIP_RANDOMIZE_BODYPARTS>
-  <TIP_RANDOMIZE_EQUIP>mantém o peão e aleatoriza vestuário e arma\n[ALT] apenas vestuário\n[SHIFT] apenas arma\n[CTRL] cores com alfa</TIP_RANDOMIZE_EQUIP>
-  <TIP_RANDOMIZE_PAWN>substitui o peão por outro aleatório</TIP_RANDOMIZE_PAWN>
-  <TIP_RANDOMIZE_PAWNKEEPRACE>substitui o peão por outro aleatório da mesma raça\n[ALT] feminino\n[CAPS] masculino</TIP_RANDOMIZE_PAWNKEEPRACE>
-  <TIP_REDRESS>veste o peão e substitui todo o vestuário</TIP_REDRESS>
-  <TIP_REEQUIP>arma o peão e substitui as armas antigas</TIP_REEQUIP>
-  <TIP_REINVENT>prepara o peão e troca os itens do inventário</TIP_REINVENT>
-  <TIP_REMOVE_PAWN>alternar botão de remoção\n[ALT] remove peões do mapa. Clique com o botão direito para cancelar</TIP_REMOVE_PAWN>
-  <TIP_SAVE_PAWN_TO_SLOT>salvar peão no espaço\n[CTRL] exclui o espaço selecionado</TIP_SAVE_PAWN_TO_SLOT>
-  <TIP_TELEPORT>Teletransportar peão selecionado\n[CTRL] teletransporta qualquer peão</TIP_TELEPORT>
-  <TIP_TODEFAULTS>restaura todas as configurações padrão, exceto os espaços de peão</TIP_TODEFAULTS>
-  <TIP_TOGGLECATEGORIES>Alternar todas as categorias e as categorias funcionais</TIP_TOGGLECATEGORIES>
-  <TIP_UNDRESS>remover uma peça aleatória de vestuário\n[ALT] destrói em vez de soltar</TIP_UNDRESS>
-  <TIPCLEARGENES>limpar todos os genes\n[CTRL] mantém os genes de cabelo e pele</TIPCLEARGENES>
-  <TODEFAULTS>Restaurar padrões</TODEFAULTS>
-  <TOGGLEENDOXENO>Alternar entre endogenes e xenogenes</TOGGLEENDOXENO>
-  <TOGGLESELECTIONONMOUSEOVER>Alternar seleção ao passar o mouse/clicar</TOGGLESELECTIONONMOUSEOVER>
-  <TOLERANCEBUILDUPFACTOR>Fator de aumento de tolerância</TOLERANCEBUILDUPFACTOR>
-  <TONEWWORLD_DESC>Lançar-se para novos mundos</TONEWWORLD_DESC>
-  <TOOLTIP_REMOVE_ADDONS>Remove todos os complementos desta espécie durante a sessão atual</TOOLTIP_REMOVE_ADDONS>
-  <TOORBIT>Para a órbita</TOORBIT>
-  <TOORBIT_DESC>Retornar à órbita</TOORBIT_DESC>
-  <TRADEABILITY>Comercialização:</TRADEABILITY>
-  <TRADETAGS>Tags comerciais</TRADETAGS>
-  <TURRET>Torretas</TURRET>
-  <TURRETGUN>Canhão</TURRETGUN>
-  <UNAFFECTEDBYDARK>A velocidade de trabalho não é afetada pela escuridão</UNAFFECTEDBYDARK>
-  <UNDRESS>Despido</UNDRESS>
-  <UNLOAD>Descarregar</UNLOAD>
-  <UNLOAD_DESC>Soltar todos os objetos do contêiner interestelar usando uma cápsula</UNLOAD_DESC>
-  <VOICEPITCH>Tom de voz</VOICEPITCH>
-  <VOICEVOLUME>Volume da voz</VOICEVOLUME>
-  <VON> de </VON>
-  <WARMUP>Tempo de mira</WARMUP>
-  <WARMUPMAX>Tempo máximo de mira</WARMUPMAX>
-  <WEAPON>Arma</WEAPON>
-  <WEAPONTAGS>Tags de arma</WEAPONTAGS>
-  <WILDANIMALS>Animais selvagens</WILDANIMALS>
-  <WILL_REPLACE>substitui</WILL_REPLACE>
-  <WOMENCANHAVEBEARDS>Permitir barbas em mulheres</WOMENCANHAVEBEARDS>
-  <WORNPATH>Caminho de uso: </WORNPATH>
-  <XENOTYPEISPREFERED>O xenótipo é preferido pela ideologia</XENOTYPEISPREFERED>
+  <SAVE2>Salvar</SAVE2>
+  <SAVESLOT>Salvar espaço</SAVESLOT>
+  <SETTINGSSAVED>Configurações salvas</SETTINGSSAVED>
+  <RESET>Redefinir</RESET>
+  <RESETALL>Redefinir tudo</RESETALL>
+  <RANDOM>Aleatório</RANDOM>
+  <RANDOMCHOSEN>Selecionado aleatoriamente</RANDOMCHOSEN>
+  <START>Iniciar</START>
+  <NEXT>Próximo</NEXT>
+  <PREVIEW>Prévia</PREVIEW>
+  <FIND>Encontrar</FIND>
+  <FIND_PAWN>Encontrar personagem</FIND_PAWN>
+  <OTHER>Outro</OTHER>
+  <NONE>Nenhum</NONE>
+  <POSITION>Posição</POSITION>
+  <QUADRUM>Quadrimestre</QUADRUM>
   <YEAR>Ano</YEAR>
   <YEARS>Anos</YEARS>
+  <HOUR>Hora</HOUR>
+  <HOURS>Horas</HOURS>
+  <VERSION>Versão</VERSION>
+  <VALUE>Valor</VALUE>
+  <STAT>Atributo</STAT>
+  <STATTYPE>Tipo de atributo</STATTYPE>
+  <STATS>Estatísticas</STATS>
+  <EQUIPSTATS>Atributos do equipamento</EQUIPSTATS>
+  <GUNSTATS>Atributos da arma</GUNSTATS>
+
+  <!-- Personagens e seleção -->
+  <PAWN>Personagem</PAWN>
+  <CHARACTER>Personagem</CHARACTER>
+  <CHOOSE_PAWN>Escolher personagem</CHOOSE_PAWN>
+  <SELECT_PAWN>Selecionar personagem</SELECT_PAWN>
+  <SELECT_BODYPART>Selecionar parte do corpo</SELECT_BODYPART>
+  <COLONISTS>Colonos</COLONISTS>
+  <COLONISTS_ONLY>Somente colonos</COLONISTS_ONLY>
+  <COLONYANIMALS>Animais da colônia</COLONYANIMALS>
+  <WILDANIMALS>Animais selvagens</WILDANIMALS>
+  <HUMANOID>Humanoide</HUMANOID>
+  <ALIEN>Alienígena</ALIEN>
+  <ON_THE_MAP>Na área do mapa</ON_THE_MAP>
+  <MAP_NOTLOADED>Mapa não carregado</MAP_NOTLOADED>
+  <WRONGPAWN>Personagem incorreto</WRONGPAWN>
+  <CLONEPAWN>Clonar personagem</CLONEPAWN>
+  <CLONE_PAWN>Clonar personagem</CLONE_PAWN>
+  <SWAP_TO_PAWN>Trocar para o personagem</SWAP_TO_PAWN>
+  <PLACE_PAWN>Colocar personagem</PLACE_PAWN>
+  <REMOVE_PAWN>Remover personagem</REMOVE_PAWN>
+
+  <!-- Abas e ações -->
+  <CHANGE_FACTION>Alterar facção</CHANGE_FACTION>
+  <CHANGERACE>Alterar raça</CHANGERACE>
+  <CONFIRM_RACE_CHANGE>Confirmar alteração de raça</CONFIRM_RACE_CHANGE>
+  <CHANGE_NAME>Alterar nome</CHANGE_NAME>
+  <CHANGE_NAME_ALL>Alterar todos os nomes</CHANGE_NAME_ALL>
+  <GENDERGIRL>Feminino</GENDERGIRL>
+  <BIOAGE>Idade biológica</BIOAGE>
+  <CHRONOAGE>Idade cronológica</CHRONOAGE>
+  <BIRTHDAY>Aniversário</BIRTHDAY>
+  <NAME>Nome</NAME>
+  <FIRST>Primeiro</FIRST>
+  <SECOND>Segundo</SECOND>
+  <NICKNAME>Apelido</NICKNAME>
+  <TITLE>Título</TITLE>
+  <REMOVETITLE>Remover título</REMOVETITLE>
+  <SETROYALTITLE>Definir título real</SETROYALTITLE>
+  <RELATIONS>Relações</RELATIONS>
+  <RELATIONSOF>Relações de</RELATIONSOF>
+  <RELATION_INFO>Informações sobre relações</RELATION_INFO>
+  <RELATIONTO>Relação com</RELATIONTO>
+
+  <!-- Corpo, aparência e genética -->
+  <BODYSIZEFACTOR>Fator de tamanho corporal</BODYSIZEFACTOR>
+  <BODYWIDTH>Largura corporal</BODYWIDTH>
+  <HEADSIZEFACTOR>Fator de tamanho da cabeça</HEADSIZEFACTOR>
+  <HEALTHSCALEFACTOR>Fator de escala de saúde</HEALTHSCALEFACTOR>
+  <HUNGERRATEFACTOR>Taxa de fome</HUNGERRATEFACTOR>
+  <MELEEDAMAGEFACTOR>Fator de dano corpo a corpo</MELEEDAMAGEFACTOR>
+  <COLOR>Cor</COLOR>
+  <SELECT_COLOR>Selecionar cor</SELECT_COLOR>
+  <COLORA>Cor A</COLORA>
+  <COLORB>Cor B</COLORB>
+  <EYECOLOR>Cor dos olhos</EYECOLOR>
+  <SKINCOLORBASE>Cor base da pele</SKINCOLORBASE>
+  <SKINCOLOROVERRIDE>Substituir cor da pele</SKINCOLOROVERRIDE>
+  <HAIRCOLOROVERRIDE>Substituir cor do cabelo</HAIRCOLOROVERRIDE>
+  <HAIRTAGS>Etiquetas de cabelo</HAIRTAGS>
+  <BEARDTAGS>Etiquetas de barba</BEARDTAGS>
+  <HEAD_ADDONS>Adicionais da cabeça</HEAD_ADDONS>
+  <FACIALSTUFF>Rosto</FACIALSTUFF>
+  <FAVCOLOR>Cor favorita</FAVCOLOR>
+  <GENETICS>Genética</GENETICS>
+  <GENE>Gene</GENE>
+  <ADD_GENE>Adicionar gene</ADD_GENE>
+  <REMOVEONREDRESS>Remover ao trocar de roupa</REMOVEONREDRESS>
+  <XENOGENEBACKGROUND>Fundo xenogênico</XENOGENEBACKGROUND>
+  <ENDOGENEBACKGROUND>Fundo endogênico</ENDOGENEBACKGROUND>
+  <XENOMORPH>Xenomorfo</XENOMORPH>
+  <CUSTOMGENE>Gene personalizado</CUSTOMGENE>
+  <CUSTOMLIFESTAGE>Estágio de vida personalizado</CUSTOMLIFESTAGE>
+  <TIPCLEARGENES>Remover todos os genes</TIPCLEARGENES>
+  <clearallgenes>remover todos os genes</clearallgenes>
+
+  <!-- Roupa, armas e itens -->
+  <APPARELLAYER>Camada de vestuário</APPARELLAYER>
+  <APPARELTAGS>Etiquetas de vestuário</APPARELTAGS>
+  <CANTREMOVELAYER>Não é possível remover esta camada de vestuário.</CANTREMOVELAYER>
+  <NOT_COMPATIBLE_APPAREL>Vestimenta incompatível</NOT_COMPATIBLE_APPAREL>
+  <OUTFITTAGS>Etiquetas de traje</OUTFITTAGS>
+  <WEAPONTAGS>Etiquetas de armas</WEAPONTAGS>
+  <RANGED>A distância</RANGED>
+  <MELEE>Corpo a corpo</MELEE>
+  <ADD_APPAREL>Adicionar vestimenta</ADD_APPAREL>
+  <ADD_WEAPON>Adicionar arma</ADD_WEAPON>
+  <ADD_ITEM>Adicionar item</ADD_ITEM>
+  <PLACE_ITEM>Colocar item</PLACE_ITEM>
+  <COPYWEAPON>Copiar arma</COPYWEAPON>
+  <PASTEWEAPON>Colar arma</PASTEWEAPON>
+  <COPYAPPAREL>Copiar vestimentas</COPYAPPAREL>
+  <PASTEAPPAREL>Colar vestimentas</PASTEAPPAREL>
+  <COPYINV>Copiar inventário</COPYINV>
+  <PASTEINV>Colar inventário</PASTEINV>
+
+  <!-- Saúde, habilidades e necessidades -->
+  <HEALTH>Saúde</HEALTH>
+  <FULLHEAL>Curar completamente</FULLHEAL>
+  <MEDICATE>Medicar</MEDICATE>
+  <HURT>Ferir</HURT>
+  <ANAESTHETIZE>Anestesiar</ANAESTHETIZE>
+  <STERILIZE>esterilizar</STERILIZE>
+  <PREVENTPERMANENTWOUNDS>Prevenir ferimentos permanentes</PREVENTPERMANENTWOUNDS>
+  <REMOVE_HEDIFF>Remover afecção</REMOVE_HEDIFF>
+  <REMOVE>Remover</REMOVE>
+  <ADD_HEALTH>Adicionar saúde</ADD_HEALTH>
+  <SKILLS>Habilidades</SKILLS>
+  <DISABLEDSKILLS>Habilidades desativadas</DISABLEDSKILLS>
+  <SKILLGAINS>Ganho de habilidades</SKILLGAINS>
+  <NEEDS>Necessidades</NEEDS>
+  <DISABLEDNEEDS>Necessidades desativadas</DISABLEDNEEDS>
+  <FULLNEEDS>Preencher todas as necessidades</FULLNEEDS>
+  <PASSIONMODADD>Adicionar paixão</PASSIONMODADD>
+  <PASSIONMODSUB>Remover paixão</PASSIONMODSUB>
+  <WORKTAGS>Etiquetas de trabalho</WORKTAGS>
+  <DISABLEDWORKTAGS>Etiquetas de trabalho desativadas</DISABLEDWORKTAGS>
+  <TRAITS>Características</TRAITS>
+  <SUPPRESSEDTRAITS>Características suprimidas</SUPPRESSEDTRAITS>
+  <FORCEDTRAITS>Características forçadas</FORCEDTRAITS>
+  <MISSINGLABEL>Nome ausente</MISSINGLABEL>
+  <THOUGHTS>Pensamentos</THOUGHTS>
+  <MENTAL>Estado mental</MENTAL>
+  <INSPIRATIONS>Inspirações</INSPIRATIONS>
+  <INSPIRE>Inspirar</INSPIRE>
+  <NOMEMORIES>Sem memórias</NOMEMORIES>
+
+  <!-- Facção, ideologia e títulos -->
+  <FACTION>Facção</FACTION>
+  <IDEO>Ideologia</IDEO>
+  <IDEOLOGY>Ideologia</IDEOLOGY>
+  <ORIDEO>Ideologia</ORIDEO>
+  <ROYALTY>Realeza</ROYALTY>
+  <RECRUIT>Recrutar</RECRUIT>
+  <ENSLAVE>Escravizar</ENSLAVE>
+  <RESURRECT>Ressuscitar</RESURRECT>
+  <QUICKRESURRECT>Ressuscitar rapidamente</QUICKRESURRECT>
+
+  <!-- Navegação e lista de personagens -->
+  <CLICKTOOPENLIST>Clique para abrir a lista</CLICKTOOPENLIST>
+  <SHOW_PAWN_LIST>Mostrar lista de personagens</SHOW_PAWN_LIST>
+  <HIDE_PAWN_LIST>Ocultar lista de personagens</HIDE_PAWN_LIST>
+  <SORTED_PAWN_LIST>Lista de personagens ordenada</SORTED_PAWN_LIST>
+  <NEXT_PAWN>Próximo personagem</NEXT_PAWN>
+  <PREVIOUS_PAWN>Personagem anterior</PREVIOUS_PAWN>
+  <JUMP_TO_PAWN>Ir até o personagem</JUMP_TO_PAWN>
+  <NAV_BACK>Voltar</NAV_BACK>
+  <NAV_FOR>Avançar</NAV_FOR>
+  <TOGGLESELECTIONONMOUSEOVER>Alternar seleção ao passar o mouse</TOGGLESELECTIONONMOUSEOVER>
+  <SETONCLICK>Definir ao clicar</SETONCLICK>
+  <SETONMOUSEOVER>Definir ao passar o mouse</SETONMOUSEOVER>
+
+  <!-- Movimento e teletransporte -->
+  <TELEPORT>Teletransportar</TELEPORT>
+  <MOVEUP>Mover para cima</MOVEUP>
+  <MOVEDOWN>Mover para baixo</MOVEDOWN>
+  <ROTATE>Rotacionar</ROTATE>
+  <FLIP>Inverter</FLIP>
+  <TOORBIT>Enviar para a órbita</TOORBIT>
+  <TONEWWORLD>Ir para o novo mundo</TONEWWORLD>
+  <UNLOAD>Descarregar</UNLOAD>
+  <DROP>Soltar</DROP>
+  <DESTROYDROP>Destruir ou soltar</DESTROYDROP>
+
+  <!-- Configurações -->
+  <OPTIONS>Opções</OPTIONS>
+  <CONFIGURATE>Configurar</CONFIGURATE>
+  <SHOWINMENU>Mostrar no menu</SHOWINMENU>
+  <SHOWTABS>Mostrar abas</SHOWTABS>
+  <SHOWMINI>Mostrar visão reduzida</SHOWMINI>
+  <SHOWMAPVARS>Mostrar configurações do mapa</SHOWMAPVARS>
+  <SHOWWEAPON>Mostrar armas</SHOWWEAPON>
+  <SHOWCREATION>Mostrar criação</SHOWCREATION>
+  <SHOWDEADLOGO>Mostrar símbolo de morto</SHOWDEADLOGO>
+  <SHOWHIDDEN>Mostrar ocultos</SHOWHIDDEN>
+  <O_PAUSEGAME>Editar com o jogo pausado</O_PAUSEGAME>
+  <O_PAWNLIST>Mostrar lista de personagens</O_PAWNLIST>
+  <O_EDITTABS>Mostrar abas do editor</O_EDITTABS>
+  <O_MINI>Visão reduzida</O_MINI>
+  <O_SHOWINMAINTABS>Mostrar nas abas principais</O_SHOWINMAINTABS>
+  <O_DISABLEOBJ>Objetos no menu Arquitetura</O_DISABLEOBJ>
+  <O_NUMSLOTS>Número de espaços personalizados</O_NUMSLOTS>
+  <O_NUMCAPSULE>Número de compartimentos</O_NUMCAPSULE>
+  <O_STACKLIMIT>Limite de pilha</O_STACKLIMIT>
+  <O_RESOLUTION>Resolução da imagem</O_RESOLUTION>
+  <O_SHORTNAME>Mostrar nome abreviado</O_SHORTNAME>
+  <O_SORTEDPAWNLIST>Lista de personagens ordenada</O_SORTEDPAWNLIST>
+  <O_MOREPAWNNAMES>Usar arquivos de nomes</O_MOREPAWNNAMES>
+  <O_STAYINCASCET>Permitir permanência na cápsula</O_STAYINCASCET>
+  <O_SHOWDEADLOGO>Mostrar símbolo de morto</O_SHOWDEADLOGO>
+  <O_SHOWWEAPON>Mostrar armas na visão padrão</O_SHOWWEAPON>
+  <O_CREATENOINV>Criar com inventário vazio</O_CREATENOINV>
+  <O_CREATENOWEAPON>Criar sem arma inicial</O_CREATENOWEAPON>
+  <O_CREATENUDE>Criar nu</O_CREATENUDE>
+  <O_CREATERACESPECIFIC>Criar com roupas específicas da raça</O_CREATERACESPECIFIC>
+  <O_HDR>Modo ARGB/HDR</O_HDR>
+  <O_CUSTOMCOLOR>Cores ampliadas</O_CUSTOMCOLOR>
+  <O_EXTENDEDCOLORS>Cores ampliadas</O_EXTENDEDCOLORS>
+  <O_AUTOSAVECOLORS>Salvar cores automaticamente</O_AUTOSAVECOLORS>
+  <O_AUTOMOVEINCOMPATIBLE>Mover vestimenta incompatível para o inventário</O_AUTOMOVEINCOMPATIBLE>
+  <O_DOAPPARELCHECK>Verificar texturas de vestimentas</O_DOAPPARELCHECK>
+  <O_USEALTERNATIVEHEADFINDER>Usar buscador alternativo de cabeças</O_USEALTERNATIVEHEADFINDER>
+  <O_USERIMWORLDPAWNGENERATOR>Usar gerador de personagens do RimWorld</O_USERIMWORLDPAWNGENERATOR>
+  <O_FORCEIMAGE>Atualizar imagem constantemente</O_FORCEIMAGE>
+  <O_EDITALLPAWNS>Permitir editar todos os personagens no mapa</O_EDITALLPAWNS>
+  <O_SETTODEFAULT>Restaurar padrões</O_SETTODEFAULT>
+
+  <!-- Mensagens e confirmações -->
+  <ATTENTION>Atenção</ATTENTION>
+  <TIP_CONFIRM_DELETE>Confirmar exclusão</TIP_CONFIRM_DELETE>
+  <A_CONFIRM_DELETE>Confirmar exclusão</A_CONFIRM_DELETE>
+  <ALLSLOTSWILLBECLEARED>Todos os espaços serão apagados.</ALLSLOTSWILLBECLEARED>
+  <ALLCUSTOMSWILLBEDELEATED>Todos os personagens personalizados serão excluídos.</ALLCUSTOMSWILLBEDELEATED>
+  <ASK_NO_MORE>Não perguntar novamente</ASK_NO_MORE>
+  <NO_DATA>Sem dados</NO_DATA>
+  <NO_DATA_OR_NOT_READABLE>Sem dados ou arquivo ilegível</NO_DATA_OR_NOT_READABLE>
+  <NOT_COMPATIBLE>Incompatível</NOT_COMPATIBLE>
+  <OVERWRITE_EXISTING>Substituir existente</OVERWRITE_EXISTING>
+  <WILL_REPLACE>Será substituído</WILL_REPLACE>
+  <MODIFICATIONLOADED>Modificação carregada</MODIFICATIONLOADED>
+  <NOTEXTURE>Sem textura</NOTEXTURE>
+  <NOTEXTUREINFO>Esta opção pode causar erros de textura.</NOTEXTUREINFO>
+  <NOTEXTUREMOD>Modificação de textura não encontrada</NOTEXTUREMOD>
 </LanguageData>
