@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <SR_RP_BondageBed.label>cama de contenção</SR_RP_BondageBed.label>
+  <SR_RP_BondageBed.description>Permite construir camas de contenção para manter prisioneiros sob controle.</SR_RP_BondageBed.description>
+  <SR_RP_ElectricChair.label>cadeira elétrica</SR_RP_ElectricChair.label>
+  <SR_RP_ElectricChair.description>Permite construir uma cadeira elétrica para punir prisioneiros problemáticos.</SR_RP_ElectricChair.description>
+  <SR_RP_Torture.label>instrumentos de contenção</SR_RP_Torture.label>
+  <SR_RP_Torture.description>Permite fabricar o chicote sombrio e a luva eletromagnética.</SR_RP_Torture.description>
+  <SR_RP_AdvancedBondageBed.label>cama de contenção avançada</SR_RP_AdvancedBondageBed.label>
+  <SR_RP_AdvancedBondageBed.description>Permite construir uma cama de contenção avançada para limitar os movimentos de colonos em situações difíceis.</SR_RP_AdvancedBondageBed.description>
+</LanguageData>

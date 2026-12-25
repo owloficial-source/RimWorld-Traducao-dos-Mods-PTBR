@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+<FFF.CancelActiveBill>Cancelar processo</FFF.CancelActiveBill>
+<FFF.CancelActiveBillDesc>Cancela o processo atual, devolvendo os recursos e interrompendo o consumo de energia.</FFF.CancelActiveBillDesc>
+
+<FFF.Autofacturer.WorkerCanceled>A lista de trabalho em execução foi cancelada e precisa parar.</FFF.Autofacturer.WorkerCanceled>
+
+<FFF.Autofacturer.WorkerDone>{0} concluído</FFF.Autofacturer.WorkerDone>
+
+<FFF.Autofacturer.WorkerFinished>Os processos atuais foram concluídos; requerem o trabalho de um colono</FFF.Autofacturer.WorkerFinished>
+<FFF.Autofacturer.Information>Quantidade de trabalho restante: {0}\nEtapas restantes: {1}</FFF.Autofacturer.Information>
+<FFF.Autofacturer.Prepared>Concluído; requer o trabalho de um colono</FFF.Autofacturer.Prepared>
+</LanguageData>

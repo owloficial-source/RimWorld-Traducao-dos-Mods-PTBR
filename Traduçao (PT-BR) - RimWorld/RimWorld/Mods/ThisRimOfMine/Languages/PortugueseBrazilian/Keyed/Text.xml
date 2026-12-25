@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TROM.light>Gerar ruas com capacidade de terreno "leve"</TROM.light>
+  <TROM.biomes>Gerar biomas urbanos com restrições de temperatura, chuva e altitude</TROM.biomes>
+  <TROM.currentversion>Versão instalada do mod: {0}</TROM.currentversion>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Turret_GAU17gatling.label>GAU-17</Turret_GAU17gatling.label>
+  <Turret_GAU17gatling.description>Uma arma Gatling que usa muniçao de 7.62 mm. Precisa de operador.</Turret_GAU17gatling.description>
+  <Artillery_GAU17gatling.label>GAU-17</Artillery_GAU17gatling.label>
+  <Artillery_GAU17gatling.description>Arma Gatling de 7.62 mm.</Artillery_GAU17gatling.description>
+</LanguageData>

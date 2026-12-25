@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BmuS.ManuallyInfo>Manualmente pela bancada, </BmuS.ManuallyInfo>
+  <BmuS.AutomaticInfo>Automaticamente, </BmuS.AutomaticInfo>
+  <BmuS.Automatic>Automático</BmuS.Automatic>
+  <BmuS.Manual>Manual</BmuS.Manual>
+  <BmuS.AutoOutbound>Envio automático</BmuS.AutoOutbound>
+  <BmuS.QualityMatters>A qualidade importa</BmuS.QualityMatters>
+  <BmuS.Registry>Registro</BmuS.Registry>
+  <BmuS.RegistryEmpty>O registro está vazio</BmuS.RegistryEmpty>
+  <BmuS.RegistryFull>O registro está cheio</BmuS.RegistryFull>
+  <BmuS.BuildInRange>Construa um {0} dentro do alcance.</BmuS.BuildInRange>
+  <BmuS.NoAdditional>Nenhum {0} adicional será gerenciado por este {1}. O registro está cheio.</BmuS.NoAdditional>
+  <BmuS.ListTeleporter>Lista {0} teletransportador</BmuS.ListTeleporter>
+  <BmuS.ListTeleporters>Lista {0} teletransportadores</BmuS.ListTeleporters>
+  <BmuS.CloseSpot>O ponto próximo está vazio, enquanto você ordena enviar algo</BmuS.CloseSpot>
+  <BmuS.AwaySpot>O ponto distante está vazio, enquanto você ordena trazer algo de volta</BmuS.AwaySpot>
+  <BmuS.OneOfTwo>Um dos dois pontos está vazio</BmuS.OneOfTwo>
+  <BmuS.NothingToTeleport>Nada para teletransportar</BmuS.NothingToTeleport>
+  <BmuS.BrowseRecords>Exibir {0} registros</BmuS.BrowseRecords>
+  <BmuS.RegistryTitle>| Registro da bancada |</BmuS.RegistryTitle>
+  <BmuS.Records>{0} registros.</BmuS.Records>
+  <BmuS.Empty>Vazio.</BmuS.Empty>
+  <BmuS.OrphanSpot>Ponto desconectado!</BmuS.OrphanSpot>
+  <BmuS.Tip>Dica</BmuS.Tip>
+  <BmuS.Tips>Dicas</BmuS.Tips>
+  <BmuS.BuildaInRange>- Construa um {0} no alcance de {1}.</BmuS.BuildaInRange>
+  <BmuS.SelectColonist>- Selecione um colono e clique com o botão direito no {0} desconectado para vinculá-lo a um {1}.</BmuS.SelectColonist>
+  <BmuS.QualityLog>Capacidade do registro: {0}
+Alcance: {1}
+Alcance auxiliar: {2}</BmuS.QualityLog>
+  <BmuS.EmptyRegistry>Registro vazio.</BmuS.EmptyRegistry>
+  <BmuS.CheckRegistryRecord>Verificar registro ({0} registro).</BmuS.CheckRegistryRecord>
+  <BmuS.CheckRegistryRecords>Verificar registro ({0} registros).</BmuS.CheckRegistryRecords>
+  <BmuS.Roger>Entendido;</BmuS.Roger>
+  <BmuS.SayWhat>Como assim?</BmuS.SayWhat>
+  <BmuS.Nothing>Nada</BmuS.Nothing>
+  <BmuS.ItemKg>{0} item; {1} kg</BmuS.ItemKg>
+  <BmuS.ItemsKg>{0} itens; {1} kg</BmuS.ItemsKg>
+  <BmuS.WarmUp>Preparação: {0} - {1}</BmuS.WarmUp>
+  <BmuS.NoPower> Sem energia;</BmuS.NoPower>
+  <BmuS.NoFacility> Sem instalação;</BmuS.NoFacility>
+  <BmuS.NoPoweredFacility> Sem instalação alimentada;</BmuS.NoPoweredFacility>
+  <BmuS.CooldownPercent> Recarga {0} - {1};</BmuS.CooldownPercent>
+  <BmuS.LinkedCooldownPercent> Recarga do ponto vinculado {0} - {1};</BmuS.LinkedCooldownPercent>
+  <BmuS.Orphan> Desconectado.</BmuS.Orphan>
+  <BmuS.NotAValidSpot>{0} não é um ponto de teleporte válido; é um {1}</BmuS.NotAValidSpot>
+  <BmuS.Power>Energia: {0}; </BmuS.Power>
+  <BmuS.Facility>Instalação: {0}; </BmuS.Facility>
+  <BmuS.Found>Encontrado: </BmuS.Found>
+  <BmuS.FacilityPower>Energia da instalação: {0}</BmuS.FacilityPower>
+  <BmuS.BelongsTo>Pertence a </BmuS.BelongsTo>
+  <BmuS.Chillin> Em espera;</BmuS.Chillin>
+  <BmuS.Overweight> acima do peso;</BmuS.Overweight>
+  <BmuS.NothingToDo> sem ação;</BmuS.NothingToDo>
+  <BmuS.ReadyToTp>pronto para teletransportar N:{0}:{1}</BmuS.ReadyToTp>
+  <BmuS.Unlink>Desvincular</BmuS.Unlink>
+  <BmuS.UnlinkTT>Clique com o botão direito usando um colono para vincular a outro ponto de teleporte.</BmuS.UnlinkTT>
+  <BmuS.UnlinkTTExpanded>Vinculado com {0}
+{1} {2} {3}
+Clique para desvincular.</BmuS.UnlinkTTExpanded>
+  <BmuS.Browse>explorar modos</BmuS.Browse>
+  <BmuS.Current>Atual: {0}</BmuS.Current>
+  <BmuS.ClickToChange>Clique para mudar para {0}</BmuS.ClickToChange>
+  <BmuS.SetAutomatic>definir como automático</BmuS.SetAutomatic>
+  <BmuS.OnePowered>Pelo menos um dos dois pontos deve estar ligado à energia.</BmuS.OnePowered>
+  <BmuS.CannotTargetItself>{0} não pode mirar em si mesmo</BmuS.CannotTargetItself>
+  <BmuS.OutOfRange>{0} está fora do alcance (distância: {1}, máximo: {2})</BmuS.OutOfRange>
+  <BmuS.WasWasntLinked>{0} {1}{2} estava {3}vinculado a {4}{5}</BmuS.WasWasntLinked>
+  <BmuS.Not>não </BmuS.Not>
+  <BmuS.LinkedSpot>(Ponto vinculado)</BmuS.LinkedSpot>
+  <BmuS.PowerRequired>Energia necessária{0}</BmuS.PowerRequired>
+  <BmuS.FacilityRequired>Instalação necessária{0}</BmuS.FacilityRequired>
+  <BmuS.FacilityPowerRequired>Instalação com energia necessária{0}</BmuS.FacilityPowerRequired>
+  <BmuS.ExcessWeight>Excesso de peso detectado{0}</BmuS.ExcessWeight>
+  <BmuS.Cooldown>Em recarga{0}</BmuS.Cooldown>
+  <BmuS.OrphanSpotIs>Ponto desconectado{0}</BmuS.OrphanSpotIs>
+  <BmuS.ShouldNotHappen>Isso não deveria acontecer{0}</BmuS.ShouldNotHappen>
+</LanguageData>

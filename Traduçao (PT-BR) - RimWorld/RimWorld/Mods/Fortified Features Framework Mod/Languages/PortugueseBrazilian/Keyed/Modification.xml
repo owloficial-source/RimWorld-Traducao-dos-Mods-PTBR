@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<FFF.Reason.WeaponNotSupported>Sistema de armas incompatível</FFF.Reason.WeaponNotSupported>
+<FFF.Reason.FrameNotSupported>Estrutura mecanoide incompatível</FFF.Reason.FrameNotSupported>
+<FFF.Modification_RaceNotSupported>modelo incompatível</FFF.Modification_RaceNotSupported>
+<FFF.Modification_NoValidPart>não há parte corporal válida para instalar a modificação</FFF.Modification_NoValidPart>
+<FFF.Modification_Remove>remover {0}</FFF.Modification_Remove>
+<FFF.Message.AddonBroken>A durabilidade de uma modificação em um dos seus mecanoides se esgotou</FFF.Message.AddonBroken>
+<FFF.Message.Modification.Applied>Modificação aplicada</FFF.Message.Modification.Applied>
+<FFF.Message.Modification.Removed>Modificação removida</FFF.Message.Modification.Removed>
+<FFF.PlatingTooltip>A blindagem cerâmica descartável protege o mecanoide contra danos como blindagem ablativa até sua durabilidade se esgotar e precisar ser substituída.</FFF.PlatingTooltip>
+</LanguageData>

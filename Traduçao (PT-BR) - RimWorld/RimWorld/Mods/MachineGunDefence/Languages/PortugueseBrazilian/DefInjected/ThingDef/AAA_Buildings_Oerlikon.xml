@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Oerlikon -->
+  <Turret_single20mmGun.label>Canhao Oerlikon de 20 mm</Turret_single20mmGun.label>
+  <Turret_single20mmGun.description>Uma metralhadora Oerlikon de 20 mm. Deixa uma caixa de arma ao ser desmontada. Precisa de operador e nao pode disparar sobre muros.</Turret_single20mmGun.description>
+  <Artillery_single20mmGun.label>Canhao de 20 mm</Artillery_single20mmGun.label>
+  <Artillery_single20mmGun.description>Metralhadora Oerlikon de 20 mm.</Artillery_single20mmGun.description>
+  <Turret_Dual20mmGun.label>Canhao Oerlikon duplo de 20 mm</Turret_Dual20mmGun.label>
+  <Turret_Dual20mmGun.description>Uma metralhadora Oerlikon dupla. Seu escudo protege o operador. Precisa de operador e nao pode disparar sobre muros.</Turret_Dual20mmGun.description>
+  <Artillery_Dual20mmGun.label>Canhao de 20 mm</Artillery_Dual20mmGun.label>
+  <Artillery_Dual20mmGun.description>Metralhadora Oerlikon de 20 mm.</Artillery_Dual20mmGun.description>
+  <Turret_Quad20mmGun.label>Canhao Oerlikon quadruplo de 20 mm</Turret_Quad20mmGun.label>
+  <Turret_Quad20mmGun.description>Uma montagem quadrupla de metralhadoras de 20 mm. Sua blindagem protege muito bem o operador. Deixa caixas de arma ao ser desmontada. Precisa de operador.</Turret_Quad20mmGun.description>
+  <Artillery_Quad20mmGun.label>Canhao de 20 mm</Artillery_Quad20mmGun.label>
+  <Artillery_Quad20mmGun.description>Metralhadora Oerlikon de 20 mm.</Artillery_Quad20mmGun.description>
+  <AAA_Crate_Oerlikon.label>Caixa de metralhadora de 20 mm</AAA_Crate_Oerlikon.label>
+  <AAA_Crate_Oerlikon.description>Metralhadora Oerlikon de 20 mm. Muito pesada para carregar; deve ser usada para montar uma torreta.</AAA_Crate_Oerlikon.description>
+</LanguageData>

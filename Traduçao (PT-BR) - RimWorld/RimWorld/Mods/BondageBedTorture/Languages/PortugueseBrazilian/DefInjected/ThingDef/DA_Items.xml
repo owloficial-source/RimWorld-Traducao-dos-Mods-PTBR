@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <SR_Item_Chains.label>correntes</SR_Item_Chains.label>
+  <SR_Item_Chains.description>Reduz a capacidade de movimento e de trabalho de quem as usa.</SR_Item_Chains.description>
+  <SR_Item_TokenOfZEUS.label>símbolo de ZEUS</SR_Item_TokenOfZEUS.label>
+  <SR_Item_TokenOfZEUS.description>Um artefato lendário associado ao herói ZEUS. Em uso correto, funciona como ferramenta de contenção e controle.</SR_Item_TokenOfZEUS.description>
+  <SR_Item_DarkWhip.label>chicote sombrio</SR_Item_DarkWhip.label>
+  <SR_Item_DarkWhip.description>Um instrumento de contenção com duas variantes: o chicote simples e o chicote duplo.</SR_Item_DarkWhip.description>
+  <SR_Item_electromagneticBearHand.label>luva eletromagnética</SR_Item_electromagneticBearHand.label>
+  <SR_Item_electromagneticBearHand.description>Um instrumento em forma de garra; uma corrente elétrica fraca percorre a ponta dos dentes metálicos.</SR_Item_electromagneticBearHand.description>
+  <SR_Item_Chains.comps.CompUsableBondageChains.useLabel>usar correntes</SR_Item_Chains.comps.CompUsableBondageChains.useLabel>
+  <SR_Item_DarkWhip.comps.CompUsableTorture.useLabel>usar instrumento de contenção</SR_Item_DarkWhip.comps.CompUsableTorture.useLabel>
+  <SR_Item_electromagneticBearHand.comps.CompUsableTorture.useLabel>usar instrumento de contenção</SR_Item_electromagneticBearHand.comps.CompUsableTorture.useLabel>
+  <SR_Item_TokenOfZEUS.comps.CompUsableTorture.useLabel>usar símbolo de ZEUS</SR_Item_TokenOfZEUS.comps.CompUsableTorture.useLabel>
+</LanguageData>

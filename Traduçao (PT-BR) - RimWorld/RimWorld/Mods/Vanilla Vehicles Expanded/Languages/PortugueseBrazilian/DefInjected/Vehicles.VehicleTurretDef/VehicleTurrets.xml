@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<Scytheman_MainTurret.label>torreta de foguetes enxame</Scytheman_MainTurret.label>
+	<Scytheman_MainTurret.description>Um lançador impreciso capaz de disparar duas saraivas de foguetes sobre uma área ampla. A torreta não dispara até receber uma ordem. É muito eficaz contra grandes grupos de combatentes vulneráveis, mas menos eficaz contra poucos alvos blindados. Uso prolongado pode superaquecê-la e desativá-la.</Scytheman_MainTurret.description>
+	<Toad_MainTurret.label>artilharia Toad</Toad_MainTurret.label>
+	<Toad_MainTurret.description>Uma torreta de morteiro que lança vários tipos de munição, normalmente montada em cápsulas de cerco Toad. Pode causar dano devastador, mas sua imprecisão inerente a torna mais útil contra grandes fortificações do que contra grupos no campo.</Toad_MainTurret.description>
+	<Bulldog_MainTurret.label>canhão Bulldog</Bulldog_MainTurret.label>
+	<Bulldog_MainTurret.description>Um canhão grande e de longo alcance capaz de disparar projéteis explosivos a média distância. Normalmente é montado em tanques Bulldog.</Bulldog_MainTurret.description>
+	<Tango_MainTurret.label>autocanhão Tango</Tango_MainTurret.label>
+	<Tango_MainTurret.description>Uma torreta automática pesada montada em um veículo blindado Tango. Seus projéteis de grande calibre causam dano pesado em grandes distâncias, mas são imprecisos e consumem muita munição.</Tango_MainTurret.description>
+</LanguageData>

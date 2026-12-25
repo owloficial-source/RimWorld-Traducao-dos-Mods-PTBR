@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<XCOM_Skyranger.label>Skyranger</XCOM_Skyranger.label>
+  
+  <XCOM_Skyranger.description>O Skyranger é uma aeronave de transporte de tropas com decolagem e pouso verticais (VTOL) que usa motores basculantes em ambos os lados da fuselagem para gerar toda a sustentação, além do grande propulsor principal frontal.
+
+É significativamente mais rápido e econômico em combustível que os modelos industriais equivalentes, e seu casco de plastiaço o torna resistente a armas leves. Porém, a falta de armamento impede que desempenhe uma função de combate aéreo.</XCOM_Skyranger.description>
+<XCOM_Skyranger.properties.roles.0.label>Piloto</XCOM_Skyranger.properties.roles.0.label>
+<XCOM_Skyranger.properties.roles.1.label>Passageiro</XCOM_Skyranger.properties.roles.1.label>
+<XCOM_Skyranger.components.0.label>Esqui de pouso esquerdo</XCOM_Skyranger.components.0.label>
+<XCOM_Skyranger.components.1.label>Esqui de pouso direito</XCOM_Skyranger.components.1.label>
+<XCOM_Skyranger.components.2.label>Estabilizador esquerdo</XCOM_Skyranger.components.2.label>
+<XCOM_Skyranger.components.3.label>Estabilizador direito</XCOM_Skyranger.components.3.label>
+<XCOM_Skyranger.components.4.label>Motor</XCOM_Skyranger.components.4.label>
+<XCOM_Skyranger.components.5.label>Entrada de combustível</XCOM_Skyranger.components.5.label>
+<XCOM_Skyranger.components.6.label>Transmissão</XCOM_Skyranger.components.6.label>
+<XCOM_Skyranger.components.7.label>Painel lateral esquerdo</XCOM_Skyranger.components.7.label>
+<XCOM_Skyranger.components.8.label>Painel lateral direito</XCOM_Skyranger.components.8.label>
+<XCOM_Skyranger.components.9.label>Tanque químico</XCOM_Skyranger.components.9.label>
+<XCOM_Skyranger.components.10.label>Propulsor esquerdo</XCOM_Skyranger.components.10.label>
+<XCOM_Skyranger.components.11.label>Propulsor direito</XCOM_Skyranger.components.11.label>
+<XCOM_Skyranger.components.12.label>Estofamento</XCOM_Skyranger.components.12.label>
+<XCOM_Skyranger.components.13.label>Painel de instrumentos</XCOM_Skyranger.components.13.label>
+<XCOM_Skyranger.components.14.label>Caixa de câmbio</XCOM_Skyranger.components.14.label>
+<XCOM_Skyranger.components.15.label>Servomotores</XCOM_Skyranger.components.15.label>
+</LanguageData>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PoisonDeer.label>cervo</PoisonDeer.label>
+  <PoisonDeer.labelPlural>cervos</PoisonDeer.labelPlural>
+  <PoisonDeer.lifeStages.0.label>cervo</PoisonDeer.lifeStages.0.label>
+  <PoisonDeer.lifeStages.0.labelPlural>cervos</PoisonDeer.lifeStages.0.labelPlural>
+  <PoisonDeer.lifeStages.0.labelMale>cervo</PoisonDeer.lifeStages.0.labelMale>
+  <PoisonDeer.lifeStages.0.labelMalePlural>cervos</PoisonDeer.lifeStages.0.labelMalePlural>
+  <PoisonDeer.lifeStages.0.labelFemale>corça</PoisonDeer.lifeStages.0.labelFemale>
+  <PoisonDeer.lifeStages.0.labelFemalePlural>corças</PoisonDeer.lifeStages.0.labelFemalePlural>
+  <PoisonDeer.lifeStages.1.label>cervo</PoisonDeer.lifeStages.1.label>
+  <PoisonDeer.lifeStages.1.labelPlural>cervos</PoisonDeer.lifeStages.1.labelPlural>
+  <PoisonDeer.lifeStages.1.labelMale>cervo</PoisonDeer.lifeStages.1.labelMale>
+  <PoisonDeer.lifeStages.1.labelMalePlural>cervos</PoisonDeer.lifeStages.1.labelMalePlural>
+  <PoisonDeer.lifeStages.1.labelFemale>corça</PoisonDeer.lifeStages.1.labelFemale>
+  <PoisonDeer.lifeStages.1.labelFemalePlural>corças</PoisonDeer.lifeStages.1.labelFemalePlural>
+  <PoisonDeer.lifeStages.2.label>cervo</PoisonDeer.lifeStages.2.label>
+  <PoisonDeer.lifeStages.2.labelPlural>cervos</PoisonDeer.lifeStages.2.labelPlural>
+  <PoisonDeer.lifeStages.2.labelMale>cervo</PoisonDeer.lifeStages.2.labelMale>
+  <PoisonDeer.lifeStages.2.labelMalePlural>cervos</PoisonDeer.lifeStages.2.labelMalePlural>
+  <PoisonDeer.lifeStages.2.labelFemale>corça</PoisonDeer.lifeStages.2.labelFemale>
+  <PoisonDeer.lifeStages.2.labelFemalePlural>corças</PoisonDeer.lifeStages.2.labelFemalePlural>
+  <PoisonDeer.labelMale>cervo</PoisonDeer.labelMale>
+  <PoisonDeer.labelMalePlural>cervos</PoisonDeer.labelMalePlural>
+  <PoisonDeer.labelFemale>corça</PoisonDeer.labelFemale>
+  <PoisonDeer.labelFemalePlural>corças</PoisonDeer.labelFemalePlural>
+  <PoisonRat.label>rato</PoisonRat.label>
+  <PoisonRat.labelPlural>ratos</PoisonRat.labelPlural>
+  <PoisonRat.lifeStages.0.label>rato jovem</PoisonRat.lifeStages.0.label>
+  <PoisonRat.lifeStages.0.labelPlural>ratos jovens</PoisonRat.lifeStages.0.labelPlural>
+  <PoisonRat.lifeStages.0.labelMale>rato jovem</PoisonRat.lifeStages.0.labelMale>
+  <PoisonRat.lifeStages.0.labelMalePlural>ratos jovens</PoisonRat.lifeStages.0.labelMalePlural>
+  <PoisonRat.lifeStages.0.labelFemale>rata jovem</PoisonRat.lifeStages.0.labelFemale>
+  <PoisonRat.lifeStages.0.labelFemalePlural>ratas jovens</PoisonRat.lifeStages.0.labelFemalePlural>
+  <PoisonRat.lifeStages.1.label>rato</PoisonRat.lifeStages.1.label>
+  <PoisonRat.lifeStages.1.labelPlural>ratos</PoisonRat.lifeStages.1.labelPlural>
+  <PoisonRat.lifeStages.1.labelMale>rato</PoisonRat.lifeStages.1.labelMale>
+  <PoisonRat.lifeStages.1.labelMalePlural>ratos</PoisonRat.lifeStages.1.labelMalePlural>
+  <PoisonRat.lifeStages.1.labelFemale>rata</PoisonRat.lifeStages.1.labelFemale>
+  <PoisonRat.lifeStages.1.labelFemalePlural>ratas</PoisonRat.lifeStages.1.labelFemalePlural>
+  <PoisonRat.lifeStages.2.label>rato</PoisonRat.lifeStages.2.label>
+  <PoisonRat.lifeStages.2.labelPlural>ratos</PoisonRat.lifeStages.2.labelPlural>
+  <PoisonRat.lifeStages.2.labelMale>rato</PoisonRat.lifeStages.2.labelMale>
+  <PoisonRat.lifeStages.2.labelMalePlural>ratos</PoisonRat.lifeStages.2.labelMalePlural>
+  <PoisonRat.lifeStages.2.labelFemale>rata</PoisonRat.lifeStages.2.labelFemale>
+  <PoisonRat.lifeStages.2.labelFemalePlural>ratas</PoisonRat.lifeStages.2.labelFemalePlural>
+  <PoisonRat.labelMale>rato</PoisonRat.labelMale>
+  <PoisonRat.labelMalePlural>ratos</PoisonRat.labelMalePlural>
+  <PoisonRat.labelFemale>rata</PoisonRat.labelFemale>
+  <PoisonRat.labelFemalePlural>ratas</PoisonRat.labelFemalePlural>
+  <MutantCow.label>vaca mutante</MutantCow.label>
+  <MutantCow.labelPlural>vacas mutantes</MutantCow.labelPlural>
+  <MutantCow.lifeStages.0.label>bezerro mutante</MutantCow.lifeStages.0.label>
+  <MutantCow.lifeStages.0.labelPlural>bezerras mutantes</MutantCow.lifeStages.0.labelPlural>
+  <MutantCow.lifeStages.0.labelMale>bezerro mutante</MutantCow.lifeStages.0.labelMale>
+  <MutantCow.lifeStages.0.labelMalePlural>bezerros mutantes</MutantCow.lifeStages.0.labelMalePlural>
+  <MutantCow.lifeStages.0.labelFemale>bezerrinha mutante</MutantCow.lifeStages.0.labelFemale>
+  <MutantCow.lifeStages.0.labelFemalePlural>bezerrinhas mutantes</MutantCow.lifeStages.0.labelFemalePlural>
+  <MutantCow.lifeStages.1.label>vaca mutante</MutantCow.lifeStages.1.label>
+  <MutantCow.lifeStages.1.labelPlural>vacas mutantes</MutantCow.lifeStages.1.labelPlural>
+  <MutantCow.lifeStages.1.labelMale>touro mutante</MutantCow.lifeStages.1.labelMale>
+  <MutantCow.lifeStages.1.labelMalePlural>touros mutantes</MutantCow.lifeStages.1.labelMalePlural>
+  <MutantCow.lifeStages.1.labelFemale>vaca mutante</MutantCow.lifeStages.1.labelFemale>
+  <MutantCow.lifeStages.1.labelFemalePlural>vacas mutantes</MutantCow.lifeStages.1.labelFemalePlural>
+  <MutantCow.lifeStages.2.label>vaca mutante</MutantCow.lifeStages.2.label>
+  <MutantCow.lifeStages.2.labelPlural>vacas mutantes</MutantCow.lifeStages.2.labelPlural>
+  <MutantCow.lifeStages.2.labelMale>touro mutante</MutantCow.lifeStages.2.labelMale>
+  <MutantCow.lifeStages.2.labelMalePlural>touros mutantes</MutantCow.lifeStages.2.labelMalePlural>
+  <MutantCow.lifeStages.2.labelFemale>vaca mutante</MutantCow.lifeStages.2.labelFemale>
+  <MutantCow.lifeStages.2.labelFemalePlural>vacas mutantes</MutantCow.lifeStages.2.labelFemalePlural>
+  <MutantCow.labelMale>touro mutante</MutantCow.labelMale>
+  <MutantCow.labelMalePlural>touros mutantes</MutantCow.labelMalePlural>
+  <MutantCow.labelFemale>vaca mutante</MutantCow.labelFemale>
+  <MutantCow.labelFemalePlural>vacas mutantes</MutantCow.labelFemalePlural>
+  <PoisonButterfly.label>borboleta venenosa</PoisonButterfly.label>
+  <PoisonButterfly.labelPlural>borboletas venenosas</PoisonButterfly.labelPlural>
+  <PoisonButterfly.lifeStages.0.label>borboleta venenosa</PoisonButterfly.lifeStages.0.label>
+  <PoisonButterfly.lifeStages.0.labelPlural>borboletas venenosas</PoisonButterfly.lifeStages.0.labelPlural>
+  <PoisonButterfly.lifeStages.0.labelMale>borboleta venenosa</PoisonButterfly.lifeStages.0.labelMale>
+  <PoisonButterfly.lifeStages.0.labelMalePlural>borboletas venenosas</PoisonButterfly.lifeStages.0.labelMalePlural>
+  <PoisonButterfly.lifeStages.0.labelFemale>borboleta venenosa</PoisonButterfly.lifeStages.0.labelFemale>
+  <PoisonButterfly.lifeStages.0.labelFemalePlural>borboletas venenosas</PoisonButterfly.lifeStages.0.labelFemalePlural>
+  <PoisonButterfly.lifeStages.1.label>borboleta venenosa</PoisonButterfly.lifeStages.1.label>
+  <PoisonButterfly.lifeStages.1.labelPlural>borboletas venenosas</PoisonButterfly.lifeStages.1.labelPlural>
+  <PoisonButterfly.lifeStages.1.labelMale>borboleta venenosa</PoisonButterfly.lifeStages.1.labelMale>
+  <PoisonButterfly.lifeStages.1.labelMalePlural>borboletas venenosas</PoisonButterfly.lifeStages.1.labelMalePlural>
+  <PoisonButterfly.lifeStages.1.labelFemale>borboleta venenosa</PoisonButterfly.lifeStages.1.labelFemale>
+  <PoisonButterfly.lifeStages.1.labelFemalePlural>borboletas venenosas</PoisonButterfly.lifeStages.1.labelFemalePlural>
+  <PoisonButterfly.lifeStages.2.label>borboleta venenosa</PoisonButterfly.lifeStages.2.label>
+  <PoisonButterfly.lifeStages.2.labelPlural>borboletas venenosas</PoisonButterfly.lifeStages.2.labelPlural>
+  <PoisonButterfly.lifeStages.2.labelMale>borboleta venenosa</PoisonButterfly.lifeStages.2.labelMale>
+  <PoisonButterfly.lifeStages.2.labelMalePlural>borboletas venenosas</PoisonButterfly.lifeStages.2.labelMalePlural>
+  <PoisonButterfly.lifeStages.2.labelFemale>borboleta venenosa</PoisonButterfly.lifeStages.2.labelFemale>
+  <PoisonButterfly.lifeStages.2.labelFemalePlural>borboletas venenosas</PoisonButterfly.lifeStages.2.labelFemalePlural>
+  <PoisonButterfly.labelMale>borboleta venenosa</PoisonButterfly.labelMale>
+  <PoisonButterfly.labelMalePlural>borboletas venenosas</PoisonButterfly.labelMalePlural>
+  <PoisonButterfly.labelFemale>borboleta venenosa</PoisonButterfly.labelFemale>
+  <PoisonButterfly.labelFemalePlural>borboletas venenosas</PoisonButterfly.labelFemalePlural>
+  <MutantCow.lifeStages.calf.label>bezerro mutante</MutantCow.lifeStages.calf.label>
+  <MutantCow.lifeStages.calf.labelPlural>bezerros mutantes</MutantCow.lifeStages.calf.labelPlural>
+</LanguageData>

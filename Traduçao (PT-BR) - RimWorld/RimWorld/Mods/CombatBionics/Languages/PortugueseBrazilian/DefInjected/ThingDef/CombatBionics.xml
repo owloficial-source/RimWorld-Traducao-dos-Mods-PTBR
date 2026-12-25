@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FF_JumpPackSpine.label>coluna com mochila a jato</FF_JumpPackSpine.label>
+  <FF_JumpPackSpine.description>Uma coluna biónica avançada com um sistema de mochila a jato integrado. Além de fornecer utilidade em combate, seu desempenho é equivalente ao de uma coluna biológica.</FF_JumpPackSpine.description>
+
+  <FF_MinigunArm.label>braço com metralhadora</FF_MinigunArm.label>
+  <FF_MinigunArm.description>Um braço protético com uma metralhadora retrátil integrada. Embora ofereça vantagem em combate, seu desempenho corresponde ao de um braço protético.</FF_MinigunArm.description>
+
+  <FF_SwarmWristImplant.label>pássaros assobiantes</FF_SwarmWristImplant.label>
+  <FF_SwarmWristImplant.description>Um implante avançado para o braço, com uma salva descartável de foguetes de concussão integrada. Os pássaros assobiantes são muito usados por clãs guerreiros de mundo brilhante e caçadores de recompensas interestelares, principalmente por seu fator surpresa e pela capacidade de eliminar ameaças rapidamente em seguida.</FF_SwarmWristImplant.description>
+  <FF_SwarmWrist.label>pulso enxame (legado)</FF_SwarmWrist.label>
+  <FF_SwarmWrist.description>Uma mão avançada com um enxame de mísseis descartável integrado. Apesar de oferecer vantagem em combate, é superior a uma mão biológica em quase todos os aspectos.</FF_SwarmWrist.description>
+
+  <Bullet_FF_SwarmRocket.label>foguete enxame</Bullet_FF_SwarmRocket.label>
+  <FF_SwarmMissile.label>míssil enxame</FF_SwarmMissile.label>
+
+  <FF_EMPWristImplant.label>interrupção eletromagnética</FF_EMPWristImplant.label>
+  <FF_EMPWristImplant.description>Implante avançado para o braço, com um disruptor eletromagnético integrado.</FF_EMPWristImplant.description>
+  <Bullet_FF_EMPWrist.label>pulso eletromagnético</Bullet_FF_EMPWrist.label>
+
+  <FF_FlamerWristImplant.label>lança-chamas de pulso</FF_FlamerWristImplant.label>
+  <FF_FlamerWristImplant.description>Um implante avançado para o braço, com um lança-chamas integrado.</FF_FlamerWristImplant.description>
+  <FF_FlamerWrist.label>pulso lança-chamas (legado)</FF_FlamerWrist.label>
+  <FF_FlamerWrist.description>Um braço avançado com um lança-chamas integrado. Apesar de oferecer vantagem em combate, é superior a um braço biológico em quase todos os aspectos.</FF_FlamerWrist.description>
+
+  <FF_LaserWrist.label>pulso laser (legado)</FF_LaserWrist.label>
+  <FF_LaserWrist.description>Uma mão avançada com um disparador laser integrado. Apesar de oferecer vantagem em combate, é superior a uma mão biológica em quase todos os aspectos.</FF_LaserWrist.description>
+
+  <FF_TeslaWrist.label>pulso tesla (legado)</FF_TeslaWrist.label>
+  <FF_TeslaWrist.description>Uma mão avançada com uma arma elétrica integrada. Apesar de oferecer vantagem em combate, é superior a uma mão biológica em quase todos os aspectos.</FF_TeslaWrist.description>
+
+  <FF_TearGasArmImplant.label>lançador de gás lacrimogêneo</FF_TearGasArmImplant.label>
+  <FF_TearGasArmImplant.description>Um braço avançado com um lançador integrado de gás lacrimogêneo. Apesar de oferecer vantagem em combate, é superior a um braço biológico em quase todos os aspectos.</FF_TearGasArmImplant.description>
+  <FF_TearGasArm.label>braço de gás lacrimogêneo (legado)</FF_TearGasArm.label>
+  <FF_TearGasArm.description>Um braço avançado com um lançador integrado de gás lacrimogêneo. Apesar de oferecer vantagem em combate, é superior a um braço biológico em quase todos os aspectos.</FF_TearGasArm.description>
+</LanguageData>

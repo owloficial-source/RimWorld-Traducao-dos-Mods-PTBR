@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+    <VEF_GeneralTitle>Geral</VEF_GeneralTitle>
+    
+    <CSGTitle>Geração personalizada da estrutura:</CSGTitle>
+    <CSGLog>Ativar o registro de depuração da geração de estruturas:</CSGLog>
+
+    
+    <VEF_TPTitle>Modificações ativáveis e desativáveis</VEF_TPTitle>
+    <NeedRestart>É necessário reiniciar para aplicar todas as configurações.</NeedRestart>
+    <XPatchFound>Foram encontradas   {0}   modificações</XPatchFound>
+
+    
+    <VEF.WeatherDamages>Danos meteorológicos</VEF.WeatherDamages>
+    <VEF.EnableWeatherDamage> {0} </VEF.EnableWeatherDamage>
+    
+    <FDTitle>Descoberta de facções</FDTitle>
+    <NeedToBeInGame>Carregue uma partida primeiro.</NeedToBeInGame>
+    <AskForPopUp>Adicionar facções</AskForPopUp>
+    <AskForPopUpExplained>Clique aqui para decidir, para cada facção, se deseja adicioná-la ao jogo.</AskForPopUpExplained>
+    <CanAddXFaction> {0}   facção(ões) podem ser adicionadas à partida atual.</CanAddXFaction>
+
+    <VEF.DisableModSourceReport>Desativar os relatórios sobre a origem dos mods</VEF.DisableModSourceReport>
+
+    <VEF.Shields.Search>Buscar:</VEF.Shields.Search>
+    <VEF.Shields.ResetModSettingsToDefault>Redefinir as configurações do mod para o padrão</VEF.Shields.ResetModSettingsToDefault>
+    <VEF.Shields.ExplanationTitle>Defina quais armas podem ser usadas junto com escudos.</VEF.Shields.ExplanationTitle>
+    <VEF.Shields.ShowMeleeWeapons>Exibir armas corpo a corpo.</VEF.Shields.ShowMeleeWeapons>
+    <VEF.Shields.ShowRangeWeapons>Exibir armas de longo alcance.</VEF.Shields.ShowRangeWeapons>
+	
+	<VEF_DisableTextureCaching>Desativar o cache de texturas</VEF_DisableTextureCaching>
+	<VEF_EnablePipeSystemNoStorageAlert>Ativar o sistema de tubulações sem alertas de armazenamento</VEF_EnablePipeSystemNoStorageAlert>
+	<VEF_FactionDiscovery>Descoberta de facções</VEF_FactionDiscovery>
+	<VEF_CustomStructureGeneration>Geração personalizada de estruturas:</VEF_CustomStructureGeneration>
+	<VEF_TextureVariations>Variações de texturas:</VEF_TextureVariations>
+	<VEF_VerboseLogging>Registro detalhado</VEF_VerboseLogging>
+	<VEF_UnforbidMinedOres>Liberar automaticamente os minérios extraídos</VEF_UnforbidMinedOres>
+	<VEF_Never>Nunca</VEF_Never>
+	<VEF_HomeArea>Área da colônia</VEF_HomeArea>
+	<VEF_Always>Sempre</VEF_Always>
+	<VEF_NeverDesc>Nunca liberar automaticamente minérios extraídos. Esse é o comportamento padrão do jogo para peões não humanos, como animais e mecanoides.</VEF_NeverDesc>
+	<VEF_HomeAreaDesc>Liberar automaticamente os minérios extraídos por peões somente quando forem extraídos na área da colônia.</VEF_HomeAreaDesc>
+	<VEF_AlwaysDesc>Sempre liberar automaticamente os minérios extraídos por peões.</VEF_AlwaysDesc>
+</LanguageData>

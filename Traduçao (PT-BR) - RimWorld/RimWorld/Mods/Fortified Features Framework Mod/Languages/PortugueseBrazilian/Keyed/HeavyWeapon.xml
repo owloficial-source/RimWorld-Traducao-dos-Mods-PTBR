@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<FFF.MountedWeapon>Arma montada</FFF.MountedWeapon>
+<FFF.MountedWeaponCanOnlyBeEquippedBySpecificApparelOrRaces>Esta arma só pode ser equipada pelos autorroides ou estruturas mecanoides listados</FFF.MountedWeaponCanOnlyBeEquippedBySpecificApparelOrRaces>
+<FFF.WeaponCanBeEquippedBySpecificApparelOrRaces>Esta arma pode ser equipada pelos vestimentas ou bioimplantes específicos listados</FFF.WeaponCanBeEquippedBySpecificApparelOrRaces>
+
+    <FFF.Req_TechLevel>Deve estar no nível tecnológico listado:</FFF.Req_TechLevel>
+
+    <FFF.Req_BodySize>Pode equipar arma pesada com requisito de porte corporal abaixo de:{0}</FFF.Req_BodySize>
+
+    <FFF.Req_WeaponFilter>Restrita às armas listadas abaixo</FFF.Req_WeaponFilter>
+
+    <FFF.Req_NoWeaponFilter>Sem outras restrições de arma</FFF.Req_NoWeaponFilter>
+<FFF.Reason.BodysizeNotSupported>porte corporal não compatível (necessário:{0})</FFF.Reason.BodysizeNotSupported>
+</LanguageData>

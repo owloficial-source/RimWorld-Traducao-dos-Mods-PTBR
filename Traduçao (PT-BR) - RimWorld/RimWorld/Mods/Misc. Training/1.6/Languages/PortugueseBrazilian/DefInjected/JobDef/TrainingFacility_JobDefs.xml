@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  
+	<UseShootingRange.reportString>Atirando algumas balas.</UseShootingRange.reportString>
+	<UseShootingRange_NonJoy.reportString>Atirando algumas balas.</UseShootingRange_NonJoy.reportString>
+	<UseShootingRange_NonJoy_Work.reportString>Atirando algumas balas.</UseShootingRange_NonJoy_Work.reportString>
+	<UseMartialArtsTarget.reportString>Praticando artes marciais.</UseMartialArtsTarget.reportString>
+	<UseMartialArtsTarget_NonJoy.reportString>Praticando artes marciais.</UseMartialArtsTarget_NonJoy.reportString>
+	<UseMartialArtsTarget_NonJoy_Work.reportString>Praticando artes marciais.</UseMartialArtsTarget_NonJoy_Work.reportString>
+</LanguageData>

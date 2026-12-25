@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <SR_Damage_ElecticShock.label>choque elétrico</SR_Damage_ElecticShock.label>
+  <SR_Damage_ElecticShock.deathMessage>{0} morreu eletrocutado.</SR_Damage_ElecticShock.deathMessage>
+  <SR_Damage_Cut.label>corte</SR_Damage_Cut.label>
+  <SR_Damage_Cut.deathMessage>{0} morreu devido a um corte.</SR_Damage_Cut.deathMessage>
+  <SR_Damage_Stab.label>perfuração</SR_Damage_Stab.label>
+  <SR_Damage_Stab.deathMessage>{0} morreu devido a uma perfuração.</SR_Damage_Stab.deathMessage>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<sd_bridges_landbridge.label>ponte terrestre</sd_bridges_landbridge.label>
+<sd_bridges_landbridge.description>Esta ponte pode ser colocada em todas as quadrados de terra construíveis que sustentam estruturas leves. Ela oferece um pequeno bônus de movimento para compensar a redução causada pelo piso natural. Ao colocar pisos comuns abaixo dela, é possível acelerar os colonos e alcançar um bônus de movimento acima de 100%.</sd_bridges_landbridge.description>
+<sd_bridges_seabridge.label>ponte marítima</sd_bridges_seabridge.label>
+<sd_bridges_seabridge.description>Esta ponte só pode ser colocada sobre uma base de fundação. Ela neutraliza a dificuldade de caminhada da base de fundação. Pode ser desconstruída para liberar espaço e construir uma plataforma sobre a base.</sd_bridges_seabridge.description>
+</LanguageData>

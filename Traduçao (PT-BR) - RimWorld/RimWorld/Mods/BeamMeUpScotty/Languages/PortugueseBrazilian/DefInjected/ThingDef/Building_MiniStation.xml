@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LTF_MiniStation.label>minibancada de teletransporte</LTF_MiniStation.label>
+  <LTF_MiniStation.description>Uma minibancada para controlar o teletransportador.
+- Requer pelo menos 1 ponto de teletransporte.
+Defina suas ordens e programe deslocamentos estratégicos.</LTF_MiniStation.description>
+</LanguageData>

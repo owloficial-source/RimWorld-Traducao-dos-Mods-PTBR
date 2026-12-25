@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AdrenalBooster_CP.label>estimulador adrenal</AdrenalBooster_CP.label>
+  <AdrenalBooster_CP.description>estimulador adrenal</AdrenalBooster_CP.description>
+  <Nanosurgeons_CP.label>nanocirurgiões</Nanosurgeons_CP.label>
+  <Nanosurgeons_CP.description>nanocirurgiões</Nanosurgeons_CP.description>
+  <GraftedMuscle_CP.label>músculo enxertado</GraftedMuscle_CP.label>
+  <GraftedMuscle_CP.description>músculo enxertado</GraftedMuscle_CP.description>
+  <EnhancedAntibodies_CP.label>anticorpos aprimorados</EnhancedAntibodies_CP.label>
+  <EnhancedAntibodies_CP.description>anticorpos aprimorados</EnhancedAntibodies_CP.description>
+  <ToxinBinders_CP.label>aglutinadores de toxinas</ToxinBinders_CP.label>
+  <ToxinBinders_CP.description>aglutinadores de toxinas</ToxinBinders_CP.description>
+</LanguageData>

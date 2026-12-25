@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- drawbridge -->
+  <sd_bridges.drawbridge_up_Lable>ponte levadiça levantada</sd_bridges.drawbridge_up_Lable>
+  <sd_bridges.doubledrawbridge_up_Lable>ponte levadiça dupla levantada</sd_bridges.doubledrawbridge_up_Lable>
+  <sd_bridges.drawbridge_up_Desc>Clique para levantar a ponte levadiça</sd_bridges.drawbridge_up_Desc>
+  <sd_bridges.doubledrawbridge_up_Desc>Clique para levantar a ponte levadiça dupla</sd_bridges.doubledrawbridge_up_Desc>
+  <sd_bridges.drawbridge_down_Lable>ponte levadiça abaixada</sd_bridges.drawbridge_down_Lable>
+  <sd_bridges.doubledrawbridge_down_Lable>ponte levadiça dupla abaixada</sd_bridges.doubledrawbridge_down_Lable>
+  <sd_bridges.drawbridge_down_Desc>Clique para abaixar a ponte levadiça</sd_bridges.drawbridge_down_Desc>
+  <sd_bridges.doubledrawbridge_down_Desc>Clique para abaixar a ponte levadiça dupla</sd_bridges.doubledrawbridge_down_Desc>
+  <sd_bridges_drawbridge_not_both_water>Nem todos os dois espaços são água! (Quando a ponte está abaixada, os quadrados abaixo precisam ser água. Quando está levantada, precisa haver 1 quadrado abaixo e 1 à frente.)</sd_bridges_drawbridge_not_both_water>
+  <sd_bridges_doubledrawbridge_not_both_water>Nem todos os quadrados são água! (Quando a ponte está abaixada, os quadrados abaixo precisam ser água. Quando está levantada, precisa haver 1 quadrado abaixo e 2 à frente.)</sd_bridges_doubledrawbridge_not_both_water>
+  <sd_bridges_placeworker_drawbridge_desc>Precisa ser colocada em terreno de água ou pântano.</sd_bridges_placeworker_drawbridge_desc>
+  <sd_bridges_placeworker_doubledrawbridge_desc>Precisa ser colocada em terreno de água ou pântano.</sd_bridges_placeworker_doubledrawbridge_desc>
+  <sd_bridges_placeworker_FundamentBaseNotInDeepWater_desc>Não pode ser colocada em água profunda. Faça a terraformação primeiro.</sd_bridges_placeworker_FundamentBaseNotInDeepWater_desc>
+  <sd_bridges_placeworker_OnFundamentBasis_desc>Precisa ser colocada sobre uma fundação.</sd_bridges_placeworker_OnFundamentBasis_desc>
+  <sd_bridges_placeworker_OnShallowWater_desc>Precisa ser colocada sobre água rasa.</sd_bridges_placeworker_OnShallowWater_desc>
+  <sd_bridges_placeworker_NotOnShallowWater_desc>Este local já é água rasa.</sd_bridges_placeworker_NotOnShallowWater_desc>
+  <sd_bridges_placeworker_notonfoundation_desc>Não é possível colocar pontes flutuantes sobre fundações.</sd_bridges_placeworker_notonfoundation_desc>
+  <sd_bridges_longdrawbridge_not_all_water>Nem todos os quadrados são água! (Quando a ponte está abaixada, os quadrados abaixo precisam ser água. Quando está levantada, precisa haver 1 quadrado abaixo e 4 à frente.)</sd_bridges_longdrawbridge_not_all_water>
+  <!-- placeworkers desc-->
+  <sd_bridges.tripledrawbridge_up_Lable>ponte levadiça tripla levantada</sd_bridges.tripledrawbridge_up_Lable>
+  <sd_bridges.tripledrawbridge_up_Desc>Clique para levantar a ponte levadiça tripla</sd_bridges.tripledrawbridge_up_Desc>
+  <sd_bridges.tripledrawbridge_down_Lable>ponte levadiça tripla abaixada</sd_bridges.tripledrawbridge_down_Lable>
+  <sd_bridges.tripledrawbridge_down_Desc>Clique para abaixar a ponte levadiça tripla</sd_bridges.tripledrawbridge_down_Desc>
+  <sd_bridges.quaddrawbridge_up_Lable>ponte levadiça quádrupla levantada</sd_bridges.quaddrawbridge_up_Lable>
+  <sd_bridges.quaddrawbridge_up_Desc>Clique para levantar a ponte levadiça quádrupla</sd_bridges.quaddrawbridge_up_Desc>
+  <sd_bridges.quaddrawbridge_down_Lable>ponte levadiça quádrupla abaixada</sd_bridges.quaddrawbridge_down_Lable>
+  <sd_bridges.quaddrawbridge_down_Desc>Clique para abaixar a ponte levadiça quádrupla</sd_bridges.quaddrawbridge_down_Desc>
+</LanguageData>

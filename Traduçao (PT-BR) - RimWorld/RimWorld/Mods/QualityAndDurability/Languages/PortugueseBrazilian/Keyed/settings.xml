@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <QAD.QualityMultipliers>Multiplicadores de qualidade</QAD.QualityMultipliers>
+  <QAD.Awful>Horroroso: {0}</QAD.Awful>
+  <QAD.Poor>Pobre: {0}</QAD.Poor>
+  <QAD.Normal>Normal: {0}</QAD.Normal>
+  <QAD.Good>Bom: {0}</QAD.Good>
+  <QAD.Excellent>Excelente: {0}</QAD.Excellent>
+  <QAD.Masterwork>Obra-prima: {0}</QAD.Masterwork>
+  <QAD.Legendary>Lendário: {0}</QAD.Legendary>
+  <QAD.ModVersion>Versão instalada do mod: {0}</QAD.ModVersion>
+</LanguageData>

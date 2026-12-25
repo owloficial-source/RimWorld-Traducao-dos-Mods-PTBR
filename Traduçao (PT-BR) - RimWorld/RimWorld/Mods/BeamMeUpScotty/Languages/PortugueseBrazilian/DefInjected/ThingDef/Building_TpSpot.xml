@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LTF_TpSpot.label>ponto de teletransporte</LTF_TpSpot.label>
+  <LTF_TpSpot.description>Partidas daqui: até o infinito e além! O ponto de teletransporte envia colonos para outros locais.
+Requer uma bancada de teletransporte.</LTF_TpSpot.description>
+  <LTF_TpSpot.comps.CompUsable.useLabel>Vincular</LTF_TpSpot.comps.CompUsable.useLabel>
+</LanguageData>

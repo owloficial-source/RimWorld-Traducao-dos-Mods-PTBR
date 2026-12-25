@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<sd_bridges_doubledrawbridge_down.label>ponte levadiça dupla abaixada</sd_bridges_doubledrawbridge_down.label>
+<sd_bridges_doubledrawbridge_down.description>ponte levadiça dupla abaixada.</sd_bridges_doubledrawbridge_down.description>
+  <sd_bridges_doubledrawbridge_up.label>ponte levadiça dupla levantada</sd_bridges_doubledrawbridge_up.label>
+<sd_bridges_doubledrawbridge_up.description>ponte levadiça dupla levantada.</sd_bridges_doubledrawbridge_up.description>
+<sd_bridges_drawbridge_down.label>ponte levadiça abaixada</sd_bridges_drawbridge_down.label>
+<sd_bridges_drawbridge_down.description>ponte levadiça abaixada.</sd_bridges_drawbridge_down.description>
+  <sd_bridges_drawbridge_up.label>ponte levadiça levantada</sd_bridges_drawbridge_up.label>
+<sd_bridges_drawbridge_up.description>ponte levadiça levantada.</sd_bridges_drawbridge_up.description>
+</LanguageData>

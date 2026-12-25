@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CrateStorage.label>caixa de armazenamento</CrateStorage.label>
+  <CrateStorage.description>...</CrateStorage.description>
+  <CrateFridge.label>geladeira antiga</CrateFridge.label>
+  <CrateFridge.description>...</CrateFridge.description>
+  <CrateBarrel.label>barril antigo</CrateBarrel.label>
+  <CrateBarrel.description>...</CrateBarrel.description>
+  <CrateATM.label>caixa eletrônico antigo</CrateATM.label>
+  <CrateATM.description>...</CrateATM.description>
+  <CrateWashingMachine.label>lavadora antiga</CrateWashingMachine.label>
+  <CrateWashingMachine.description>...</CrateWashingMachine.description>
+  <CrateVendingMachine.label>máquina de vendas antiga</CrateVendingMachine.label>
+  <CrateVendingMachine.description>...</CrateVendingMachine.description>
+</LanguageData>

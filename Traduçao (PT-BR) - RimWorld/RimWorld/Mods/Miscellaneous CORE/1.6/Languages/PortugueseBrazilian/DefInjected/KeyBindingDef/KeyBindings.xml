@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<ColonistSelectionKeys_Help.label>abrir menu de ajuda da seleção (SHIFT+tecla)</ColonistSelectionKeys_Help.label>
+	<ColonistSelectionKeys_Release.label>liberar colonos / SHIFT: alterar modo</ColonistSelectionKeys_Release.label>
+	<ColonistSelectionKeys_Group1.label>selecionar grupo 1 / definir com SHIFT+tecla</ColonistSelectionKeys_Group1.label>
+	<ColonistSelectionKeys_Group2.label>selecionar grupo 2 / definir com SHIFT+tecla</ColonistSelectionKeys_Group2.label>
+	<ColonistSelectionKeys_Group3.label>selecionar grupo 3 / definir com SHIFT+tecla</ColonistSelectionKeys_Group3.label>
+	<ColonistSelectionKeys_Group4.label>selecionar grupo 4 / definir com SHIFT+tecla</ColonistSelectionKeys_Group4.label>
+	<ColonistSelectionKeys_Group5.label>selecionar grupo 5 / definir com SHIFT+tecla</ColonistSelectionKeys_Group5.label>
+	<ColonistSelectionKeys_Group6.label>selecionar grupo 6 / definir com SHIFT+tecla</ColonistSelectionKeys_Group6.label>
+	<ColonistSelectionKeys_CenterOnColony.label>ir para uma célula aleatória da colônia</ColonistSelectionKeys_CenterOnColony.label>
+</LanguageData>

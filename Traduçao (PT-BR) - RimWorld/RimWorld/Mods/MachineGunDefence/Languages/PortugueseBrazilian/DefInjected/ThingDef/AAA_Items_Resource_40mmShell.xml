@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Clip_40mm_HighExplosive.label>Clipe de projeteis HE de 40 mm</Clip_40mm_HighExplosive.label>
+  <Clip_40mm_HighExplosive.description>Um clipe de projéteis de 40 mm carregado com explosivos. Explode quando danificado.</Clip_40mm_HighExplosive.description>
+  <Bullet_40mm_HighExplosive.label>Projéteis HE de 40 mm</Bullet_40mm_HighExplosive.label>
+  <Clip_40mm_Incendiary.label>Clipe de projéteis incendiários de 40 mm</Clip_40mm_Incendiary.label>
+  <Clip_40mm_Incendiary.description>Um clipe de projéteis de 40 mm carregado com substâncias incendiárias. Explode quando danificado.</Clip_40mm_Incendiary.description>
+  <Bullet_40mm_Incendiary.label>Projéteis incendiários de 40 mm</Bullet_40mm_Incendiary.label>
+</LanguageData>

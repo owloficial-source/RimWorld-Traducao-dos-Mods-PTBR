@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+
+	<VFEA.AbilityDisableReasonCooldown> {0}   está na refrigeração para   {1}  </VFEA.AbilityDisableReasonCooldown>
+	<VFEA.AbilityDisableReasonGeneral> {0}   não atende aos requisitos</VFEA.AbilityDisableReasonGeneral>
+
+	<VFEA.AbilityStatsPower>Potência</VFEA.AbilityStatsPower>
+	<VFEA.AbilityStatsDuration>Duração</VFEA.AbilityStatsDuration>
+	
+	<VFEA.TargetMustBeHostile>O alvo deve ser hostil.</VFEA.TargetMustBeHostile>
+
+	<VFEA.MinRadius>Raio mínimo</VFEA.MinRadius>
+
+	<VFEA.RClickToAuto>Clique com o botão direito para habilitar o autocasting.</VFEA.RClickToAuto>
+	<VFEA.RClickToNoAuto>Clique com o botão direito do mouse para desativar o autocasting.</VFEA.RClickToNoAuto>
+	
+	<VEF_DisableCorpseDecaying>Desactivar decaimento de cadáveres</VEF_DisableCorpseDecaying>
+	<VEF_DisableCorpseDecayingDesc>Desactivar a capacidade de decomposição constante deste animal.</VEF_DisableCorpseDecayingDesc>
+	<VEF_EnableCorpseDecaying>Activar decaimento de cadáveres</VEF_EnableCorpseDecaying>
+	<VEF_EnableCorpseDecayingDesc>Habilite a capacidade de decomposição constante de cadáveres deste animal.</VEF_EnableCorpseDecayingDesc>
+	
+	<VEF_DisableDigging>Desactivar a escavação de alimentos</VEF_DisableDigging>
+	<VEF_DisableDiggingDesc>Desactivar a capacidade de cavar o terreno para a comida deste animal.</VEF_DisableDiggingDesc>
+	<VEF_EnableDigging>Habilitar a escavação de alimentos</VEF_EnableDigging>
+	<VEF_EnableDiggingDesc>Habilite a capacidade de cavar o terreno para a comida deste animal.</VEF_EnableDiggingDesc>
+	
+	<VEF_DisableGas>Desactivar a produção de gás</VEF_DisableGas>
+	<VEF_DisableGasDesc>Desactivar a capacidade de produzir gás deste animal.</VEF_DisableGasDesc>
+	<VEF_EnableGas>Habilitar a produção de gás</VEF_EnableGas>
+	<VEF_EnableGasDesc>Habilitar a capacidade de produzir gás deste animal.</VEF_EnableGasDesc>
+</LanguageData>

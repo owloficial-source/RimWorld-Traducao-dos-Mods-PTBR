@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <PipeSystem_Consumption> {0}   consumo</PipeSystem_Consumption>
+  <PipeSystem_ConsumptionExplained>O valor por dia de   {0}   este edifício irá desenhar a partir da grade   {1}  .</PipeSystem_ConsumptionExplained>
+
+  <PipeSystem_IdleConsumption> {0}   consumo inactivo</PipeSystem_IdleConsumption>
+  <PipeSystem_IdleConsumptionExplained>A quantidade de   {0}   este edifício irá desenhar a partir da grade   {1}   quando ocioso.</PipeSystem_IdleConsumptionExplained>
+
+  <PipeSystem_Production> {0}   produção</PipeSystem_Production>
+  <PipeSystem_ProductionExplained>O valor por dia de   {0}   este edifício irá produzir para a grade   {1}  .</PipeSystem_ProductionExplained>
+
+  <PipeSystem_DeconstructLabel>Desconstruir tubos   {0}  </PipeSystem_DeconstructLabel>
+  <PipeSystem_DeconstructDesc>Apenas desconstruir tubos parte da rede   {0}  .</PipeSystem_DeconstructDesc>
+
+  <PipeSystem_ResourceOutput> {0}   saída:</PipeSystem_ResourceOutput>
+  <PipeSystem_ResourceNeeded> {0}  necessário:</PipeSystem_ResourceNeeded>
+
+  <PipeSystem_ResourceStored> {0}   guardado:</PipeSystem_ResourceStored>
+
+  <PipeSystem_NotConnected>Não conectado a   {0}  .</PipeSystem_NotConnected>
+  <PipeSystem_ExcessStored> {0}   excesso líquido/armazenado na rede:   {1}     {3}  /d /   {2}     {3} </PipeSystem_ExcessStored>
+  <PipeSystem_Stored> {0}   armazenado na rede:</PipeSystem_Stored>
+
+  <PipeSystem_ValveClosed>Válvula fechada.</PipeSystem_ValveClosed>
+  <PipeSystem_ValveOpened>Válvula aberta.</PipeSystem_ValveOpened>
+
+  <PipeSystem_AugmentStack>+1</PipeSystem_AugmentStack>
+  <PipeSystem_AugmentStackDesc>Aumente o tamanho máximo da pilha de saída por 1.</PipeSystem_AugmentStackDesc>
+  <PipeSystem_AugmentStackB>+10</PipeSystem_AugmentStackB>
+  <PipeSystem_AugmentStackDescB>Aumente o tamanho máximo da pilha em 10.</PipeSystem_AugmentStackDescB>
+
+  <PipeSystem_DecreaseStack>- 1</PipeSystem_DecreaseStack>
+  <PipeSystem_DecreaseStackDesc>Diminuir o tamanho máximo da pilha de saída em 1.</PipeSystem_DecreaseStackDesc>
+  <PipeSystem_DecreaseStackB>-10</PipeSystem_DecreaseStackB>
+  <PipeSystem_DecreaseStackDescB>Diminuir o tamanho máximo da pilha de saída em 10.</PipeSystem_DecreaseStackDescB>
+
+  <PipeSystem_AmountOut>Quantidade máxima armazenada aqui:   {0}  </PipeSystem_AmountOut>
+
+  <PipeSystem_ProcessorBuffer>Buffer:   {0} </PipeSystem_ProcessorBuffer>
+  <PipeSystem_Producing>Produzindo   {0}     {1}  . Progresso do ciclo:   {2}  .</PipeSystem_Producing>
+  <PipeSystem_Produce>Produzir   {0}   {1}   de   {2}     {3}  .</PipeSystem_Produce>
+  <PipeSystem_ChooseResult>Escolher o resultado</PipeSystem_ChooseResult>
+  <PipeSystem_ChooseResultDesc>Escolha o resultado do processador.</PipeSystem_ChooseResultDesc>
+
+  <PipeSystem_ProduceLabel>Produzir   {0}     {1}   usando:</PipeSystem_ProduceLabel>
+
+  <PipeSystem_TransferContent>Transferência de conteúdo de armazenamento</PipeSystem_TransferContent>
+  <PipeSystem_TransferContentDesc>Transferir conteúdo de armazenamento para outros armazenamentos disponíveis.</PipeSystem_TransferContentDesc>
+  <PipeSystem_MarkedToTransferContent>Transferindo conteúdo para outros armazenamentos disponíveis...</PipeSystem_MarkedToTransferContent>
+
+  <PipeSystem_NothingToRefill>Não há nada para reabastecer {0}</PipeSystem_NothingToRefill>
+  <PipeSystem_AllowManualRefill>Permitir recarga manual</PipeSystem_AllowManualRefill>
+  <PipeSystem_AllowManualRefillDesc>Permitir que peões reabasteçam diretamente o armazenamento</PipeSystem_AllowManualRefillDesc>
+
+  <PipeSystem_CantExtract>Não é possível extrair: Os tanques estão cheios</PipeSystem_CantExtract>
+  <PipeSystem_CantPlaceHere> {0}    só pode ser colocado no depósito   {1}   . Use um scanner de penetração terrestre para encontrar os depósitos.</PipeSystem_CantPlaceHere>
+  <PipeSystem_ResourceLeft>Montante restante no depósito:   {0}  .</PipeSystem_ResourceLeft>
+
+  <PipeSystem_NoStorageInNet>Sem armazenamento conectado</PipeSystem_NoStorageInNet>
+  <PipeSystem_NoStorageInNetDesc>As seguintes redes não estão ligadas a nenhum edifício de armazenamento, mas precisam de uma:</PipeSystem_NoStorageInNetDesc>
+
+  <PipeSystem_StorageContentRotted> {0}   conteúdo apodreceu devido à falta de energia.</PipeSystem_StorageContentRotted>
+  <PipeSystem_ContentWillRot>O conteúdo irá apodrecer em   {0}   devido à falta de energia.</PipeSystem_ContentWillRot>
+
+  <PipeSystem_NothingToPickUp>Nada para apanhar</PipeSystem_NothingToPickUp>
+  <PipeSystem_MakeProcess>Fazer   {0} </PipeSystem_MakeProcess>
+  <PipeSystem_OutputToNet> {0}   até à rede</PipeSystem_OutputToNet>
+  <PipeSystem_OrNet>ou   {0}   net</PipeSystem_OrNet>
+  <PipeSystem_XFromNet> {0}   da rede</PipeSystem_XFromNet>
+  <PipeSystem_Processes>Processos</PipeSystem_Processes>
+  <PipeSystem_AddProcess>Adicionar processo</PipeSystem_AddProcess>
+  <PipeSystem_CancelCurrentProcess>Cancelar o processo atual</PipeSystem_CancelCurrentProcess>
+  <PipeSystem_OutputOnGround>Pode sair no solo</PipeSystem_OutputOnGround>
+  <PipeSystem_NoProcess>Nenhum processo atual</PipeSystem_NoProcess>
+  <PipeSystem_NoProcessAvailable>Nenhum processo disponível</PipeSystem_NoProcessAvailable>
+  <PipeSystem_Product>Produto</PipeSystem_Product>
+  <PipeSystem_ProgressInInfobox> {0} :   {1} </PipeSystem_ProgressInInfobox>
+  <PipeSystem_MissingInputIngredients>Entradas em falta:   {0}  </PipeSystem_MissingInputIngredients>
+  
+  <PipeSystem_CopyProcesses>Copiar processos</PipeSystem_CopyProcesses>
+  <PipeSystem_PasteProcesses>Colar processos</PipeSystem_PasteProcesses>
+  <PipeSystem_PasteAllRecipes>Colar todos os processos</PipeSystem_PasteAllRecipes>
+  <PipeSystem_PasteAllRecipes_Desc>Colar todos os processos copiados neste processador. Você pode selecionar múltiplos e os processos serão colados a todos eles.</PipeSystem_PasteAllRecipes_Desc>
+  
+  <PipeSystem_ExtractAtCurrentQuality>Extrair na qualidade atual</PipeSystem_ExtractAtCurrentQuality>
+  <PipeSystem_ExtractAtCurrentQuality_Desc>Extrair o produto na qualidade atual.</PipeSystem_ExtractAtCurrentQuality_Desc>
+  
+   <PipeSystem_QualitySelector>Selecione a qualidade em que este processo irá parar</PipeSystem_QualitySelector>
+   <PipeSystem_ProcessNeedsAwfulAtLeast>O processo precisa avançar pelo menos até o terrível tempo de qualidade, que é   {0} </PipeSystem_ProcessNeedsAwfulAtLeast>
+   <PipeSystem_CurrentQuality>Qualidade atual:   {0}  </PipeSystem_CurrentQuality>
+   <PipeSystem_CurrentNotReachedAwful>Processo ainda não atingiu a qualidade Horrível</PipeSystem_CurrentNotReachedAwful>
+   <PipeSystem_ExtractingAtCurrent>Extraindo produto na qualidade atual</PipeSystem_ExtractingAtCurrent>
+</LanguageData>

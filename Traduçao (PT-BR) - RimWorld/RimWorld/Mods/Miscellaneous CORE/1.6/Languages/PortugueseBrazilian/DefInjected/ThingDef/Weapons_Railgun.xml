@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<Bullet_RailgunMKI.label>projétil de canhão eletromagnético</Bullet_RailgunMKI.label>
+
+	<Gun_RailgunMKI.label>canhão eletromagnético</Gun_RailgunMKI.label>
+	<Gun_RailgunMKI.description>Por meio de um sistema eletromagnético de trilhos, a arma acelera seu projétil a velocidades extremamente altas, de até 35 quilômetros por segundo.</Gun_RailgunMKI.description>
+	<Gun_RailgunMKI.tools.0.label>coronha</Gun_RailgunMKI.tools.0.label>
+	<Gun_RailgunMKI.tools.1.label>cano</Gun_RailgunMKI.tools.1.label>
+
+	<Gun_RailgunMKI_Unique.label>canhão eletromagnético único</Gun_RailgunMKI_Unique.label>
+	<Gun_RailgunMKI_Unique.description>Um canhão eletromagnético com peças personalizadas.</Gun_RailgunMKI_Unique.description>
+	<Gun_RailgunMKI_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>carga</Gun_RailgunMKI_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+	<Gun_RailgunMKI_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>em recarga</Gun_RailgunMKI_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+	<Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.0>canhão eletromagnético de assalto</Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.0>
+	<Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.1>carabina eletromagnética</Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.1>
+	<Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.2>canhão eletromagnético de batalha</Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.2>
+	<Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.3>canhão eletromagnético militar</Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.3>
+	<Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.4>canhão de guerra</Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.4>
+	<Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.5>fuzil eletromagnético</Gun_RailgunMKI_Unique.comps.CompUniqueWeapon.namerLabels.5>
+	<Gun_RailgunMKI_Unique.tools.stock.label>coronha</Gun_RailgunMKI_Unique.tools.stock.label>
+	<Gun_RailgunMKI_Unique.tools.barrel.label>cano</Gun_RailgunMKI_Unique.tools.barrel.label>
+	<Gun_RailgunMKI_Unique.verbs.Verb_Shoot.label>canhão eletromagnético único</Gun_RailgunMKI_Unique.verbs.Verb_Shoot.label>
+</LanguageData>

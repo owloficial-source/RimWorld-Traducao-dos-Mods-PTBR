@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CP_LShirt.label>camisa</CP_LShirt.label>
+  <CP_LShirt.description>Uma camisa simples de mangas compridas.</CP_LShirt.description>
+  <CP_UCShirt.label>camisa tática camuflada urbana</CP_UCShirt.label>
+  <CP_UCShirt.description>Uma camisa de mangas compridas com estampa de camuflagem urbana, projetada para atividades táticas.</CP_UCShirt.description>
+  <CP_UCPants.label>calça tática camuflada urbana</CP_UCPants.label>
+  <CP_UCPants.description>Calças de combate com estampa de camuflagem urbana em tons de cinza-claro, cinza e preto.</CP_UCPants.description>
+  <CP_GCShirt.label>camisa tática camuflada de floresta</CP_GCShirt.label>
+  <CP_GCShirt.description>Uma camisa de mangas compridas com estampa de camuflagem de floresta, projetada para atividades táticas.</CP_GCShirt.description>
+  <CP_GCPants.label>calça tática camuflada de floresta</CP_GCPants.label>
+  <CP_GCPants.description>Calças de combate com estampa de camuflagem de floresta.</CP_GCPants.description>
+  <CP_KevlarTShirt.label>Camiseta de Kevlar</CP_KevlarTShirt.label>
+  <CP_KevlarTShirt.description>Pode ser usada discretamente sob a maioria das roupas comuns. Resiste à maioria dos projéteis de até .45 ACP.</CP_KevlarTShirt.description>
+  <CP_KevlarVest.label>Colete de Kevlar</CP_KevlarVest.label>
+  <CP_KevlarVest.description>Um colete leve que protege o torso e resiste à maioria dos projéteis de até .45 ACP.</CP_KevlarVest.description>
+  <CP_KevlarJL.label>jaqueta leve de Kevlar</CP_KevlarJL.label>
+  <CP_KevlarJL.description>Proteção pessoal para quem se preocupa com a aparência. Esta jaqueta leve de Kevlar tem um revestimento de náilon que imita uma jaqueta comum.</CP_KevlarJL.description>
+  <CP_KevlarJM.label>jaqueta de Kevlar</CP_KevlarJM.label>
+  <CP_KevlarJM.description>Proteção pessoal para quem se preocupa com a aparência. Esta jaqueta média de Kevlar tem um revestimento de náilon que imita uma jaqueta comum.</CP_KevlarJM.description>
+  <CP_KevlarJH.label>jaqueta pesada de Kevlar</CP_KevlarJH.label>
+  <CP_KevlarJH.description>Proteção pessoal para quem se preocupa com a aparência. Esta jaqueta pesada de Kevlar tem um revestimento de náilon que imita uma jaqueta comum.</CP_KevlarJH.description>
+  <CP_Kevlar_Pants.label>calças de Kevlar</CP_Kevlar_Pants.label>
+  <CP_Kevlar_Pants.description>Armadura leve para as pernas.</CP_Kevlar_Pants.description>
+  <CP_Apparel_FlakVest.label>colete à prova de estilhaços</CP_Apparel_FlakVest.label>
+  <CP_Apparel_FlakVest.description>Proteção padrão para soldados em combate. O colete à prova de estilhaços foi projetado para deter disparos de armas leves e fragmentos de granada, mas apenas reduz a velocidade dos projéteis de fuzis de assalto.</CP_Apparel_FlakVest.description>
+  <CP_Flack_Pants.label>calça à prova de estilhaços</CP_Flack_Pants.label>
+  <CP_Flack_Pants.description>Proteção padrão para soldados em combate. Estas calças à prova de estilhaços foram projetadas para deter disparos de armas leves e fragmentos de granada, mas apenas reduzem a velocidade dos projéteis de fuzis de assalto.</CP_Flack_Pants.description>
+  <Apparel_DoorgunnersVest.label>colete de artilheiro</Apparel_DoorgunnersVest.label>
+  <Apparel_DoorgunnersVest.description>Proteção reforçada para posições fixas, como ninhos de metralhadora e portas de helicóptero.</Apparel_DoorgunnersVest.description>
+  <CP_MGBodysuit.label>MetalGear™ MRK-I</CP_MGBodysuit.label>
+  <CP_MGBodysuit.description>Armadura de placas laminadas de epóxi, dividida em módulos que cobrem os braços, o torso e as costas. É grande, volumosa e quente, mas oferece excelente proteção.</CP_MGBodysuit.description>
+  <CP_MGPants.label>calças MetalGear™</CP_MGPants.label>
+  <CP_MGPants.description>Armadura de placas laminadas de epóxi para as pernas.</CP_MGPants.description>
+  <CP_GB_BodySuit.label>macacão Gibson Battlegear™</CP_GB_BodySuit.label>
+  <CP_GB_BodySuit.description>Macacão no estilo edgerunner. Feito para funcionar, com um toque de estilo e sensualidade.</CP_GB_BodySuit.description>
+  <CP_GBjeans.label>jeans blindados Gibson Battlegear™</CP_GBjeans.label>
+  <CP_GBjeans.description>Conteúdo e estilo. É preciso ter boa aparência enquanto se faz o trabalho, mas estilo não serve de nada se você estiver morto. Os jeans desbotados e blindados da Gibson Battlegear resolvem isso com placas rígidas no estilo MetalGear nos pontos mais vulneráveis.</CP_GBjeans.description>
+  <CP_GBpants.label>calças de uniforme Gibson Battlegear™</CP_GBpants.label>
+  <CP_GBpants.description>As calças de uniforme Gibson Battlegear™ estão prontas para o serviço. Têm o clássico modelo de seis bolsos, assento e joelhos reforçados e uma aba ajustável na cintura. Os tornozelos com cordão são práticos e adaptáveis a qualquer situação. Confortáveis e funcionais, são ideais para o dia a dia, o trabalho ou o combate.</CP_GBpants.description>
+  <CP_GBgreaves.label>grevas Gibson Battlegear™</CP_GBgreaves.label>
+  <CP_GBgreaves.description>Grevas Gibson Battlegear com placas rígidas no estilo MetalGear para proteger as canelas.</CP_GBgreaves.description>
+  <CP_GBTShirt.label>camiseta blindada Gibson Battlegear™</CP_GBTShirt.label>
+  <CP_GBTShirt.description>A camiseta blindada Gibson Battlegear permite manter um visual elegante, profissional e descontraído.</CP_GBTShirt.description>
+  <CP_GB_Jacket.label>jaqueta blindada Gibson Battlegear™</CP_GB_Jacket.label>
+  <CP_GB_Jacket.description>Leve a sério com a jaqueta blindada Gibson Battlegear™. Pronta para o combate, ela combina todo o estilo edgerunner com a proteção adicional de placas rígidas de plasteel nos pontos necessários.</CP_GB_Jacket.description>
+  <CP_HvyLeather_Jacket.label>jaqueta de couro reforçado</CP_HvyLeather_Jacket.label>
+  <CP_HvyLeather_Jacket.description>Boa contra escoriações e facas, entre outras coisas. Um projétil de .38, porém, provavelmente vai despedaçar você.</CP_HvyLeather_Jacket.description>
+  <CP_HvyLeather_Pants.label>calças de couro reforçado</CP_HvyLeather_Pants.label>
+  <CP_HvyLeather_Pants.description>Boa contra escoriações e facas, entre outras coisas. Um projétil de .38, porém, provavelmente vai despedaçar você.</CP_HvyLeather_Pants.description>
+  <CP_TrenchCoat.label>sobretudo</CP_TrenchCoat.label>
+  <CP_TrenchCoat.description>Este sobretudo tem alças nos ombros e argolas em D. As alças servem para prender dragonas ou outras insígnias de patente. Ao contrário de um mito popular, as argolas em D não foram feitas para prender granadas de mão: originalmente, serviam para pendurar bolsas de mapas, espadas ou outros equipamentos no cinto. Esse estilo foi apelidado de “casaco de trincheira” pelos soldados da linha de frente. Os sobretudos têm bolsos grandes para mapas e abas e aberturas estrategicamente posicionadas para ajudar a controlar o odor e o calor.</CP_TrenchCoat.description>
+  <CP_GreatCoat.label>capote</CP_GreatCoat.label>
+  <CP_GreatCoat.description>O capote, também conhecido como sobretudo militar, é uma peça longa, geralmente de lã, feita para aquecer e proteger contra o clima. A gola e os punhos podem ser virados para proteger o rosto e as mãos do frio e da chuva. A capa curta sobre os ombros oferece aquecimento adicional e repele a água quando feita de material impermeável.</CP_GreatCoat.description>
+  <CP_GreatCoatSMI.label>capote blindado SMI</CP_GreatCoatSMI.label>
+  <CP_GreatCoatSMI.description>Para guardas e soldados que trabalham em condições frias, mas não extremas o bastante para exigir equipamento de combate completo, existe o capote blindado SMI. Ele também é distribuído aos guardas corporativos da SovOil em situações públicas nas quais o traje Sternmeyer seria inadequado. O capote, com armadura integrada, protege contra temperaturas de até -20 °C, ventos fortes e chuva. Quando abotoado, cobre praticamente todo o corpo. É possível usar cintos e coldres por cima, mas geralmente não se acrescenta outra armadura. O capote tem cinto na cintura e está disponível em verde-oliva, marrom ou preto.</CP_GreatCoatSMI.description>
+  <CP_Eji_Jacket.label>jaqueta blindada Eji</CP_Eji_Jacket.label>
+  <CP_Eji_Jacket.description>A aparência diz tudo, e a Eji sabe capturá-la em suas peças. Esta jaqueta transmite confiança e bom gosto.</CP_Eji_Jacket.description>
+  <CP_EjiCloak.label>capa blindada Eji</CP_EjiCloak.label>
+  <CP_EjiCloak.description>A capa blindada da Eji foi feita para o edgerunner que está sempre em movimento.</CP_EjiCloak.description>
+  <CP_EjiJeans.label>Eji de grife jeans</CP_EjiJeans.label>
+  <CP_EjiJeans.description>Os jeans de grife da Eji oferecem o estilo de alta tecnologia que os edgerunners procuram. São parte da imagem de confiança e bom gosto da marca.</CP_EjiJeans.description>
+  <CP_Takanaka_Jacket.label>jaqueta Takanaka</CP_Takanaka_Jacket.label>
+  <CP_Takanaka_Jacket.description>Este casaco ultramoderno da Takanaka deixa você pronto para uma aquisição hostil. É feito de algodão e forrado com a nova seda-aranha da Biotechnica, tão resistente quanto couro.</CP_Takanaka_Jacket.description>
+  <Apparel_Takanaka_Shirt.label>camisa executiva monogramada Takanaka</Apparel_Takanaka_Shirt.label>
+  <Apparel_Takanaka_Shirt.description>A essência do espírito samurai está presente na camisa executiva monogramada da Takanaka. Sóbria e precisa, ela demonstra que um verdadeiro mestre dos negócios deve seguir não apenas o caminho da espada, mas também o caminho da arte.</Apparel_Takanaka_Shirt.description>
+  <CP_Takanaka_Pants.label>calças executivas Takanaka</CP_Takanaka_Pants.label>
+  <CP_Takanaka_Pants.description>Sem truques, tecidos sintéticos sofisticados ou qualquer coisa supérflua. A linha executiva da Takanaka não precisa de nada disso, e estas calças não são exceção.</CP_Takanaka_Pants.description>
+  <CP_LinearFrameSigma.label>estrutura linear Sigma</CP_LinearFrameSigma.label>
+  <CP_LinearFrameSigma.description>Uma estrutura linear se parece com um colete de metal moldado ao corpo. Ela é conectada diretamente aos músculos e aos ossos por uma interface neural. Essas estruturas assumem parte do esforço e ainda permitem que você sinta o bastante para avaliar o peso que está levantando e controlá-lo.</CP_LinearFrameSigma.description>
+  <CP_LinearFrameBeta.label>estrutura linear Beta</CP_LinearFrameBeta.label>
+  <CP_LinearFrameBeta.description>Uma estrutura linear se parece com um colete de metal moldado ao corpo. Ela é conectada diretamente aos músculos e aos ossos por uma interface neural. Essas estruturas assumem parte do esforço e ainda permitem que você sinta o bastante para avaliar o peso que está levantando e controlá-lo.</CP_LinearFrameBeta.description>
+  <CP_LinearFrameOmega.label>estrutura linear Omega</CP_LinearFrameOmega.label>
+  <CP_LinearFrameOmega.description>Uma estrutura linear se parece com um colete de metal moldado ao corpo. Ela é conectada diretamente aos músculos e aos ossos por uma interface neural. Essas estruturas assumem parte do esforço e ainda permitem que você sinta o bastante para avaliar o peso que está levantando e controlá-lo.</CP_LinearFrameOmega.description>
+  <CP_MM78TShirt.label>camiseta Militech M78 RPA</CP_MM78TShirt.label>
+  <CP_MM78TShirt.description>A Militech usou tecnologia avançada de polímeros para criar uma nova geração de armadura pessoal. Embora não seja tão resistente quanto outras armaduras do mercado, ela não é vulnerável a munição perfurante padrão nem a armas cortantes. Esta camiseta é a camada inferior do conjunto de armadura pessoal M78 Revised e foi projetada para ser usada com o colete e a jaqueta M78.</CP_MM78TShirt.description>
+  <CP_MM1Vest.label>colete blindado Militech M1</CP_MM1Vest.label>
+  <CP_MM1Vest.description>Distribuído pela primeira vez às tropas norte-americanas durante a Segunda Guerra Sul-Americana, este ainda é um dos modelos de armadura pessoal mais usados e distribuídos entre soldados e forças de segurança. Além das alças para prender equipamentos de suporte de carga, a armadura tem várias pequenas presilhas e alças para guardar cartuchos avulsos ou outros equipamentos.</CP_MM1Vest.description>
+  <CP_MM78Vest.label>colete de combate Militech M78</CP_MM78Vest.label>
+  <CP_MM78Vest.description>A Militech usou tecnologia avançada de polímeros para criar uma nova geração de armadura pessoal. Embora não seja tão resistente quanto outras armaduras do mercado, ela não é vulnerável a munição perfurante padrão nem a armas cortantes. Este colete é a camada intermediária do conjunto M78 Revised e foi projetado para ser usado com a camiseta e a jaqueta M78.</CP_MM78Vest.description>
+  <CP_MM78Jacket.label>jaqueta blindada Militech M78</CP_MM78Jacket.label>
+  <CP_MM78Jacket.description>A Militech usou tecnologia avançada de polímeros para criar uma nova geração de armadura pessoal. Embora não seja tão resistente quanto outras armaduras do mercado, ela não é vulnerável a munição perfurante padrão nem a armas cortantes. Esta jaqueta é a camada superior do conjunto M78 Revised e foi projetada para ser usada com o colete e a camiseta M78.</CP_MM78Jacket.description>
+  <CP_MEMA1_Armor.label>Militech EMA-1 "Softshell"</CP_MEMA1_Armor.label>
+  <CP_MEMA1_Armor.description>A armadura EMA-1 da Militech é um traje completo de proteção moderna, capaz de suportar muito dano e ainda manter uma aparência ameaçadora.</CP_MEMA1_Armor.description>
+  <CP_SCWCO_Armor.label>traje de combate para clima frio Sternmeyer</CP_SCWCO_Armor.label>
+  <CP_SCWCO_Armor.description>A Sternmeyer AG, fabricante alemã de armas leves que fornece equipamentos a organizações militares do mundo todo, desenvolveu uma nova geração de trajes de combate para o inverno com materiais isolantes e resistentes e tecidos reativos. O modelo mais recente, G-12, oferece excelente isolamento e resistência ao vento e à água, sem deixar de ser fino e permitir boa mobilidade. Seu tecido reativo libera o excesso de calor durante o esforço sem comprometer o isolamento. O traje protege soldados em temperaturas de até -70 °C e sob ventos fortes, mas não é recomendado para temperaturas ainda mais baixas.</CP_SCWCO_Armor.description>
+  <Apparel_MGCombat_Armor.label>armadura de combate MedicGear</Apparel_MGCombat_Armor.label>
+  <Apparel_MGCombat_Armor.description>Com as mais recentes tecnologias de computação, medicina e blindagem, o MedicGear da Bodyweight Systems foi projetado para ajudar profissionais de saúde em qualquer lugar. Conta com o aval da Trauma Team, Inc. e do serviço de Busca e Resgate de RimWorld! A base do MedicGear é uma armadura rígida, equipada com um computador Hybrid MedicWear e várias funções adicionais. Sensores e programas permitem usá-lo como analisador de drogas e scanner tecnológico, ajudando o médico a identificar a condição do paciente e os implantes cibernéticos que ele possui. Um módulo na cintura também contém diversas bandagens compressivas e outros suprimentos.</Apparel_MGCombat_Armor.description>
+  <CP_Esporma_Armor.label>traje ambiental Esporma</CP_Esporma_Armor.label>
+  <CP_Esporma_Armor.description>Hazmat.</CP_Esporma_Armor.description>
+</LanguageData>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <InstallScratchers_CP.label>instalar garras retráteis</InstallScratchers_CP.label>
+  <InstallScratchers_CP.description>Instala garras retráteis.</InstallScratchers_CP.description>
+  <InstallScratchers_CP.jobString>Instalando garras retráteis.</InstallScratchers_CP.jobString>
+  <InstallRippers_CP.label>instalar garras de combate</InstallRippers_CP.label>
+  <InstallRippers_CP.description>Instala garras de combate.</InstallRippers_CP.description>
+  <InstallRippers_CP.jobString>Instalando garras de combate.</InstallRippers_CP.jobString>
+  <InstallWolvers_CP.label>instalar garras de pulso</InstallWolvers_CP.label>
+  <InstallWolvers_CP.description>Instala garras de pulso.</InstallWolvers_CP.description>
+  <InstallWolvers_CP.jobString>Instalando garras de pulso.</InstallWolvers_CP.jobString>
+  <InstallBigKnucks_CP.label>instalar socos reforçados</InstallBigKnucks_CP.label>
+  <InstallBigKnucks_CP.description>Instala socos reforçados.</InstallBigKnucks_CP.description>
+  <InstallBigKnucks_CP.jobString>Instalando socos reforçados.</InstallBigKnucks_CP.jobString>
+  <InstallSubdermalArmor.label>instalar blindagem subdérmica</InstallSubdermalArmor.label>
+  <InstallSubdermalArmor.description>Instala blindagem subdérmica.</InstallSubdermalArmor.description>
+  <InstallSubdermalArmor.jobString>Instalando blindagem subdérmica.</InstallSubdermalArmor.jobString>
+  <InstallFaceplate.label>instalar placa facial</InstallFaceplate.label>
+  <InstallFaceplate.description>Instala placa facial.</InstallFaceplate.description>
+  <InstallFaceplate.jobString>Instalando placa facial.</InstallFaceplate.jobString>
+  <InstallCowlplate.label>instalar placa craniana</InstallCowlplate.label>
+  <InstallCowlplate.description>Instala placa craniana.</InstallCowlplate.description>
+  <InstallCowlplate.jobString>Instalando placa craniana.</InstallCowlplate.jobString>
+  <InstallTorsoplate.label>instalar placa torácica</InstallTorsoplate.label>
+  <InstallTorsoplate.description>Instala placa torácica.</InstallTorsoplate.description>
+  <InstallTorsoplate.jobString>Instalando placa torácica.</InstallTorsoplate.jobString>
+  <InstallCOTargettingScope.label>instalar mira ciberóptica</InstallCOTargettingScope.label>
+  <InstallCOTargettingScope.description>Instala mira ciberóptica.</InstallCOTargettingScope.description>
+  <InstallCOTargettingScope.jobString>Instalando mira ciberóptica.</InstallCOTargettingScope.jobString>
+  <InstallOptishields.label>instalar optivisores blindados</InstallOptishields.label>
+  <InstallOptishields.description>Instala optivisores blindados.</InstallOptishields.description>
+  <InstallOptishields.jobString>Instalando optivisores blindados.</InstallOptishields.jobString>
+  <InstallAmplifiedHearing.label>instalar audição cibernética ampliada</InstallAmplifiedHearing.label>
+  <InstallAmplifiedHearing.description>Instala audição cibernética ampliada.</InstallAmplifiedHearing.description>
+  <InstallAmplifiedHearing.jobString>Instalando audição cibernética ampliada.</InstallAmplifiedHearing.jobString>
+  <InstallCyberLiver_CP.label>instalar fígado cibernético</InstallCyberLiver_CP.label>
+  <InstallCyberLiver_CP.description>Instala fígado cibernético.</InstallCyberLiver_CP.description>
+  <InstallCyberLiver_CP.jobString>Instalando fígado cibernético.</InstallCyberLiver_CP.jobString>
+  <InstallCyberLiver2_CP.label>instalar fígado cibernético II</InstallCyberLiver2_CP.label>
+  <InstallCyberLiver2_CP.description>Instala fígado cibernético II.</InstallCyberLiver2_CP.description>
+  <InstallCyberLiver2_CP.jobString>Instalando fígado cibernético II.</InstallCyberLiver2_CP.jobString>
+  <InstallCyberHeart_CP.label>instalar o coração Pacesetter Sport</InstallCyberHeart_CP.label>
+  <InstallCyberHeart_CP.description>Instala o coração Pacesetter Sport.</InstallCyberHeart_CP.description>
+  <InstallCyberHeart_CP.jobString>Instalando o coração Pacesetter Sport.</InstallCyberHeart_CP.jobString>
+  <InstallCyberHeart2_CP.label>instalar o coração Pacesetter 2000</InstallCyberHeart2_CP.label>
+  <InstallCyberHeart2_CP.description>Instala o coração Pacesetter 2000.</InstallCyberHeart2_CP.description>
+  <InstallCyberHeart2_CP.jobString>Instalando o coração Pacesetter 2000.</InstallCyberHeart2_CP.jobString>
+  <InstallCyberLung_CP.label>instalar pulmão aprimorado</InstallCyberLung_CP.label>
+  <InstallCyberLung_CP.description>Instala pulmão aprimorado.</InstallCyberLung_CP.description>
+  <InstallCyberLung_CP.jobString>Instalando pulmão aprimorado.</InstallCyberLung_CP.jobString>
+  <InstallCyberLung2_CP.label>instalar pulmão aprimorado série 2</InstallCyberLung2_CP.label>
+  <InstallCyberLung2_CP.description>Instala pulmão aprimorado série 2.</InstallCyberLung2_CP.description>
+  <InstallCyberLung2_CP.jobString>Instalando pulmão aprimorado série 2.</InstallCyberLung2_CP.jobString>
+</LanguageData>

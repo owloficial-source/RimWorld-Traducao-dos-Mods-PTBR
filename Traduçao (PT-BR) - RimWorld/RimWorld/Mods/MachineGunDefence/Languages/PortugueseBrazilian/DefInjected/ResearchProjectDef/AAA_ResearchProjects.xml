@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AAA_ResearchTab.label>AAA</AAA_ResearchTab.label>
+  <AAA_Embrausure.label>Armas com seteira</AAA_Embrausure.label>
+  <AAA_Embrausure.description>Permite construir torretas protegidas por seteira.</AAA_Embrausure.description>
+  <AAA_Autocannon.label>Canhões automáticos</AAA_Autocannon.label>
+  <AAA_Autocannon.description>Permite fabricar o canhão Oerlikon de 20 mm e o Bofors de 40 mm.</AAA_Autocannon.description>
+  <AAA_MultipleAutocannon.label>Canhões automáticos duplos</AAA_MultipleAutocannon.label>
+  <AAA_MultipleAutocannon.description>Permite acoplar dois canhões automáticos para formar um canhão geminado.</AAA_MultipleAutocannon.description>
+  <AAA_QuadAutocannon.label>Canhões automáticos quádruplos</AAA_QuadAutocannon.label>
+  <AAA_QuadAutocannon.description>Permite fabricar um canhão quádruplo a partir de quatro caixas de armas.</AAA_QuadAutocannon.description>
+  <AAA_Gatling.label>Armas Gatling</AAA_Gatling.label>
+  <AAA_Gatling.description>Permite fabricar torreta CIWS e armas Gatling.</AAA_Gatling.description>
+</LanguageData>

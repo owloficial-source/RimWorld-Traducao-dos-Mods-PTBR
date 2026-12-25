@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CIWS_Turret.label>Torreta C-RAM</CIWS_Turret.label>
+  <CIWS_Turret.description>Uma torreta de sistema de armas de curto alcance. Dispara automaticamente contra inimigos proximos. Sua inteligencia improvisada nao consegue derrubar projeteis inimigos. Explode quando danificada.</CIWS_Turret.description>
+  <Bullet_CIWS_turret.label>Projeteis improvisados de torreta</Bullet_CIWS_turret.label>
+  <Gun_CIWS_turret.label>Arma de torreta C-RAM</Gun_CIWS_turret.label>
+  <Gun_CIWS_turret.description>Arma improvisada acoplada a uma torreta.</Gun_CIWS_turret.description>
+</LanguageData>

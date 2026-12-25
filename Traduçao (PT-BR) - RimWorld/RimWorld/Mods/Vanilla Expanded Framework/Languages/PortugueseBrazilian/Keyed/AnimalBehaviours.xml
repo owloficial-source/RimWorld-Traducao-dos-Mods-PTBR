@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+
+
+	<NocturnalAnimals.BodyClock>Relógio corporal</NocturnalAnimals.BodyClock>
+	<NocturnalAnimals.BodyClock_Description>Determina quando o animal dorme e quando está acordado.  \n  \n   Animais diurnos dormem durante a noite e estão acordados durante o dia, enquanto os animais noturnos dormem durante o dia e estão acordados durante a noite. Os animais crepusculares são principalmente ativos durante o crepúsculo.</NocturnalAnimals.BodyClock_Description>
+
+	<NocturnalAnimals.BodyClock_Diurnal>Diurno</NocturnalAnimals.BodyClock_Diurnal>
+	<NocturnalAnimals.BodyClock_Nocturnal>Noturno</NocturnalAnimals.BodyClock_Nocturnal>
+	<NocturnalAnimals.BodyClock_Crepuscular>Crepuscular</NocturnalAnimals.BodyClock_Crepuscular>
+
+
+	<VEF_AsexualHatched> {0}   reproduziu assexualmente.</VEF_AsexualHatched>
+	<VEF_AsexualCloning> {0}   se clonou.</VEF_AsexualCloning>
+	<VEF_AsexualHatchedEgg> {0}   tem esporulado.</VEF_AsexualHatchedEgg>
+	<VEF_NotTameable>Esta criatura é incomparável.</VEF_NotTameable>
+	<VEF_TimeToMetamorphosis>Hora da metamorfose:   {0}  </VEF_TimeToMetamorphosis>
+	
+	<VEF_WarningEggExplodes>Aviso, este ovo explode quando eclode!</VEF_WarningEggExplodes>
+	
+	<VEF_TimeToDie>O animal expira em:   {0}  </VEF_TimeToDie>
+	
+	<VEF_DisableAnimal>Desactivar   {0}  </VEF_DisableAnimal>
+	
+	<VEF_StomachContents> {0}   criaturas engolidas inteiras.</VEF_StomachContents>
+	<VEF_DigestionTime>Será consumido em   {0} </VEF_DigestionTime>
+	
+	<VEF_TerrainsNeedsDiggable>O terreno precisa ser escavado para fazer isso.</VEF_TerrainsNeedsDiggable>
+	
+	<VEF_WhileCaravaning>Enquanto cavalga, produz   {0}     {1}    todos:</VEF_WhileCaravaning>
+	
+	
+	
+	<VCE_AffectsAllAnimalMods>Estas opções de comportamento animal afectarão todos os mods animais que partilham código do Quadro Expandido de Baunilha</VCE_AffectsAllAnimalMods>
+	<VCE_CorpseDecayingEffectOption>Permitir a decomposição mecânica de cadáveres (por exemplo, efeito da lesma Helixien)</VCE_CorpseDecayingEffectOption>
+	<VCE_DigWhenHungryOption>Permitir escavar quando a mecânica faminta (por exemplo, Frostmites cavando cadáveres)</VCE_DigWhenHungryOption>
+	<VCE_DigPeriodicallyOption>Permite que os animais cavem para coisas periodicamente</VCE_DigPeriodicallyOption>
+	<VCE_AnimalParticlesOption>Permitir partículas animais (gás e sujidade)</VCE_AnimalParticlesOption>
+	<VCE_AsexualReproductionOption>Permitir a reprodução assexuada</VCE_AsexualReproductionOption>
+	<VFE_AsexualReproductionDisabled>Reprodução assexuada desactivada através de opções mod</VFE_AsexualReproductionDisabled>
+	<VCE_BlinkMechanicsOption>Permitir mecânica de "piscar" (por exemplo, Skiphounds)</VCE_BlinkMechanicsOption>
+	<VCE_BuildPeriodicallyOption>Permitir animais construindo coisas (por exemplo, castores construindo barragens)</VCE_BuildPeriodicallyOption>	
+	<VCE_ChargeBatteriesOption>Permitir que os animais recargam baterias próximas ou reabastecimento</VCE_ChargeBatteriesOption>
+	<VCE_ExplodingEggsOption>Permitir ovos de animais que explodem (como dragões)</VCE_ExplodingEggsOption>
+	<VCE_HoveringOption>Permitir a "cobertura" dos animais, ignorando os custos de movimentação do terreno e a análise das águas</VCE_HoveringOption>
+	<VCE_GraphicChangingOption>Permitir animais mudando gráficos (por exemplo, Camaleão Yak)</VCE_GraphicChangingOption>
+	<VCE_EffecterOption>Permite que os animais causem problemas, estados mentais ou pensamentos</VCE_EffecterOption>
+	<VCE_RegenerationOption>Permitir a regeneração da saúde (activa e passiva)</VCE_RegenerationOption>
+	<VCE_ResurrectionOption>Permitir que os animais ressuscitem automaticamente (por exemplo Phoenix Owlcat)</VCE_ResurrectionOption>
+	<VCE_UntameableOption>Permitir que alguns animais sejam incomparáveis</VCE_UntameableOption>
+	<VEF_AnimalsSearch>Procurar:</VEF_AnimalsSearch>
+	
+	
+	
+	<VEF_BillRequiresMass>Requer   {0}   Kg massa total</VEF_BillRequiresMass>
+</LanguageData>

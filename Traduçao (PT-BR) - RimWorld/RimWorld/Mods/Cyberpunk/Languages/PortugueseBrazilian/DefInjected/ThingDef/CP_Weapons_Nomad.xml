@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Gun_N357AP_CP.label>pistola automática .357</Gun_N357AP_CP.label>
+  <Gun_N357AP_CP.description>Pistola .357 — baseada na Colt M1911, esta pistola é resistente e fácil de usar.</Gun_N357AP_CP.description>
+  <Gun_N357RM_CP.label>revólver .357</Gun_N357RM_CP.label>
+  <Gun_N357RM_CP.description>Revólver .357 — uma arma de tambor simples que usa carregadores em meia-lua para recarga rápida. É frequentemente usada por nômades para autodefesa. Tem boa estabilidade balística e penetração razoável, além de ser muito fácil de operar.</Gun_N357RM_CP.description>
+  <Gun_N357R_CP.label>revólver .44</Gun_N357R_CP.label>
+  <Gun_N357R_CP.description>Revólver .44 — este modelo é baseado no clássico revólver Colt de armação grande.</Gun_N357R_CP.description>
+  <Gun_NSTEN.label>STEN</Gun_NSTEN.label>
+  <Gun_NSTEN.description>Submetralhadora .357 Magnum — STEN é um termo genérico usado por nômades para qualquer submetralhadora caseira, em homenagem à arma Sten original. O nome STEN é formado pelos sobrenomes dos principais projetistas, o major Reginald Shepherd e Harold Turpin, e por Enfield (EN).</Gun_NSTEN.description>
+  <Gun_N9mmAP.label>pistola de assalto 9 mm</Gun_N9mmAP.label>
+  <Gun_N9mmAP.description>Pistola 9 mm — baseada na Calico M950, esta versão foi aprimorada para ser resistente e confiável.</Gun_N9mmAP.description>
+  <Gun_NSMG.label>submetralhadora 9 mm</Gun_NSMG.label>
+  <Gun_NSMG.description>Submetralhadora 9 mm — baseada na Calico M950A e configurada de forma semelhante à pistola M950, mas com coronha rebatível e equilibrada para um grande carregador helicoidal. Tende a emperrar quando disparada por longos períodos.</Gun_NSMG.description>
+  <Gun_N9mmRifle.label>rifle 9 mm</Gun_N9mmRifle.label>
+  <Gun_N9mmRifle.description>Rifle 9 mm — um fuzil de assalto nômade baseado nos rifles Calico Liberty. Vem com bipé removível.</Gun_N9mmRifle.description>
+  <Gun_NLongRifle.label>rifle longo</Gun_NLongRifle.label>
+  <Gun_NLongRifle.description>Rifle de precisão 15 mm — embora a adoção do cartucho 15 mm BMG nunca tenha sido totalmente implementada, muitas armas foram projetadas e fabricadas para acompanhar a tendência. Os nômades usam o 15 mm BMG para tiros de precisão. A mídia os chama de rifles longos nômades. São armas enormes e pesadas, mas capazes de atingir alvos a grandes distâncias.</Gun_NLongRifle.description>
+  <Gun_N357LARifle.label>rifle de ação por alavanca .357</Gun_N357LARifle.label>
+  <Gun_N357LARifle.description>Rifle de ação por alavanca .357 Magnum — baseado em um antigo modelo Winchester, é uma arma precisa e bem equilibrada. O carregador é um tubo fixo sob o cano, abastecido com três cartuchos de cada vez.</Gun_N357LARifle.description>
+  <Gun_N357LLARifle.label>rifle de ação por alavanca .44</Gun_N357LLARifle.label>
+  <Gun_N357LLARifle.description>Rifle de ação por alavanca .44 Magnum — carregado por nômades que procuram um pouco mais de potência. É semelhante em todos os aspectos à versão .357 Magnum, exceto pelo calibre.</Gun_N357LLARifle.description>
+  <Gun_N357ALRifle.label>rifle semiautomático .357</Gun_N357ALRifle.label>
+  <Gun_N357ALRifle.description>Fuzil de assalto .357 — baseado no mesmo conceito da Uzi ou da AK-47, é usado por nômades que esperam confiabilidade e usam bastante suas armas.</Gun_N357ALRifle.description>
+  <Gun_N762ALRifle.label>rifle semiautomático 7,62 mm</Gun_N762ALRifle.label>
+  <Gun_N762ALRifle.description>Fuzil de assalto 7,62 mm — cópia de quarta ou quinta geração de um modelo original, é um sobrevivente consagrado do século XX, pouco diferente de seus predecessores.</Gun_N762ALRifle.description>
+  <Gun_NScattergun.label>escopeta de cano serrado</Gun_NScattergun.label>
+  <Gun_NScattergun.description>Escopeta calibre 12 — usada por péssimos atiradores e por quem não se importa muito com o que vai acertar. Pegue uma escopeta comum de carregamento pela culatra e serre cerca de 30 cm do cano. O resultado é uma arma brutal a curta distância, sem alcance real e com uma dispersão do tamanho de uma porta de garagem. Não é difícil encontrar uma dessas maravilhas caseiras, mas uma nova de fábrica é quase impossível — a menos que você mesmo a faça.</Gun_NScattergun.description>
+  <Gun_NHandCrossbow.label>besta de mão</Gun_NHandCrossbow.label>
+  <Gun_NHandCrossbow.description>Besta — esta arma nômade é semelhante a uma pistola, mas dispara virotes e tem alcance menor. Pode ser útil para caçar animais pequenos.</Gun_NHandCrossbow.description>
+</LanguageData>

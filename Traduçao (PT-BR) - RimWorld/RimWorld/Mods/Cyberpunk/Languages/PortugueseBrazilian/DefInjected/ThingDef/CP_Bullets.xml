@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <TrainingBullet.label>projétil de treinamento</TrainingBullet.label>
+  <Bullet_LaserPistol.label>disparo de pistola a laser</Bullet_LaserPistol.label>
+  <Bullet_357mag_CP.label>projétil .357 Magnum</Bullet_357mag_CP.label>
+  <Bullet_44mag_CP.label>projétil .44 Magnum</Bullet_44mag_CP.label>
+  <Bullet_35mmFF_CP.label>projétil fragmentador flechette de 3,5 mm</Bullet_35mmFF_CP.label>
+  <Bullet_45mm_CP.label>projétil calibre 4,5 mm</Bullet_45mm_CP.label>
+  <Bullet_5mm_CP.label>projétil calibre 5 mm</Bullet_5mm_CP.label>
+  <Bullet_6mm_CP.label>projétil 6 mm</Bullet_6mm_CP.label>
+  <Bullet_65mm_CP.label>projétil híbrido de 6,5 mm</Bullet_65mm_CP.label>
+  <Bullet_65mmc_CP.label>projétil encartuchado de 6,5 mm</Bullet_65mmc_CP.label>
+  <Bullet_6x45mm_CP.label>projétil 6 × 45 mm</Bullet_6x45mm_CP.label>
+  <Bullet_30_06_CP.label>projétil .30-06</Bullet_30_06_CP.label>
+  <Bullet_7mmWSM_CP.label>projétil 7 mm WSM</Bullet_7mmWSM_CP.label>
+  <Bullet_9mm_CP.label>projétil 9 mm</Bullet_9mm_CP.label>
+  <Bullet_10mm_CP.label>projétil 10 mm</Bullet_10mm_CP.label>
+  <Bullet_357Mmag_CP.label>projétil .357 Magnum</Bullet_357Mmag_CP.label>
+  <Bullet_10mmAR_CP.label>projétil 10 mm AR</Bullet_10mmAR_CP.label>
+  <Bullet_11mm_CP.label>projétil 11 mm</Bullet_11mm_CP.label>
+  <Bullet_12mm_CP.label>projétil 12 mm</Bullet_12mm_CP.label>
+  <Bullet_14mm_CP.label>projétil 14 mm</Bullet_14mm_CP.label>
+  <Bullet_15mm_CP.label>projétil 15 mm</Bullet_15mm_CP.label>
+  <Bullet_15mmBMG_CP.label>projétil 15 mm BMG</Bullet_15mmBMG_CP.label>
+  <Bullet_556_CP.label>projétil 5,56 mm</Bullet_556_CP.label>
+  <Bullet_762_CP.label>projétil 7,62 mm</Bullet_762_CP.label>
+  <Bullet_15mmNiCd_CP.label>projétil de níquel-cádmio de 15 mm</Bullet_15mmNiCd_CP.label>
+  <Bullet_eap_CP.label>projétil acelerado por eletrodo</Bullet_eap_CP.label>
+  <Bullet_50BMG_CP.label>projétil .50 BMG</Bullet_50BMG_CP.label>
+  <Bullet_10ga_CP.label>cartucho calibre 10</Bullet_10ga_CP.label>
+  <Bullet_12ga_CP.label>cartucho calibre 12</Bullet_12ga_CP.label>
+  <Bullet_20ga_CP.label>cartucho calibre 20</Bullet_20ga_CP.label>
+  <Bullet_AL20_CP.label>cartucho de urânio empobrecido de 20 mm</Bullet_AL20_CP.label>
+  <Bullet_40mmMissile.label>foguete</Bullet_40mmMissile.label>
+  <Bullet_70mmMissile.label>foguete</Bullet_70mmMissile.label>
+  <Proj_RocketGrenade.label>granada de fragmentação</Proj_RocketGrenade.label>
+  <Bullet_30mmPlasma.label>plasma de 30 mm</Bullet_30mmPlasma.label>
+  <Bolt_CP.label>virote de besta</Bolt_CP.label>
+</LanguageData>

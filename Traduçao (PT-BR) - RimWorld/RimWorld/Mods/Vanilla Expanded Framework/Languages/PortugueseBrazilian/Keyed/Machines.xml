@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+
+  <VFEMechForceRecharge>Forçar a Recarga</VFEMechForceRecharge>
+  <VFEMechForceRechargeDesc>Ordene que a máquina associada retorne a esta plataforma para carregar, independentemente do seu nível de bateria atual.</VFEMechForceRechargeDesc>
+  <VFEMechAttachTurret>Anexar torreta</VFEMechAttachTurret>
+  <VFEMechAttachTurretDesc>Construir uma torre no topo desta plataforma móvel. Isto exigirá que um colono forneça recursos iguais ao custo normal de construção daquela torre.</VFEMechAttachTurretDesc>
+  <VFEMechMachineDied>Máquina destruída</VFEMechMachineDied>
+  <VFEMechMachineDiedDesc>Uma das vossas máquinas foi destruída! Você pode desmontar seus restos em uma mesa de usinagem. Para construir uma substituição, um de seus colonos precisará entregar as seguintes partes para sua plataforma:  \n   \n    {0} </VFEMechMachineDiedDesc>
+  <VFEMechNoResources>Não existem recursos suficientes</VFEMechNoResources>
+  <VFEMechNoTurret>Nenhuma torreta móvel ativa</VFEMechNoTurret>
+  <VFEMechReconstruct>Necessário reconstruir a máquina:</VFEMechReconstruct>
+  <VFEMechTurretResources>Precisava construir uma torre:</VFEMechTurretResources>
+  <VFEMechLowerRange>Reduzir o intervalo</VFEMechLowerRange>
+  <VFEMechLowerRangeDesc>Reduza o número de peças que esta máquina irá percorrer.</VFEMechLowerRangeDesc>
+  <VFEMechRaiseRange>Aumentar o intervalo</VFEMechRaiseRange>
+  <VFEMechRaiseRangeDesc>Aumente o número de peças que esta máquina irá viajar.</VFEMechRaiseRangeDesc>
+  <VFEMechStopMachine>Máquina de paragem</VFEMechStopMachine>
+  <VFEMechStopMachineDesc>Parar o progresso desta máquina e forçá-la a voltar à base.</VFEMechStopMachineDesc>
+  <VFEMechStartMachine>Iniciar máquina</VFEMechStartMachine>
+  <VFEMechStartMachineDesc>Liga esta máquina.</VFEMechStartMachineDesc>
+  <VFEMechMachineHitObstacle>A máquina encontrou um obstáculo!</VFEMechMachineHitObstacle>
+  <VFEMechSetArea>Definir área</VFEMechSetArea>
+  <VFEMechSetAreaDesc>Defina a área permitida para todas as máquinas associadas desta plataforma.</VFEMechSetAreaDesc>
+  <VFEMRideableMachineTip>Este dróide é montado. As pessoas em uma caravana irão montar os animais / dróides mais rápidos disponíveis, melhorando a velocidade da caravana como um todo.</VFEMRideableMachineTip>
+	<VFEM.CaravanMachineRanOutPower> {MACHINE_nameDef}   ficou sem energia, e foi deixado para trás.</VFEM.CaravanMachineRanOutPower>
+  <VFEM.DroneGainsName>O nome do drone agora é {0}.</VFEM.DroneGainsName>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<FAFBurnedWoodTile.label>piso de compensado queimado</FAFBurnedWoodTile.label>
+<FAFBurnedWoodTile.description>Piso feito de painéis de compensado queimados.</FAFBurnedWoodTile.description>
+<FAFMetalTileA.label>grade de aço</FAFMetalTileA.label>
+<FAFMetalTileA.description>Este revestimento de aço não é apenas durável, mas também fácil de limpar. A maior parte dos resíduos passa diretamente pela sua superfície perfurada!</FAFMetalTileA.description>
+<FAFMetalTileB.label>painéis metálicos</FAFMetalTileB.label>
+<FAFMetalTileB.description>O projeto destes painéis de aço foi baseado em um estilo popular de revestimento de piso usado em corredores internos de naves espaciais.</FAFMetalTileB.description>
+<FAFTechTile.label>painéis sensores</FAFTechTile.label>
+<FAFTechTile.description>Estes pisos extremamente avançados estão em comunicação ativa uns com os outros. Utilizando sensores integrados e uma rede de alta velocidade, estas peças "inteligentes" podem detectar quando alguém pisa nelas e reagir discretamente para proporcionar a melhor experiência de caminhada possível.</FAFTechTile.description>
+<FAFWoodTile.label>painéis de compensado</FAFWoodTile.label>
+<FAFWoodTile.description>Folhas de compensado prensado. Uma excelente opção de piso barato e temporário durante uma construção.</FAFWoodTile.description>
+</LanguageData>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<sd_bridges_fakeMarsh.label>pântano falso</sd_bridges_fakeMarsh.label>
+<sd_bridges_fakeMarsh.tools.water.label>água</sd_bridges_fakeMarsh.tools.water.label>
+<sd_bridges_fakeMarsh.tools.mud.label>lama</sd_bridges_fakeMarsh.tools.mud.label>
+<sd_bridges_fakeMud.label>lama falsa</sd_bridges_fakeMud.label>
+  <sd_bridges_fakeMud.tools.water.label>água</sd_bridges_fakeMud.tools.water.label>
+  <sd_bridges_fakeMud.tools.mud.label>lama</sd_bridges_fakeMud.tools.mud.label>
+<sd_bridges_fakeWaterDeep.label>água profunda falsa</sd_bridges_fakeWaterDeep.label>
+  <sd_bridges_fakeWaterDeep.tools.water-0.label>água</sd_bridges_fakeWaterDeep.tools.water-0.label>
+  <sd_bridges_fakeWaterDeep.tools.water-1.label>água</sd_bridges_fakeWaterDeep.tools.water-1.label>
+<sd_bridges_fakeWaterMovingChestDeep.label>água corrente profunda falsa</sd_bridges_fakeWaterMovingChestDeep.label>
+  <sd_bridges_fakeWaterMovingChestDeep.tools.water.label>água</sd_bridges_fakeWaterMovingChestDeep.tools.water.label>
+<sd_bridges_fakeWaterMovingShallow.label>água corrente rasa falsa</sd_bridges_fakeWaterMovingShallow.label>
+  <sd_bridges_fakeWaterMovingShallow.tools.water-0.label>água</sd_bridges_fakeWaterMovingShallow.tools.water-0.label>
+  <sd_bridges_fakeWaterMovingShallow.tools.water-1.label>água</sd_bridges_fakeWaterMovingShallow.tools.water-1.label>
+<sd_bridges_fakeWaterOceanDeep.label>água oceânica profunda falsa</sd_bridges_fakeWaterOceanDeep.label>
+  <sd_bridges_fakeWaterOceanDeep.tools.water-0.label>água</sd_bridges_fakeWaterOceanDeep.tools.water-0.label>
+  <sd_bridges_fakeWaterOceanDeep.tools.water-1.label>água</sd_bridges_fakeWaterOceanDeep.tools.water-1.label>
+<sd_bridges_fakeWaterOceanShallow.label>água oceânica rasa falsa</sd_bridges_fakeWaterOceanShallow.label>
+  <sd_bridges_fakeWaterOceanShallow.tools.water-0.label>água</sd_bridges_fakeWaterOceanShallow.tools.water-0.label>
+  <sd_bridges_fakeWaterOceanShallow.tools.water-1.label>água</sd_bridges_fakeWaterOceanShallow.tools.water-1.label>
+<sd_bridges_fakeWaterShallow.label>água rasa falsa</sd_bridges_fakeWaterShallow.label>
+  <sd_bridges_fakeWaterShallow.tools.water-0.label>água</sd_bridges_fakeWaterShallow.tools.water-0.label>
+  <sd_bridges_fakeWaterShallow.tools.water-1.label>água</sd_bridges_fakeWaterShallow.tools.water-1.label>
+</LanguageData>

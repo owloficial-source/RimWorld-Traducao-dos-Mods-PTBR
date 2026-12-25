@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Make_KevlarFromChemfuel.label>fazer fibras de Kevlar com combustível químico</Make_KevlarFromChemfuel.label>
+  <Make_KevlarFromChemfuel.description>Produz fibras básicas usadas na fabricação do Kevlar.</Make_KevlarFromChemfuel.description>
+  <Make_KevlarFromChemfuel.jobString>Produzindo fibras de Kevlar.</Make_KevlarFromChemfuel.jobString>
+  <Make_Kevlar.label>fazer Kevlar</Make_Kevlar.label>
+  <Make_Kevlar.description>Produz folhas de Kevlar a partir de fibras.
+
+Produz 20 folhas de Kevlar.</Make_Kevlar.description>
+  <Make_Kevlar.jobString>Produzindo Kevlar.</Make_Kevlar.jobString>
+</LanguageData>

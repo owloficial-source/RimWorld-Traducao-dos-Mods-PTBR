@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ToolHand_CP.label>mão-ferramenta</ToolHand_CP.label>
+  <ToolHand_CP.description>A mão possui quatro dedos que escondem pequenas ferramentas, incluindo chave de fenda, chave inglesa ajustável, ferro de solda e chave inglesa ajustável. Além disso, o fio inferior da palma é endurecido para servir como martelo.</ToolHand_CP.description>
+  <BuzzHand_CP.label>mão-serra</BuzzHand_CP.label>
+  <BuzzHand_CP.description>Esta mão pode revelar pequenos monofios giratórios ao redor de um cubo de plasteel. Sua velocidade muito alta permite cortar a maioria dos materiais como se fossem manteiga.</BuzzHand_CP.description>
+  <HammerHand_CP.label>mão-martelo</HammerHand_CP.label>
+  <HammerHand_CP.description>Esta mão é feita de plasteel endurecido e possui um potente pistão acionado por cartucho explosivo, que funciona como um martelo pneumático. Ao socar, o cartucho dispara e lança o punho para a frente com velocidade e força incríveis. Uma abertura na parte superior ejeta o cartucho e se abre para receber outro.</HammerHand_CP.description>
+  <DrillHand_CP.label>mão-broca</DrillHand_CP.label>
+  <DrillHand_CP.description>Projetada especificamente para ciborgues trabalhadores, a mão-broca da Antomation Inc. possui uma broca industrial de plasteel com ponta de diamante. A broca avança a partir de uma articulação localizada no centro da palma.</DrillHand_CP.description>
+  <MedHand_CP.label>mão médica modular</MedHand_CP.label>
+  <MedHand_CP.description>Esta MedHand representa a tecnologia mais recente em dedos modulares. Inclui cinco instrumentos para qualquer situação médica: bisturi de monofio, aplicador de quatro doses, grampeador dérmico, pinça de uso duplo e uma sonda biomonitor básica.</MedHand_CP.description>
+  <LightningFist_CP.label>punho elétrico</LightningFist_CP.label>
+  <LightningFist_CP.description>Projetada para defesa pessoal, esta mão de punho elétrico possui um taser integrado que é ativado quando o usuário fecha o punho e libera um choque elétrico ao entrar em contato com um objeto sólido.</LightningFist_CP.description>
+  <CyberHand_CP.label>mão cibernética padrão</CyberHand_CP.label>
+  <CyberHand_CP.description>A mão cibernética padrão possui uma estrutura de alumínio e aço com músculos artificiais de plasteel que controlam o movimento. Ela é presa ao pulso por uma braçadeira de metal e plasteel.</CyberHand_CP.description>
+  <ArmoredArm_CP.label>braço cibernético blindado</ArmoredArm_CP.label>
+  <ArmoredArm_CP.description>O braço cibernético blindado é construído como um braço cibernético padrão, mas possui articulações balísticas e é revestido com Kevlar.</ArmoredArm_CP.description>
+  <CyberFoot_CP.label>pé cibernético padrão</CyberFoot_CP.label>
+  <CyberFoot_CP.description>O pé cibernético padrão possui uma estrutura de alumínio e aço com músculos artificiais de plasteel que controlam o movimento. Ele é preso à perna por uma braçadeira de metal e plasteel.</CyberFoot_CP.description>
+  <SkateFoot_CP.label>pé com rodinhas</SkateFoot_CP.label>
+  <SkateFoot_CP.description>Este módulo motorizado é equipado com quatro rodas acionadas por corrente e com reforço de aderência. Quando não estão em uso, dobram-se atrás do calcanhar. Após a ativação, atuadores micro-hidráulicos travam as rodas abaixo dos pés para acelerar.</SkateFoot_CP.description>
+  <ArmoredLeg_CP.label>perna cibernética blindada</ArmoredLeg_CP.label>
+  <ArmoredLeg_CP.description>A perna cibernética blindada é construída como uma perna cibernética padrão, mas possui articulações balísticas e é revestida com Kevlar.</ArmoredLeg_CP.description>
+  <COTargettingScope_CP.label>mira ciberóptica</COTargettingScope_CP.label>
+  <COTargettingScope_CP.description>Substitui o olho natural e oferece ao usuário a capacidade de projetar uma mira sobre o campo de visão. A luneta de mira lê a distância de objetos específicos, velocidade e tamanho do movimento, além de oferecer vários tipos de retículo para alinhar armas.</COTargettingScope_CP.description>
+  <CAAmplifiedHearing_CP.label>audição cibernética ampliada</CAAmplifiedHearing_CP.label>
+  <CAAmplifiedHearing_CP.description>Este sistema melhora a audição e a capacidade de reconhecer sons.</CAAmplifiedHearing_CP.description>
+  <PowerJaw_CP.label>mandíbula potente</PowerJaw_CP.label>
+  <PowerJaw_CP.description>Este sistema da Dynalar aumenta a ferocidade da mordida. Ele envolve os músculos da mandíbula em plasteel, aumentando a força de mastigação.</PowerJaw_CP.description>
+  <CyberJaw_CP.label>mandíbula cibernética</CyberJaw_CP.label>
+  <CyberJaw_CP.description>Esta substituição reconstrói a mandíbula e a parte superior da boca com sintéticos e micronéticas mais resistentes e duráveis. Também possui uma pele de aparência realista.</CyberJaw_CP.description>
+  <CyberJawK9_CP.label>mandíbula cibernética K9</CyberJawK9_CP.label>
+  <CyberJawK9_CP.description>Esta substituição reconstrói a mandíbula e a parte superior da boca com sintéticos e micronéticas mais resistentes e duráveis.</CyberJawK9_CP.description>
+</LanguageData>

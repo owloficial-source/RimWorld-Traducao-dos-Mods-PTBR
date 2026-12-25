@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Gun_AKAI_CP.label>Arasaka KAI</Gun_AKAI_CP.label>
+  <Gun_AKAI_CP.description>Escopeta calibre 10 — a mais recente escopeta de combate da Arasaka. Esta arma semiautomática, alimentada por tubo, é excelente para combates em ambientes fechados.</Gun_AKAI_CP.description>
+  <Gun_MCSH45_CP.label>Militech CSH-45</Gun_MCSH45_CP.label>
+  <Gun_MCSH45_CP.description>Escopeta calibre 10 — grande, agressiva e intimidadora. Esta escopeta alterna entre os modos de ação por bombeamento e semiautomático com o toque de um botão. A empunhadura Whippet e a coronha dobrável são detalhes convenientes.</Gun_MCSH45_CP.description>
+  <Gun_ARA12_CP.label>Arasaka Rapid Assault 12</Gun_ARA12_CP.label>
+  <Gun_ARA12_CP.description>Escopeta calibre 12 — a Arasaka Rapid Assault 12 é uma escopeta automática de alta cadência e poder de fogo letal, usada pela Arasaka no mundo todo. Mais um bom motivo para evitar os homens de preto.</Gun_ARA12_CP.description>
+  <Gun_DLU_CP.label>Dai Lung URBCOM</Gun_DLU_CP.label>
+  <Gun_DLU_CP.description>Escopeta calibre 12 — enfim, a Dai Lung acertou em alguma coisa. Sua nova escopeta de ação por bombeamento é razoavelmente confiável e eficaz em combate.</Gun_DLU_CP.description>
+  <Gun_BA1220_CP.label>BudgetArms 12-20</Gun_BA1220_CP.label>
+  <Gun_BA1220_CP.description>Escopeta calibre 12 — talvez seja um pouco exagerada. É uma arma de ação por bombeamento, com tubo de munição que percorre todo o comprimento do cano. A coronha é praticamente inútil, embora supostamente a arma deva ser disparada do quadril. O resultado é uma arma monstruosa e muito pesada, que não dá para mirar direito. Obrigado, Budget Arms, por oferecer ainda mais porcaria inútil aos gangues. Pelo menos ela não explode na sua cara.</Gun_BA1220_CP.description>
+  <Gun_FAIRBS_CP.label>Federated Arms IRBS</Gun_FAIRBS_CP.label>
+  <Gun_FAIRBS_CP.description>Escopeta calibre 12 — empunhadura de pistola, cano longo, estrangulador e aparência feia: tudo que se pode querer numa escopeta. Popular entre forças de segurança privadas e como arma de defesa doméstica.</Gun_FAIRBS_CP.description>
+  <Gun_MASG16D_CP.label>Militech ASG-16D</Gun_MASG16D_CP.label>
+  <Gun_MASG16D_CP.description>Escopeta calibre 12 — um ótimo modelo bullpup da Militech, alimentado por um carregador rotativo tipo tambor. Foi projetado para controle de distúrbios e é mais eficaz quando usado com cargas mistas.</Gun_MASG16D_CP.description>
+  <Gun_Mss42_CP.label>Militech S-442</Gun_Mss42_CP.label>
+  <Gun_Mss42_CP.description>Escopeta calibre 12 — perfeita para varrer salas e eliminar completamente os adversários. É um pouco pesada, mas o poder de fogo desta fera compensa qualquer outra deficiência.</Gun_Mss42_CP.description>
+  <Gun_SSH8_CP.label>Sternmeyer SH-8</Gun_SSH8_CP.label>
+  <Gun_SSH8_CP.description>Escopeta calibre 12 — a SH-8 é alimentada por tambor helicoidal e possui uma empunhadura dianteira articulada que pode ser estendida para baixo ou para o lado.</Gun_SSH8_CP.description>
+  <Gun_SS10_CP.label>Sternmeyer Stakeout 10</Gun_SS10_CP.label>
+  <Gun_SS10_CP.description>Escopeta calibre 12 — a Sternmeyer Stakeout 10 é uma escopeta leve de patrulha usada pelas forças de segurança urbanas.</Gun_SS10_CP.description>
+  <Gun_DLSP2040_CP.label>Dai Lung SP-2040</Gun_DLSP2040_CP.label>
+  <Gun_DLSP2040_CP.description>Escopeta calibre 20 — esta escopeta semiautomática de 12 disparos da Dai Lung é, na verdade, uma arma bem decente. Tem pouca potência para o trabalho policial e é um tanto extravagante para caça, mas não é o lixo que a Dai Lung costuma produzir.</Gun_DLSP2040_CP.description>
+  <Gun_FACM_CP.label>Federated Arms Cheesemaker</Gun_FACM_CP.label>
+  <Gun_FACM_CP.description>Escopeta-pistola calibre 20 — uma escopeta compacta, do tamanho de uma pistola, criada para competir com a Crusher da Militech. Na verdade, as vendas desta arma superaram as da Crusher graças ao preço mais baixo.</Gun_FACM_CP.description>
+  <Gun_MCSSG_CP.label>Militech Crusher SSG</Gun_MCSSG_CP.label>
+  <Gun_MCSSG_CP.description>Escopeta-pistola calibre 20 — uma escopeta pequena que serve como excelente arma secundária para confrontos a curta distância, especialmente para quem tem problemas de precisão.</Gun_MCSSG_CP.description>
+</LanguageData>

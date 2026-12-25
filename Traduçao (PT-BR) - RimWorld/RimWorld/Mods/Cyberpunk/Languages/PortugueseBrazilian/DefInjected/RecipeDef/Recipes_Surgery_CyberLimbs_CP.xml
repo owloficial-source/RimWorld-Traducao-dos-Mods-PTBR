@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <InstallStandardCyberHand.label>instalar mão cibernética padrão</InstallStandardCyberHand.label>
+  <InstallStandardCyberHand.description>Instala mão cibernética padrão.</InstallStandardCyberHand.description>
+  <InstallStandardCyberHand.jobString>Instalando mão cibernética padrão.</InstallStandardCyberHand.jobString>
+  <InstallArmoredArm.label>instalar braço cibernético blindado</InstallArmoredArm.label>
+  <InstallArmoredArm.description>Instala braço cibernético blindado.</InstallArmoredArm.description>
+  <InstallArmoredArm.jobString>Instalando braço cibernético blindado.</InstallArmoredArm.jobString>
+  <InstallCyberFoot.label>instalar pé cibernético padrão</InstallCyberFoot.label>
+  <InstallCyberFoot.description>Instala pé cibernético padrão.</InstallCyberFoot.description>
+  <InstallCyberFoot.jobString>Instalando pé cibernético padrão.</InstallCyberFoot.jobString>
+  <InstallArmoredLeg.label>instalar perna cibernética blindada</InstallArmoredLeg.label>
+  <InstallArmoredLeg.description>Instala perna cibernética blindada.</InstallArmoredLeg.description>
+  <InstallArmoredLeg.jobString>Instalando perna cibernética blindada.</InstallArmoredLeg.jobString>
+  <InstallSkateFoot.label>instalar perna cibernética com rodinhas</InstallSkateFoot.label>
+  <InstallSkateFoot.description>Instala perna cibernética com rodinhas.</InstallSkateFoot.description>
+  <InstallSkateFoot.jobString>Instalando perna cibernética com rodinhas.</InstallSkateFoot.jobString>
+  <InstallToolHand_CP.label>instalar braço cibernético com mão-ferramenta</InstallToolHand_CP.label>
+  <InstallToolHand_CP.description>Instala braço cibernético com mão-ferramenta.</InstallToolHand_CP.description>
+  <InstallToolHand_CP.jobString>Instalando braço cibernético com mão-ferramenta.</InstallToolHand_CP.jobString>
+  <InstallBuzzHand_CP.label>instalar braço cibernético com mão-serra</InstallBuzzHand_CP.label>
+  <InstallBuzzHand_CP.description>Instala braço cibernético com mão-serra.</InstallBuzzHand_CP.description>
+  <InstallBuzzHand_CP.jobString>Instalando braço cibernético com mão-serra.</InstallBuzzHand_CP.jobString>
+  <InstallHammerHand_CP.label>instalar braço cibernético com mão-martelo</InstallHammerHand_CP.label>
+  <InstallHammerHand_CP.description>Instala braço cibernético com mão-martelo.</InstallHammerHand_CP.description>
+  <InstallHammerHand_CP.jobString>Instalando braço cibernético com mão-martelo.</InstallHammerHand_CP.jobString>
+  <InstallDrillHand_CP.label>instalar braço cibernético com mão-broca</InstallDrillHand_CP.label>
+  <InstallDrillHand_CP.description>Instala braço cibernético com mão-broca.</InstallDrillHand_CP.description>
+  <InstallDrillHand_CP.jobString>Instalando braço cibernético com mão-broca.</InstallDrillHand_CP.jobString>
+  <InstallMedHand_CP.label>instalar braço cibernético com mão médica modular</InstallMedHand_CP.label>
+  <InstallMedHand_CP.description>Instala um braço cibernético com mão médica modular.</InstallMedHand_CP.description>
+  <InstallMedHand_CP.jobString>Instalando braço cibernético com mão médica modular.</InstallMedHand_CP.jobString>
+  <InstallLightningFist_CP.label>instalar braço cibernético com punho elétrico</InstallLightningFist_CP.label>
+  <InstallLightningFist_CP.description>Instala braço cibernético com punho elétrico.</InstallLightningFist_CP.description>
+  <InstallLightningFist_CP.jobString>Instalando braço cibernético com punho elétrico.</InstallLightningFist_CP.jobString>
+  <InstallPowerJaw_CP.label>instalar mandíbula potente</InstallPowerJaw_CP.label>
+  <InstallPowerJaw_CP.description>Instala mandíbula potente.</InstallPowerJaw_CP.description>
+  <InstallPowerJaw_CP.jobString>Instalando mandíbula potente.</InstallPowerJaw_CP.jobString>
+  <InstallCyberJaw_CP.label>instalar mandíbula cibernética</InstallCyberJaw_CP.label>
+  <InstallCyberJaw_CP.description>Instala mandíbula cibernética.</InstallCyberJaw_CP.description>
+  <InstallCyberJaw_CP.jobString>Instalando mandíbula cibernética.</InstallCyberJaw_CP.jobString>
+  <InstallCyberJawK9_CP.label>instalar mandíbula cibernética K9</InstallCyberJawK9_CP.label>
+  <InstallCyberJawK9_CP.description>Instala mandíbula cibernética K9.</InstallCyberJawK9_CP.description>
+  <InstallCyberJawK9_CP.jobString>Instalando mandíbula cibernética K9.</InstallCyberJawK9_CP.jobString>
+</LanguageData>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+
+  <FFF.WillTerminateTheBetrayedUnit>DMS: acionador seguro ativado</FFF.WillTerminateTheBetrayedUnit>
+  
+  <FFF.Reason.NoMechanitorInMap>É necessário um mecanista no mapa</FFF.Reason.NoMechanitorInMap>
+  <FFF.Reason.NotMechanitor>Deve ser Mecanista</FFF.Reason.NotMechanitor>
+  <FFF.Message.BandwidthSupported>O enlace orbital estabeleceu conexão com o mecanista</FFF.Message.BandwidthSupported>
+
+  <FFF.Reason.NoPayloadCapacity>Inventário cheio</FFF.Reason.NoPayloadCapacity>
+  <FFF.TakeToInventory>Pegar {0}</FFF.TakeToInventory>
+  <FFF.DropGears>Soltar inventário</FFF.DropGears>
+<FFF.Reason.WorkTypeDisabled>tipo de trabalho desativado</FFF.Reason.WorkTypeDisabled>
+<FFF.Reason.NeedBandwidth>largura de banda necessária:{0}</FFF.Reason.NeedBandwidth>
+<FFF.Reason.AltitudeLayerOccupied>camada de altitude ocupada</FFF.Reason.AltitudeLayerOccupied>
+<FFF.Reason.NoEnoughFuel>Combustível insuficiente</FFF.Reason.NoEnoughFuel>
+<FFF.Reason.NotFueled>Sem combustível</FFF.Reason.NotFueled>
+<FFF.DeactivatedMech_Disable>desativar mecanoide</FFF.DeactivatedMech_Disable>
+<FFF.DeactivatedMech_TryHack>Tentar invadir {0}</FFF.DeactivatedMech_TryHack>
+<FFF.DeactivatedMech_CannotHack>Não foi possível invadir</FFF.DeactivatedMech_CannotHack>
+<FFF.BillRequires.Mass>Requer massa total superior a {0}</FFF.BillRequires.Mass>
+<FFF.BillRequires.MarketValue>Requer valor de mercado superior a {0}</FFF.BillRequires.MarketValue>
+
+  <FFF.MechReturn>mecanoide perdido retornou</FFF.MechReturn>
+  <FFF.MechReturnDesc>Um mecanoide errante que estava sob seu comando retornou à sua colônia.</FFF.MechReturnDesc>
+  <FFF.MechWake>falha ao redefinir o interruptor</FFF.MechWake>
+  <FFF.MechWakeDesc>Talvez por vagar por muito tempo, o interruptor de homem morto não foi redefinido como de costume, e a unidade defeituosa ganhou compreensão da morte. \n\nEla se deu um nome e agora se recusa a ser controlada, mas respeita seu antigo comandante. \n\nEla seguirá seus comandos até decidir partir.</FFF.MechWakeDesc>
+
+  <FFF.MechStartLeave>{0} está indo embora</FFF.MechStartLeave>
+  <FFF.MechStartLeaveDesc>Após passar um tempo juntos, {0} decidiu que é hora de partir.</FFF.MechStartLeaveDesc>
+  <FFF.WokenMechLeave>{0} está indo embora</FFF.WokenMechLeave>
+  <FFF.WokenMechLeaveDesc>Após passar um tempo juntos, {0} decidiu que é hora de partir.</FFF.WokenMechLeaveDesc>
+  <FFF.MechStory_Attack>história posterior de {0}</FFF.MechStory_Attack>
+  <FFF.MechStory_Loot>retribuição de {0}</FFF.MechStory_Loot>
+
+  <FFF.APS_TickRemain>Tempo restante do APS:{0}</FFF.APS_TickRemain>
+
+  <FFF.WeaponImprinted>Sintonizada: {0}({1})</FFF.WeaponImprinted>
+
+  <FFF.Inprinted>Sintonizada: {0}</FFF.Inprinted>
+
+  <FFF.InprintedDesc>O mecanoide da colônia {0} equipou sua primeira arma, fazendo sua capacidade de aprendizado adaptativo se vincular a esse tipo de arma.</FFF.InprintedDesc>
+
+  <FFF.AirSupportFromClosestBase>{1} de {0} está a caminho.</FFF.AirSupportFromClosestBase>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <SR_Hediff_BondageBed.label>cama de contenção</SR_Hediff_BondageBed.label>
+  <SR_Hediff_BondageBed.description>O peão está preso a uma cama de contenção.</SR_Hediff_BondageBed.description>
+  <SR_Hediff_BondageBed.labelNoun>a cama de contenção</SR_Hediff_BondageBed.labelNoun>
+  <SR_Hediff_BondageChains.label>correntes</SR_Hediff_BondageChains.label>
+  <SR_Hediff_BondageChains.description>O peão está preso por correntes.</SR_Hediff_BondageChains.description>
+  <SR_Hediff_BondageChains.labelNoun>as correntes</SR_Hediff_BondageChains.labelNoun>
+  <SR_Hediff_ElectricChair.label>choque elétrico</SR_Hediff_ElectricChair.label>
+  <SR_Hediff_ElectricChair.description>O peão sofreu choque elétrico.</SR_Hediff_ElectricChair.description>
+  <SR_Hediff_ElectricChair.labelNoun>o choque elétrico</SR_Hediff_ElectricChair.labelNoun>
+  <SR_Hediff_Cut.label>corte</SR_Hediff_Cut.label>
+  <SR_Hediff_Cut.description>Um corte.</SR_Hediff_Cut.description>
+  <SR_Hediff_Cut.injuryProps.destroyedLabel>seccionado</SR_Hediff_Cut.injuryProps.destroyedLabel>
+  <SR_Hediff_Cut.injuryProps.destroyedOutLabel>cortado</SR_Hediff_Cut.injuryProps.destroyedOutLabel>
+  <SR_Hediff_Cut.labelNoun>um corte</SR_Hediff_Cut.labelNoun>
+  <SR_Hediff_Cut.labelNounPretty>{0} em {1}</SR_Hediff_Cut.labelNounPretty>
+  <SR_Hediff_ElectricChair.labelNounPretty>{0} em {1}</SR_Hediff_ElectricChair.labelNounPretty>
+  <SR_Hediff_Stab.label>perfuração</SR_Hediff_Stab.label>
+  <SR_Hediff_Stab.description>Uma ferida perfurante.</SR_Hediff_Stab.description>
+  <SR_Hediff_Stab.injuryProps.destroyedLabel>seccionado</SR_Hediff_Stab.injuryProps.destroyedLabel>
+  <SR_Hediff_Stab.injuryProps.destroyedOutLabel>removido</SR_Hediff_Stab.injuryProps.destroyedOutLabel>
+  <SR_Hediff_Stab.labelNoun>uma ferida perfurante</SR_Hediff_Stab.labelNoun>
+  <SR_Hediff_Stab.labelNounPretty>{0} em {1}</SR_Hediff_Stab.labelNounPretty>
+</LanguageData>

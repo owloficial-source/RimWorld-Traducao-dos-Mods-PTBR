@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<sd_bridges_recipe_foundationmaterial_tablemachin.label>fazer material de fundação</sd_bridges_recipe_foundationmaterial_tablemachin.label>
+<sd_bridges_recipe_foundationmaterial_tablemachin.description>Transforma materiais em material de fundação (1 de aço + 3 de material = 1 de material de fundação), usado para construir estruturas sobre a água.</sd_bridges_recipe_foundationmaterial_tablemachin.description>
+<sd_bridges_recipe_foundationmaterial_tablemachin.jobString>Fabricando material de fundação.</sd_bridges_recipe_foundationmaterial_tablemachin.jobString>
+<sd_bridges_recipe_foundationmaterial_tablemachin_10times.label>fazer material de fundação (10)</sd_bridges_recipe_foundationmaterial_tablemachin_10times.label>
+  <sd_bridges_recipe_foundationmaterial_tablemachin_10times.description>Transforma materiais em material de fundação (1 de aço + 3 de material = 1 de material de fundação), usado para construir estruturas sobre a água.</sd_bridges_recipe_foundationmaterial_tablemachin_10times.description>
+  <sd_bridges_recipe_foundationmaterial_tablemachin_10times.jobString>Fabricando material de fundação.</sd_bridges_recipe_foundationmaterial_tablemachin_10times.jobString>
+  <sd_bridges_recipe_foundationmaterial_tablestone.label>fazer material de fundação</sd_bridges_recipe_foundationmaterial_tablestone.label>
+  <sd_bridges_recipe_foundationmaterial_tablestone.description>Transforma materiais em material de fundação (1 de aço + 3 de material = 1 de material de fundação), usado para construir estruturas sobre a água.</sd_bridges_recipe_foundationmaterial_tablestone.description>
+  <sd_bridges_recipe_foundationmaterial_tablestone.jobString>Fabricando material de fundação.</sd_bridges_recipe_foundationmaterial_tablestone.jobString>
+  <sd_bridges_recipe_foundationmaterial_tablestone_10times.label>fazer material de fundação (10)</sd_bridges_recipe_foundationmaterial_tablestone_10times.label>
+  <sd_bridges_recipe_foundationmaterial_tablestone_10times.description>Transforma materiais em material de fundação (1 de aço + 3 de material = 1 de material de fundação), usado para construir estruturas sobre a água.</sd_bridges_recipe_foundationmaterial_tablestone_10times.description>
+  <sd_bridges_recipe_foundationmaterial_tablestone_10times.jobString>Fabricando material de fundação.</sd_bridges_recipe_foundationmaterial_tablestone_10times.jobString>
+</LanguageData>

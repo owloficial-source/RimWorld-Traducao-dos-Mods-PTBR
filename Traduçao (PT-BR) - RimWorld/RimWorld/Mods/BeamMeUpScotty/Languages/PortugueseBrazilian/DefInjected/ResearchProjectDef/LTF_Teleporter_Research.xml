@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LTF_Research_TpBench.label>bancada de teletransporte</LTF_Research_TpBench.label>
+  <LTF_Research_TpBench.description>Construa uma bancada para controlar o sistema de teletransporte.</LTF_Research_TpBench.description>
+  <LTF_Research_TpSpot.label>ponto de teletransporte</LTF_Research_TpSpot.label>
+  <LTF_Research_TpSpot.description>Construa um ponto de teletransporte para enviar colonos para outros locais.</LTF_Research_TpSpot.description>
+</LanguageData>

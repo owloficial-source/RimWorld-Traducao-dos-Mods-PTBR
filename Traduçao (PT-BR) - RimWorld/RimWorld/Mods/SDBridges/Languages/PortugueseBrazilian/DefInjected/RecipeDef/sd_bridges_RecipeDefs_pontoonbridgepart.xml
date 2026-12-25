@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<sd_bridges_recipe_pontoonbridgepart_tablemachin.label>fazer peça de ponte flutuante</sd_bridges_recipe_pontoonbridgepart_tablemachin.label>
+<sd_bridges_recipe_pontoonbridgepart_tablemachin.description>Transforma materiais em peças de ponte flutuante (10 materiais = 1 peça). Usado para construir pontes flutuantes.</sd_bridges_recipe_pontoonbridgepart_tablemachin.description>
+<sd_bridges_recipe_pontoonbridgepart_tablemachin.jobString>Fabricando peça de ponte flutuante.</sd_bridges_recipe_pontoonbridgepart_tablemachin.jobString>
+<sd_bridges_recipe_pontoonbridgepart_tablemachin_10times.label>fazer peça de ponte flutuante (10)</sd_bridges_recipe_pontoonbridgepart_tablemachin_10times.label>
+  <sd_bridges_recipe_pontoonbridgepart_tablemachin_10times.description>Transforma materiais em peças de ponte flutuante (10 materiais = 1 peça). Usado para construir pontes flutuantes.</sd_bridges_recipe_pontoonbridgepart_tablemachin_10times.description>
+  <sd_bridges_recipe_pontoonbridgepart_tablemachin_10times.jobString>Fabricando peça de ponte flutuante.</sd_bridges_recipe_pontoonbridgepart_tablemachin_10times.jobString>
+  <sd_bridges_recipe_pontoonbridgepart_tablestone.label>fazer peça de ponte flutuante</sd_bridges_recipe_pontoonbridgepart_tablestone.label>
+  <sd_bridges_recipe_pontoonbridgepart_tablestone.description>Transforma materiais em peças de ponte flutuante (10 materiais = 1 peça). Usado para construir pontes flutuantes.</sd_bridges_recipe_pontoonbridgepart_tablestone.description>
+  <sd_bridges_recipe_pontoonbridgepart_tablestone.jobString>Fabricando peça de ponte flutuante.</sd_bridges_recipe_pontoonbridgepart_tablestone.jobString>
+  <sd_bridges_recipe_pontoonbridgepart_tablestone_10times.label>fazer peça de ponte flutuante (10)</sd_bridges_recipe_pontoonbridgepart_tablestone_10times.label>
+  <sd_bridges_recipe_pontoonbridgepart_tablestone_10times.description>Transforma materiais em peças de ponte flutuante (10 materiais = 1 peça). Usado para construir pontes flutuantes.</sd_bridges_recipe_pontoonbridgepart_tablestone_10times.description>
+  <sd_bridges_recipe_pontoonbridgepart_tablestone_10times.jobString>Fabricando peça de ponte flutuante.</sd_bridges_recipe_pontoonbridgepart_tablestone_10times.jobString>
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- M2 Browning -->
+  <Turret_M2MG.label>Metralhadora M2 Browning</Turret_M2MG.label>
+  <Turret_M2MG.description>Uma metralhadora pesada para combate antiaéreo que usa munição de 12.7 mm. Deixa uma caixa de arma ao ser desmontada. Precisa de operador.</Turret_M2MG.description>
+  <Artillery_M2MG.label>M2 Browning</Artillery_M2MG.label>
+  <Artillery_M2MG.description>Uma metralhadora de 12.7 mm.</Artillery_M2MG.description>
+  <Turret_DualM2MG.label>M2 Browning dupla</Turret_DualM2MG.label>
+  <Turret_DualM2MG.description>Uma metralhadora M2 dupla. Seu escudo protege o operador. Deixa caixas de arma ao ser desmontada. Precisa de operador.</Turret_DualM2MG.description>
+  <Artillery_DualM2MG.label>M2 Browning dupla</Artillery_DualM2MG.label>
+  <Artillery_DualM2MG.description>Metralhadora dupla de 12.7 mm. Menos precisa que uma M2 unica. Deixa caixas de arma ao ser desmontada.</Artillery_DualM2MG.description>
+  <Turret_QuadM2MG.label>M45 Quadmount \"Picador de M2\"</Turret_QuadM2MG.label>
+  <Turret_QuadM2MG.description>Uma metralhadora M2 quadrupla. Deixa caixas de arma ao ser desmontada. Precisa de operador.</Turret_QuadM2MG.description>
+  <Artillery_QuadM2MG.label>M45 Quadmount Picador de M2</Artillery_QuadM2MG.label>
+  <Artillery_QuadM2MG.description>Metralhadora quadrupla de 12.7 mm. Deixa caixas de arma ao ser desmontada.</Artillery_QuadM2MG.description>
+  <AAA_Crate_M2_Browning.label>Caixa de metralhadora M2</AAA_Crate_M2_Browning.label>
+  <AAA_Crate_M2_Browning.description>Metralhadora M2 de 12.7 mm. Muito pesada para carregar; deve ser usada para montar uma torreta.</AAA_Crate_M2_Browning.description>
+</LanguageData>

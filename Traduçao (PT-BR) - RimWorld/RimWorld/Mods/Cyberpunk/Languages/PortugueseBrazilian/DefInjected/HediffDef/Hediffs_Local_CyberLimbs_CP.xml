@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <LightningFist_CP.label>punho elétrico</LightningFist_CP.label>
+  <LightningFist_CP.description>punho elétrico</LightningFist_CP.description>
+  <ArmoredArm_CP.label>braço cibernético blindado</ArmoredArm_CP.label>
+  <ArmoredArm_CP.description>braço cibernético blindado</ArmoredArm_CP.description>
+  <CyberHand_CP.label>mão cibernética</CyberHand_CP.label>
+  <CyberHand_CP.description>mão cibernética</CyberHand_CP.description>
+  <ToolHand_CP.label>braço cibernético com mão-ferramenta</ToolHand_CP.label>
+  <ToolHand_CP.description>braço cibernético com mão-ferramenta</ToolHand_CP.description>
+  <BuzzHand_CP.label>braço cibernético com mão-serra</BuzzHand_CP.label>
+  <BuzzHand_CP.description>braço cibernético com mão-serra</BuzzHand_CP.description>
+  <HammerHand_CP.label>braço cibernético com mão-martelo</HammerHand_CP.label>
+  <HammerHand_CP.description>braço cibernético com mão-martelo</HammerHand_CP.description>
+  <DrillHand_CP.label>braço cibernético com mão-broca</DrillHand_CP.label>
+  <DrillHand_CP.description>braço cibernético com mão-broca</DrillHand_CP.description>
+  <MedHand_CP.label>braço cibernético com mão médica</MedHand_CP.label>
+  <MedHand_CP.description>braço cibernético com mão médica</MedHand_CP.description>
+  <CyberFoot_CP.label>pé cibernético padrão</CyberFoot_CP.label>
+  <CyberFoot_CP.description>pé cibernético padrão</CyberFoot_CP.description>
+  <ArmoredLeg_CP.label>perna cibernética blindada</ArmoredLeg_CP.label>
+  <ArmoredLeg_CP.description>perna cibernética blindada</ArmoredLeg_CP.description>
+  <SkateFoot_CP.label>perna cibernética com rodinhas</SkateFoot_CP.label>
+  <SkateFoot_CP.description>perna cibernética com rodinhas</SkateFoot_CP.description>
+  <COTargettingScope_CP.label>mira ciberóptica</COTargettingScope_CP.label>
+  <COTargettingScope_CP.description>mira ciberóptica</COTargettingScope_CP.description>
+  <CAAmplifiedHearing_CP.label>audição cibernética ampliada</CAAmplifiedHearing_CP.label>
+  <CAAmplifiedHearing_CP.description>audição cibernética ampliada</CAAmplifiedHearing_CP.description>
+  <PowerJaw_CP.label>mandíbula potente</PowerJaw_CP.label>
+  <PowerJaw_CP.description>mandíbula potente</PowerJaw_CP.description>
+  <CyberJaw_CP.label>mandíbula cibernética</CyberJaw_CP.label>
+  <CyberJaw_CP.description>mandíbula cibernética</CyberJaw_CP.description>
+  <CyberJawK9_CP.label>mandíbula cibernética K9</CyberJawK9_CP.label>
+  <CyberJawK9_CP.description>mandíbula cibernética K9</CyberJawK9_CP.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EggButterflyFertilized.label>Ovo de borboleta (fecundado)</EggButterflyFertilized.label>
+  <EggButterflyFertilized.description>Ovo de borboleta fecundado. Se tudo correr bem, deverá eclodir e dar origem a uma borboleta filhote. Pode ser consumido cru, mas fica muito melhor cozido.</EggButterflyFertilized.description>
+  <Silk.label>Seda</Silk.label>
+  <Silk.description>Seda de um animal.</Silk.description>
+  <EggButterflyUnFertilized.label>Ovo de borboleta (não fecundado)</EggButterflyUnFertilized.label>
+  <EggButterflyUnFertilized.description>Ovo de borboleta não fecundado. Pode ser consumido cru, mas fica muito melhor cozido.</EggButterflyUnFertilized.description>
+</LanguageData>

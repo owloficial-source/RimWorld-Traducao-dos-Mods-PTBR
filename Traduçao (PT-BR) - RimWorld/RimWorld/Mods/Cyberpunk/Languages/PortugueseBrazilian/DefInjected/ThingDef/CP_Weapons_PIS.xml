@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Gun_BAC13_CP.label>BudgetArms C-13</Gun_BAC13_CP.label>
+  <Gun_BAC13_CP.description>Pistola 5 mm — uma pistola automática leve, usada como arma reserva e por mulheres.</Gun_BAC13_CP.description>
+  <Gun_DLC15_CP.label>Dai Lung Cybermag 15</Gun_DLC15_CP.label>
+  <Gun_DLC15_CP.description>Pistola 6 mm — esta pistola automática leve é uma imitação barata de Hong Kong, frequentemente usada por valentões e outros criminosos de rua.</Gun_DLC15_CP.description>
+  <Gun_FAX22_CP.label>Federated Arms X-22</Gun_FAX22_CP.label>
+  <Gun_FAX22_CP.description>Pistola 6 mm — a onipresente pistola barata de plástico e polímero, de tiro único. Disponível em cores de grife.</Gun_FAX22_CP.description>
+  <Gun_AR209_CP.label>Arasaka R-209</Gun_AR209_CP.label>
+  <Gun_AR209_CP.description>Pistola 9 mm — muito grande e pesada. Não é fácil de ocultar, mas tem grande capacidade de munição e alta cadência de tiro, sendo uma arma razoavelmente boa.</Gun_AR209_CP.description>
+  <Gun_BAP1145_CP.label>BudgetArms P-1145</Gun_BAP1145_CP.label>
+  <Gun_BAP1145_CP.description>Pistola 9 mm — embora a Budget Arms seja de longe a maior fabricante de pistolas do continente centro-americano de Warth, esta é a única arma da empresa distribuída pelos governos locais às suas forças. Neste caso, é fornecida a policiais e militares. A maioria, porém, prefere substituí-la: falta poder de parada e capacidade para perfurar qualquer tipo de armadura. Além disso, ninguém quer carregar uma arma de uma empresa conhecida mundialmente por fabricar as piores pistolas de polímero e tiro único. A arma tem mira a laser integrada.</Gun_BAP1145_CP.description>
+  <Gun_DLLP402_CP.label>Dai Lung LP-402</Gun_DLLP402_CP.label>
+  <Gun_DLLP402_CP.description>Pistola 9 mm — uma arma de aparência profissional por um preço bastante razoável. Uma mudança bem-vinda para uma empresa conhecida por suas pistolas descartáveis e vagabundas.</Gun_DLLP402_CP.description>
+  <Gun_FAX9_CP.label>Federated Arms X-9</Gun_FAX9_CP.label>
+  <Gun_FAX9_CP.description>Pistola 9 mm — uma arma robusta para solos, também usada como arma secundária militar padrão.</Gun_FAX9_CP.description>
+  <Gun_MAA_CP.label>Militech Arms Avenger</Gun_MAA_CP.label>
+  <Gun_MAA_CP.description>Pistola 9 mm — uma pistola automática bem-feita, com bom alcance e precisão. Arma de profissional.</Gun_MAA_CP.description>
+  <Gun_SM295_CP.label>Sternmeyer M295</Gun_SM295_CP.label>
+  <Gun_SM295_CP.description>Pistola 9 mm — uma arma comum, mas sem nada de especial, da Sternmeyer. Não é arma de profissional, mas é honesta. Pelo preço, é uma pechincha.</Gun_SM295_CP.description>
+  <Gun_ACWS10_CP.label>Arasaka CWS-10</Gun_ACWS10_CP.label>
+  <Gun_ACWS10_CP.description>Pistola 10 mm — a Arasaka mantém sua competitividade com a CWS-10: precisa, extremamente confiável e elegante.</Gun_ACWS10_CP.description>
+  <Gun_AWSA_CP.label>Arasaka WSA</Gun_AWSA_CP.label>
+  <Gun_AWSA_CP.description>Pistola 10 mm — arma secundária padrão para todas as tropas da Arasaka e para executivos que querem um pouco mais de potência.</Gun_AWSA_CP.description>
+  <Gun_CE10_CP.label>Colt Enforcement 10</Gun_CE10_CP.label>
+  <Gun_CE10_CP.description>Pistola 10 mm — a mais recente adição da Colt Firearms à sua consagrada linha de pistolas automáticas. Como o nome sugere, a Enforcement 10 é voltada aos mercados militar e policial. Assim como a .45 Auto, tem armação sólida e pesada para absorver o recuo do potente cartucho de 10 mm. O receptor e o ferrolho são feitos de Sortex™, um compósito cerâmico resistente e de alta densidade desenvolvido pela Petrochem para a fabricação de armas de fogo.</Gun_CE10_CP.description>
+  <Gun_DLSM_CP.label>Dai Lung Streetmaster</Gun_DLSM_CP.label>
+  <Gun_DLSM_CP.description>Pistola 10 mm — outra arma barata da Dai Lung, feita para as ruas.</Gun_DLSM_CP.description>
+  <Gun_FASA58_CP.label>Federated Arms SA-58</Gun_FASA58_CP.label>
+  <Gun_FASA58_CP.description>Pistola 10 mm — não é bonita, mas é eficaz. Vem com mira a laser integrada e aguenta uso intenso.</Gun_FASA58_CP.description>
+  <Gun_MMPP21_CP.label>Militech MPP-21</Gun_MMPP21_CP.label>
+  <Gun_MMPP21_CP.description>Pistola 10 mm — mais uma das armas curtas extremamente confiáveis e duráveis da Militech. É frequentemente entregue a pilotos, oficiais e guarda-costas. Tem aparência atraente, embora simples, e um manuseio incrivelmente suave.</Gun_MMPP21_CP.description>
+  <Gun_ST45_CP.label>Sternmeyer tipo 45</Gun_ST45_CP.label>
+  <Gun_ST45_CP.description>Pistola 10 mm — um modelo simples, mas eficaz, fortemente inspirado na armação da M-1911. É uma arma padrão; seu único diferencial é a mira a laser integrada.</Gun_ST45_CP.description>
+  <Gun_ST82_CP.label>Sternmeyer tipo 82</Gun_ST82_CP.label>
+  <Gun_ST82_CP.description>Pistola 10 mm — embora um pouco maior do que o necessário, a Type 82 é uma boa arma com histórico confiável. Também tem carregador de alta capacidade e raramente precisa de manutenção.</Gun_ST82_CP.description>
+  <Gun_SST2_CP.label>Stolbovoy ST-2</Gun_SST2_CP.label>
+  <Gun_SST2_CP.description>Pistola 10 mm — seguindo a tradição da Stolbovoy de armas extremamente duráveis e confiáveis, a ST-2 tem ferrolho e receptor de material compósito e um mecanismo patenteado que praticamente se limpa sozinho, removendo poeira e sujeira.</Gun_SST2_CP.description>
+  <Gun_AO_CP.label>Arasaka Otomo</Gun_AO_CP.label>
+  <Gun_AO_CP.description>Pistola 11 mm — uma arma relativamente comum e sem nada de extraordinário, mas boa, com precisão e capacidade de munição razoáveis.</Gun_AO_CP.description>
+  <Gun_BAC2_CP.label>BudgetArms Cyberdrop 2</Gun_BAC2_CP.label>
+  <Gun_BAC2_CP.description>Pistola 11 mm — usando um estilo semelhante ao de armas de fogo muito mais pesadas, a Budget Arms conseguiu lucrar bastante com esta pistola. É razoavelmente boa; dessa vez, a Budget Arms acertou.</Gun_BAC2_CP.description>
+  <Gun_DLODII11_CP.label>Dai Lung ODII-11</Gun_DLODII11_CP.label>
+  <Gun_DLODII11_CP.description>Pistola 11 mm — feita para a polícia, esta arma simples e um tanto grande tem o valor estético de um peso de papel de chumbo, mas funciona bem, considerando o fabricante.</Gun_DLODII11_CP.description>
+  <Gun_FABP24_CP.label>Federated Arms BP-24</Gun_FABP24_CP.label>
+  <Gun_FABP24_CP.description>Pistola 11 mm — possui mira a laser integrada e um ressalto grande no carregador para facilitar a empunhadura, especialmente para mãos cibernéticas que às vezes escorregam.</Gun_FABP24_CP.description>
+  <Gun_MMPP22_CP.label>Militech MPP-22</Gun_MMPP22_CP.label>
+  <Gun_MMPP22_CP.description>Pistola 11 mm — igual à MPP-21, mas calibrada para 11 mm em vez de 10 mm.</Gun_MMPP22_CP.description>
+  <Gun_ST35_CP.label>Sternmeyer tipo 35</Gun_ST35_CP.label>
+  <Gun_ST35_CP.description>Pistola 11 mm — resistente e confiável, com excelente poder de parada. Outro ótimo produto da Sternmeyer.</Gun_ST35_CP.description>
+  <Gun_AZHP_CP.label>Arasaka Zenith</Gun_AZHP_CP.label>
+  <Gun_AZHP_CP.description>Pistola 12 mm — a Arasaka é líder no desenvolvimento de pistolas de 12 mm. Com a ameaça dos crimes cibernéticos e das forças militares em expansão cada vez mais presente, é fácil entender por quê. A Zenith é uma arma bonita e não decepciona no desempenho.</Gun_AZHP_CP.description>
+  <Gun_MRNA12_CP.label>Militech RNA-12</Gun_MRNA12_CP.label>
+  <Gun_MRNA12_CP.description>Pistola 12 mm — projetada especificamente para a divisão de forças especiais da Militech, é incrivelmente confiável, precisa desde que sai da caixa, resistente e equipada com mira a laser integrada. O cão oculto e a grande capacidade de munição são a cereja do bolo desta fera de combate. A Militech espera conquistar contratos militares mais uma vez e, com os mundos da Orla à beira da guerra, talvez tenha sua chance.</Gun_MRNA12_CP.description>
+  <Gun_SRS50_CP.label>Sternmeyer RS-50</Gun_SRS50_CP.label>
+  <Gun_SRS50_CP.description>Pistola 12 mm — uma pistola muito grande, confiável e potente da Sternmeyer. Não tem nada de extraordinário, mas é bastante intimidadora.</Gun_SRS50_CP.description>
+  <Gun_SRS50S_CP.label>Arasaka "STARLYTE"</Gun_SRS50S_CP.label>
+  <Gun_SRS50S_CP.description>Pistola a laser — a primeira verdadeira pistola a laser do mundo. Desenvolvida em conjunto pela Arasaka Corporation e pela Força Aérea das Forças Armadas Unidas, a Starlyte é o resultado ultrassecreto de anos de pesquisa. Usa um carregador de bateria de alta capacidade, que desliza na parte traseira da arma, para disparar um feixe laser preciso. O laser dispara por apenas um segundo, e a bateria fornece energia para 20 tiros antes de precisar ser trocada. Foi projetada para se tornar a arma secundária padrão dos oficiais extramundanos da Força Aérea das Forças Armadas Unidas.</Gun_SRS50S_CP.description>
+</LanguageData>

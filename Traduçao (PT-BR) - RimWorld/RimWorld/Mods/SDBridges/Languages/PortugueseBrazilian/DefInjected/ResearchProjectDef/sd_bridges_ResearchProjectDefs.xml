@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<sd_bridges_research_bridge.label>Pontes</sd_bridges_research_bridge.label>
+<sd_bridges_research_bridge.description>Não deixe o vazio atrapalhar: use uma ponte para atravessá-lo.
+	
+	Permite que seus colonos coloquem fundações em água rasa. Sobre elas, é possível construir pontes ou plataformas. Desbloqueia receitas para produzir material de fundação em mesas de canteiro e usinagem.</sd_bridges_research_bridge.description>
+<sd_bridges_research_drawbridge.label>Ponte levadiça</sd_bridges_research_drawbridge.label>
+<sd_bridges_research_drawbridge.description>Não deixe o vazio atrapalhar — construa uma ponte levadiça que pode ser colocada sobre água ou pântano.</sd_bridges_research_drawbridge.description>
+<sd_bridges_research_terraforming.label>Terraformação</sd_bridges_research_terraforming.label>
+<sd_bridges_research_terraforming.description>Chegou a hora de molhar os pés — ou os dos seus inimigos. Seus colonos enfrentarão um trabalho intenso para moldar o planeta às suas necessidades.
+	
+	Desbloqueia a possibilidade de colocar água ou pisos em qualquer lugar. Permite preencher buracos de água profunda até transformá-los em água rasa para construir sobre eles.</sd_bridges_research_terraforming.description>
+</LanguageData>

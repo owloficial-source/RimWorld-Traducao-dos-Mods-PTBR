@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SmartDeconstruct>Desconstrução mais inteligente</SmartDeconstruct>
+  <SmartDeconstruct.Buildings.Label>Verificar telhados ao desconstruir construções?</SmartDeconstruct.Buildings.Label>
+  <SmartDeconstruct.Buildings.Tooltip>A funcionalidade básica do mod. Desative esta opção e "Verificar telhados ao minerar" para desativar o mod.</SmartDeconstruct.Buildings.Tooltip>
+  <SmartDeconstruct.CancelThick.Label>Cancelar ordens em telhados espessos?</SmartDeconstruct.CancelThick.Label>
+  <SmartDeconstruct.CancelThick.Tooltip>Se ativado, ordens que fariam um telhado de montanha desabar serão canceladas e uma mensagem de aviso será exibida. Não é recomendado desativar. Ignorado se "Remover telhados espessos" estiver ativado.</SmartDeconstruct.CancelThick.Tooltip>
+  <SmartDeconstruct.Mining.Label>Verificar telhados ao minerar?</SmartDeconstruct.Mining.Label>
+  <SmartDeconstruct.Mining.Tooltip>Define se a funcionalidade será aplicada também à mineração.</SmartDeconstruct.Mining.Tooltip>
+  <SmartDeconstruct.Thick.Label>Remover telhados espessos?</SmartDeconstruct.Thick.Label>
+  <SmartDeconstruct.Thick.Tooltip>Os personagens podem remover telhados espessos? Observação: esta opção será ativada se um mod que permita essa remoção estiver instalado, mas isso não é obrigatório.</SmartDeconstruct.Thick.Tooltip>
+  <SmartDeconstruct.ThickResearch.Label>Pesquisa para remover telhados espessos</SmartDeconstruct.ThickResearch.Label>
+  <SmartDeconstruct.ThickResearch.Tooltip>Projeto de pesquisa necessário para remover telhados espessos. Será definido automaticamente se “Extended Roofing” ou “Raise the Roof” estiver instalado. Exige que “Remover telhados espessos” esteja ativado.</SmartDeconstruct.ThickResearch.Tooltip>
+  <SmartDeconstruct.NonColonists.Label>Ativar para não colonos?</SmartDeconstruct.NonColonists.Label>
+  <SmartDeconstruct.NonColonists.Tooltip>Permitir que personagens que não sejam seus colonos ou animais executem as verificações?</SmartDeconstruct.NonColonists.Tooltip>
+  <SmartDeconstruct.Animals.Label>Ativar para animais?</SmartDeconstruct.Animals.Label>
+  <SmartDeconstruct.Animals.Tooltip>Permitir que os animais executem estas verificações? Se desativado, os animais farão telhados desabar sobre si mesmos, como no jogo base.</SmartDeconstruct.Animals.Tooltip>
+  <SmartDeconstruct.CurrentModVersion.Label>Versão instalada do mod: {0}</SmartDeconstruct.CurrentModVersion.Label>
+</LanguageData>

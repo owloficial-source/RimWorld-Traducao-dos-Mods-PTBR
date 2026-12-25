@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+	<VCE_AllowConditions>Permitir condições crônicas de saúde nos alimentos (Diabetes, Colesterol e Pressão arterial elevada)</VCE_AllowConditions>
+	<VCE_MustBeInstalled>Vanilla Cooking Expandida deve ser instalado para estas opções para ter qualquer efeito</VCE_MustBeInstalled>
+	<VCE_Pollinated>Apiário encontrado nas proximidades</VCE_Pollinated>
+	<VCE_NotPollinated>Nenhum apiário encontrado num raio de 6 ladrilhos (calculado na semeadura)</VCE_NotPollinated>
+	<VCE_NotInEquator>Não na região equatorial (neste planeta, abaixo de   {0}   latitude). Crescendo normalmente.</VCE_NotInEquator>
+	<VCE_InEquator>Na região equatorial, crescendo 30% mais rápido.</VCE_InEquator>
+	<VCE_NeedsShade>Esta planta precisa crescer na sombra: fora, mas sob um telhado.</VCE_NeedsShade>
+	<VCE_StuntedGrowthFertility>Crescimento reduzido devido a terrenos não rochosos</VCE_StuntedGrowthFertility>
+	<VCE_StoppedGrowthFertility>Crescimento impossível devido a terreno demasiado fértil</VCE_StoppedGrowthFertility>
+	<VCE_WaterNearby>Um corpo de água próximo está impedindo o crescimento desta planta</VCE_WaterNearby>
+	<VCE_NoWaterNearby>A falta de um corpo de água próximo está impedindo o crescimento desta planta</VCE_NoWaterNearby>
+	<VCE_NoSeaTilesNearby>Muito longe do mar, sem bônus de crescimento extra</VCE_NoSeaTilesNearby>
+	<VCE_SeaTilesNearby> {0}   telhas marinhas próximas, proporcionando   {0}  % bônus de crescimento</VCE_SeaTilesNearby>
+</LanguageData>

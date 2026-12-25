@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MVCF_EnableAll.label>ativar todos os recursos</MVCF_EnableAll.label>
+  <MVCF_EnableAll.description>Todos os recursos serão ativados se esta definição estiver incluída.</MVCF_EnableAll.description>
+  <FF_MVCF_EnableAll.label>ativar todos os recursos</FF_MVCF_EnableAll.label>
+  <FF_MVCF_EnableAll.description>Todos os recursos serão ativados se esta definição estiver incluída.</FF_MVCF_EnableAll.description>
+  <FF_CombatBionics_Enable.label>ativar recursos</FF_CombatBionics_Enable.label>
+  <FF_CombatBionics_Enable.description>Ativa os recursos do MVCF.</FF_CombatBionics_Enable.description>
+</LanguageData>

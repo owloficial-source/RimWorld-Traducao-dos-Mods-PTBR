@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PlantTallYellowGrass.label>Capim Alto</PlantTallYellowGrass.label>
+  <PlantTallYellowGrass.description>Capim alto selvagem. Retarda significativamente qualquer pessoa que se mova sobre ele.</PlantTallYellowGrass.description>
+
+  <SavannaTreeAcacia.label>Acácia</SavannaTreeAcacia.label>
+  <SavannaTreeAcacia.description>Nativas de regiões subtropicais de todo o mundo, as acácias crescem até mesmo nos climas mais rigorosos.</SavannaTreeAcacia.description>
+
+  <SavannaBush.label>Arbusto</SavannaBush.label>
+  <SavannaBush.description>Um pequeno arbusto.</SavannaBush.description>
+
+  <SavannaTreeBaobab.label>Baobá</SavannaTreeBaobab.label>
+  <SavannaTreeBaobab.description>Uma árvore grande e arredondada, nativa das savanas tropicais.</SavannaTreeBaobab.description>
+</LanguageData>

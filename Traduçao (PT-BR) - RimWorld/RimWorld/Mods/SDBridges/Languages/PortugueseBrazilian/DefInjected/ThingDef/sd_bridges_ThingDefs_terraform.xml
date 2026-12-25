@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<sd_bridges_terraform_ChestDeepMovingWater.label>água corrente até o peito</sd_bridges_terraform_ChestDeepMovingWater.label>
+<sd_bridges_terraform_ChestDeepMovingWater.description>Bem-vindo às profundezas. Pode ser colocada sobre água corrente rasa. É intransponível!</sd_bridges_terraform_ChestDeepMovingWater.description>
+<sd_bridges_terraform_DeepWater.label>água profunda</sd_bridges_terraform_DeepWater.label>
+<sd_bridges_terraform_DeepWater.description>Bem-vindo às profundezas. Pode ser colocada sobre água rasa. É intransponível!</sd_bridges_terraform_DeepWater.description>
+<sd_bridges_terraform_DigUpWater.label>escavar água</sd_bridges_terraform_DigUpWater.label>
+<sd_bridges_terraform_DigUpWater.description>Os colonos prepararão o terreno para posteriormente transformá-lo em quadrados de água. Isso criará terreno lamacento que poderá ser convertido em água rasa mais tarde.</sd_bridges_terraform_DigUpWater.description>
+<sd_bridges_terraform_MarshWater.label>pântano</sd_bridges_terraform_MarshWater.label>
+<sd_bridges_terraform_MarshWater.description>O pântano dificulta a caminhada dos inimigos. Pode ser colocado sobre lama, água rasa ou quadrados de pântano. Não pode ser colocado sobre água profunda. O pântano reduz a velocidade dos colonos.</sd_bridges_terraform_MarshWater.description>
+<sd_bridges_terraform_ShallowMovingWater.label>água corrente rasa</sd_bridges_terraform_ShallowMovingWater.label>
+<sd_bridges_terraform_ShallowMovingWater.description>A mais rasa das águas correntes. Pode ser colocada sobre lama, pântano ou bases de fundação para convertê-las novamente em quadrados de água rasa. A água rasa reduz a velocidade dos colonos.</sd_bridges_terraform_ShallowMovingWater.description>
+<sd_bridges_terraform_ShallowWater.label>água rasa</sd_bridges_terraform_ShallowWater.label>
+<sd_bridges_terraform_ShallowWater.description>A mais rasa das águas. Pode ser colocada sobre lama, pântano ou bases de fundação para convertê-las novamente em quadrados de água rasa. A água rasa reduz a velocidade dos colonos.</sd_bridges_terraform_ShallowWater.description>
+</LanguageData>

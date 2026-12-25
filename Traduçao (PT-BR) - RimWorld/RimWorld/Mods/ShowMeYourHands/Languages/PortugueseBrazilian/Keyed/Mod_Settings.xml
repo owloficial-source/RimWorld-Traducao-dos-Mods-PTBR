@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SMYH.settings>Configurações</SMYH.settings>
+  <SMYH.summary>Resumo</SMYH.summary>
+  <SMYH.summary.tooltip>Clique no nome de um mod para filtrar a lista e mostrar apenas armas desse mod</SMYH.summary.tooltip>
+  <SMYH.unknown>Desconhecido</SMYH.unknown>
+  <SMYH.uiscale.label>INFORMAÇÃO\nA escala da interface não está definida em 1,0x. A interface das configurações pode parecer estranha para algumas armas.</SMYH.uiscale.label>
+  <SMYH.uiscale.tooltip>Algumas armas precisam ser giradas porque sua textura não usa o ângulo padrão. A função de rotação apresenta problemas quando a escala da interface é diferente de 1,0x. Não é necessário alterar a escala para que as configurações tenham efeito.</SMYH.uiscale.tooltip>
+  <SMYH.copy.label>Copiar valores manuais</SMYH.copy.label>
+  <SMYH.copy.tooltip>Copia os valores alterados em um formato XML que pode ser usado para criar melhores definições padrão</SMYH.copy.tooltip>
+  <SMYH.copy.button>Copiar tudo</SMYH.copy.button>
+  <SMYH.copied>Dados modificados copiados para a área de transferência.</SMYH.copied>
+  <SMYH.copyselected.button>Copiar selecionado</SMYH.copyselected.button>
+  <SMYH.paste.button>Colar configurações</SMYH.paste.button>
+  <SMYH.copyone.button>Copiar configurações</SMYH.copyone.button>
+  <SMYH.paste.info>Configurações coladas</SMYH.paste.info>
+  <SMYH.copy.info>Configurações copiadas</SMYH.copy.info>
+  <SMYH.resetall.label>Redefinição manual da configuração</SMYH.resetall.label>
+  <SMYH.resetall.tooltip>Redefinir todas as configurações manuais das mãos</SMYH.resetall.tooltip>
+  <SMYH.resetall.button>Redefinir tudo</SMYH.resetall.button>
+  <SMYH.resetselected.button>Redefinir selecionado</SMYH.resetselected.button>
+  <SMYH.logging.label>Ativar registro detalhado</SMYH.logging.label>
+  <SMYH.logging.tooltip>Exibe registros detalhados para ajudar a encontrar erros</SMYH.logging.tooltip>
+  <SMYH.rotation.label>Ativar suporte a rotação</SMYH.rotation.label>
+  <SMYH.rotation.tooltip>Permite definir uma rotação personalizada das mãos. Isso só terá efeito ao usar uma textura de mão não padrão</SMYH.rotation.tooltip>
+  <SMYH.matchartificiallimb.label>Tentar combinar com membros substituídos</SMYH.matchartificiallimb.label>
+  <SMYH.matchartificiallimb.tooltip>Se as mãos do personagem tiverem sido substituídas por mãos artificiais, tenta mostrar a cor do membro artificial</SMYH.matchartificiallimb.tooltip>
+  <SMYH.matchhandamounts.label>Não mostrar mãos ausentes</SMYH.matchhandamounts.label>
+  <SMYH.matchhandamounts.tooltip>Se o personagem estiver sem uma mão, mostra apenas a mão principal em armas de duas mãos</SMYH.matchhandamounts.tooltip>
+  <SMYH.showwhencarry.label>Mostrar mãos ao carregar objetos</SMYH.showwhencarry.label>
+  <SMYH.showwhencarry.tooltip>Desenha as mãos quando os personagens estão carregando objetos</SMYH.showwhencarry.tooltip>
+  <SMYH.showcrawling.label>Mostrar mãos ao rastejar</SMYH.showcrawling.label>
+  <SMYH.showcrawling.tooltip>Mostra as mãos quando o personagem está nocauteado e rastejando</SMYH.showcrawling.tooltip>
+  <SMYH.showothertimes.label>Sempre mostrar mãos</SMYH.showothertimes.label>
+  <SMYH.showothertimes.tooltip>Desenha mãos estáticas ao lado do personagem quando ele não está usando-as em outra ação. Alguns problemas foram relatados e estou trabalhando em uma solução melhor</SMYH.showothertimes.tooltip>
+  <SMYH.matcharmor.label>Tentar combinar com a cor da armadura</SMYH.matcharmor.label>
+  <SMYH.matcharmor.tooltip>Se o personagem estiver usando uma armadura que cubra as mãos, tenta combinar a cor das mãos com a da armadura</SMYH.matcharmor.tooltip>
+  <SMYH.resizehands.label>Redimensionar mãos conforme o tamanho corporal</SMYH.resizehands.label>
+  <SMYH.resizehands.tooltip>Tenta ajustar o tamanho das mãos ao tamanho do personagem. Pode parecer estranho se a definição da raça usar valores inesperados.</SMYH.resizehands.tooltip>
+  <SMYH.repositionhands.label>Reposicionar mãos em armas grandes</SMYH.repositionhands.label>
+  <SMYH.repositionhands.tooltip>Compensa armas com um tamanho de desenho maior. Esta opção pode ser desativada em casos em que outro mod substitui o tamanho de desenho, como nas animações do Yayo Combat 3.</SMYH.repositionhands.tooltip>
+  <SMYH.version.label>Versão instalada do mod: {0}</SMYH.version.label>
+  <SMYH.error.weapon>Erro: não foi possível encontrar a arma {0} no banco de dados</SMYH.error.weapon>
+  <SMYH.error.hands>Erro: não foi possível encontrar as informações das mãos de {0} no banco de dados</SMYH.error.hands>
+  <SMYH.error.texture>Erro: não foi possível encontrar as informações de textura de {0} no banco de dados</SMYH.error.texture>
+  <SMYH.twohands.label>Usa duas mãos</SMYH.twohands.label>
+  <SMYH.nohands.label>Não usa as mãos</SMYH.nohands.label>
+  <SMYH.mainhandhorizontal.label>Posição horizontal da mão principal</SMYH.mainhandhorizontal.label>
+  <SMYH.mainhandvertical.label>Posição vertical da mão principal</SMYH.mainhandvertical.label>
+  <SMYH.mainhandrotation.label>Rotação da mão principal</SMYH.mainhandrotation.label>
+  <SMYH.renderbehind.label>Renderizar atrás da arma</SMYH.renderbehind.label>
+  <SMYH.offhandhorizontal.label>Posição horizontal da mão secundária</SMYH.offhandhorizontal.label>
+  <SMYH.offhandvertical.label>Posição vertical da mão secundária</SMYH.offhandvertical.label>
+  <SMYH.offhandrotation.label>Rotação da mão secundária</SMYH.offhandrotation.label>
+  <SMYH.style.label>Estilo:</SMYH.style.label>
+  <SMYH.styledefault.label>Padrão</SMYH.styledefault.label>
+  <SMYH.degree>{0}°</SMYH.degree>
+  <SMYH.reset.button>Redefinir</SMYH.reset.button>
+  <SMYH.undo.button>Desfazer</SMYH.undo.button>
+  <SMYH.save.button>Salvar</SMYH.save.button>
+  <SMYH.resetsingle.confirm>Isso removerá qualquer configuração salva das mãos para a arma e recarregará as configurações padrão</SMYH.resetsingle.confirm>
+  <SMYH.resetall.confirm>Isso removerá TODAS as configurações de mãos salvas para TODAS as armas e recarregará as configurações padrão</SMYH.resetall.confirm>
+  <SMYH.resetselected.confirm>Isso removerá todas as configurações de mãos salvas para o mod {0}</SMYH.resetselected.confirm>
+  <SMYH.showhidden>Mostrar {0} armas ocultas</SMYH.showhidden>
+  <SMYH.weaponrow.red>Usa as configurações padrão</SMYH.weaponrow.red>
+  <SMYH.weaponrow.cyan>Possui configurações personalizadas incluídas no mod</SMYH.weaponrow.cyan>
+  <SMYH.weaponrow.green>Possui configurações pessoais definidas pelo jogador</SMYH.weaponrow.green>
+  <SMYH.draginfo>Clique com o botão esquerdo e arraste para definir a posição da mão principal; clique com o botão direito e arraste para definir a posição da mão secundária.</SMYH.draginfo>
+  <SMYH.rotate>Use a roda do mouse para girar as mãos. Mantenha SHIFT pressionado para girar mais rápido</SMYH.rotate>
+  <SMYH.basehandsize.label>Tamanho básico das mãos: {0}</SMYH.basehandsize.label>
+  <SMYH.basehandsize.tooltip>O tamanho básico das mãos antes de qualquer recálculo baseado no tamanho corporal</SMYH.basehandsize.tooltip>
+  <SMYH.showhandscolonistsonly.label>Mostrar somente em colonos</SMYH.showhandscolonistsonly.label>
+  <SMYH.showhandscolonistsonly.tooltip>As mãos só serão exibidas em colonos, escravos, mecanoides da colônia e outros personagens controlados pelo jogador.</SMYH.showhandscolonistsonly.tooltip>
+  <SMYH.showonraces.label>Raças ativadas</SMYH.showonraces.label>
+  <SMYH.showonraces.search>Pesquisar</SMYH.showonraces.search>
+  <SMYH.search.tooltip>Pesquisar pelo nome da arma, nome interno ou nome do mod</SMYH.search.tooltip>
+  <SMYH.showonraces.reset>Redefinir</SMYH.showonraces.reset>
+</LanguageData>

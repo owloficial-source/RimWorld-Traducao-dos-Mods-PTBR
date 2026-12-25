@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LTF_TpBench.label>bancada de teletransporte</LTF_TpBench.label>
+  <LTF_TpBench.description>Uma grande bancada para controlar o teletransportador. Requer muita energia.
+- Requer pelo menos 1 ponto de teletransporte.
+Defina suas ordens e programe deslocamentos estratégicos.</LTF_TpBench.description>
+</LanguageData>

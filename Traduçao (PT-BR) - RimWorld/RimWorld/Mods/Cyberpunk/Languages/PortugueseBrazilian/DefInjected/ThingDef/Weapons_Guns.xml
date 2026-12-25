@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CP_Gun_Revolver.label>revólver .357 Special</CP_Gun_Revolver.label>
+  <CP_Gun_Revolver.description>Revólver .357 — uma arma muito barata, mas surpreendentemente confiável. A falta de miras de verdade e o cão oculto são um pouco estranhos, mas ela serve muito bem como arma reserva ou para defesa de emergência. Muitos nômades a usam como arma secundária, provavelmente mais pelo baixo custo do que por qualquer outra razão. Fabricada pelos Technomancers e vendida em todos os mercados. Não existem duas exatamente iguais.</CP_Gun_Revolver.description>
+  <CP_Gun_Autopistol.label>Beretta M1951</CP_Gun_Autopistol.label>
+  <CP_Gun_Autopistol.description>Pistola de 9 mm — um modelo automático antigo. Fraca e de curto alcance, mas rápida.</CP_Gun_Autopistol.description>
+  <CP_Gun_PumpShotgun.label>escopeta de cano duplo</CP_Gun_PumpShotgun.label>
+  <CP_Gun_PumpShotgun.description>Escopeta calibre 12 — um modelo antigo. Letal, mas de curto alcance.</CP_Gun_PumpShotgun.description>
+  <CP_Gun_ChainShotgun.label>escopeta-serra</CP_Gun_ChainShotgun.label>
+  <CP_Gun_ChainShotgun.description>Poder de fogo exagerado em um tamanho fácil de manejar. Esta escopeta automática de cano curto é devastadora a curta distância, mas praticamente inútil a longa distância. Em espaços fechados, porém, destrói qualquer oponente.</CP_Gun_ChainShotgun.description>
+  <CP_Gun_BoltActionRifle.label>Winchester modelo 70</CP_Gun_BoltActionRifle.label>
+  <CP_Gun_BoltActionRifle.description>Rifle .30-06 — o Winchester Modelo 70 é um rifle esportivo de ferrolho. Desde seu lançamento, em 1936, ocupa um lugar icônico na cultura esportiva americana e é muito estimado pelos atiradores. Recebeu o apelido de “o rifle dos atiradores”. Seu mecanismo tem semelhanças com os projetos Mauser e deriva do modelo Winchester 54, anterior.</CP_Gun_BoltActionRifle.description>
+  <CP_Gun_AssaultRifle.label>fuzil de assalto M16A</CP_Gun_AssaultRifle.label>
+  <CP_Gun_AssaultRifle.description>Fuzil de assalto 5,56 mm — o M16, oficialmente designado Rifle, Calibre 5,56 mm, M16, é uma adaptação militar do Armalite AR-15. O M16 original era um fuzil seletivo de 5,56 × 45 mm com carregador de 20 cartuchos.</CP_Gun_AssaultRifle.description>
+  <CP_Gun_SniperRifle.label>Heckler &amp; Koch PSG1</CP_Gun_SniperRifle.label>
+  <CP_Gun_SniperRifle.description>Rifle de precisão 7,62 mm — o PSG1 é mecanicamente baseado no fuzil G3 e possui um dispositivo de fechamento do ferrolho de baixo ruído.</CP_Gun_SniperRifle.description>
+  <CP_Gun_MachinePistol.label>submetralhadora Uzi</CP_Gun_MachinePistol.label>
+  <CP_Gun_MachinePistol.description>Submetralhadora 9 mm — a Uzi está em serviço principalmente com as Forças de Defesa de Israel desde 1954. Usa cartuchos 9 × 19 mm Parabellum e tem cadência superior a 600 disparos por minuto.</CP_Gun_MachinePistol.description>
+  <CP_Gun_HeavySMG.label>Intratec TEC DC-9</CP_Gun_HeavySMG.label>
+  <CP_Gun_HeavySMG.description>Submetralhadora 9 mm — uma das armas mais usadas por criminosos. Pode receber mira a laser e carregadores de 32 ou 50 cartuchos.</CP_Gun_HeavySMG.description>
+  <CP_Gun_IncendiaryLauncher.label>lançador incendiário T-9</CP_Gun_IncendiaryLauncher.label>
+  <CP_Gun_IncendiaryLauncher.description>Lançador de virotes incendiários. Comece a disparar.</CP_Gun_IncendiaryLauncher.description>
+  <CP_Gun_LMG.label>Militech M-77</CP_Gun_LMG.label>
+  <CP_Gun_LMG.description>Metralhadora leve 5,56 mm — uma arma de apoio de esquadrão padrão da Militech, alimentada por fita e muito durável.</CP_Gun_LMG.description>
+  <CP_Gun_ChargeRifle.label>Arasaka-UMAF Starburst</CP_Gun_ChargeRifle.label>
+  <CP_Gun_ChargeRifle.description>Fuzil a laser — o irmão mais velho e um pouco menos sofisticado do Starlyte. Este fuzil usa um módulo de bateria muito maior, que permite armazenar cargas mais numerosas e ligeiramente mais potentes. Em todos os outros aspectos, é igual. Esta arma será distribuída exclusivamente aos soldados extramundanos das Forças Armadas Unidas.</CP_Gun_ChargeRifle.description>
+  <CP_Gun_Minigun.label>Dover GA-1112 Autogun</CP_Gun_Minigun.label>
+  <CP_Gun_Minigun.description>Metralhadora 12 mm — a GA-1112 é uma metralhadora portátil para munição longa de 12 mm sem estojo. A arma de dois canos é alimentada por um tambor inferior. Pesa cerca de 15 kg e vem com uma bandoleira; um sistema integrado de arma inteligente compensa o disparo a partir do quadril. É preciso apertar o gatilho para dar partida no motor (um cartucho de manobra) antes de disparar. A arma portátil definitiva para supressão de área, ideal para ciborgues! Também pode ser montada em veículos com suporte giratório, reservatório de 1.200 cartuchos e alimentação direta do motor.</CP_Gun_Minigun.description>
+  <CP_Gun_TripleRocket.label>Arasaka 3-Shot</CP_Gun_TripleRocket.label>
+  <CP_Gun_TripleRocket.description>Lançador de mísseis de 70 mm — este lançador antitanque de três disparos lança mísseis HEAT perfurantes de blindagem, guiados por fio, contra o alvo.</CP_Gun_TripleRocket.description>
+  <CP_Gun_ChargeBlasterHeavy.label>Militech AM-5</CP_Gun_ChargeBlasterHeavy.label>
+  <CP_Gun_ChargeBlasterHeavy.description>Rifle de antimatéria 30 mm EHI — uma versão maior do rifle antimaterial AM-3 da Militech. Os dois têm aparência quase idêntica, mas a empunhadura desta arma é um pouco maior, pois foi projetada para uso contra mecanoides e por indivíduos com conversão corporal completa.</CP_Gun_ChargeBlasterHeavy.description>
+  <CP_Gun_InfernoCannon.label>canhão Inferno</CP_Gun_InfernoCannon.label>
+  <CP_Gun_InfernoCannon.description>Dispositivo de miniartilharia que dispara munição incendiária. Construído por mecanoides.</CP_Gun_InfernoCannon.description>
+  <CP_Gun_ChargeLance.label>canhão eletromagnético Arasaka Firelance</CP_Gun_ChargeLance.label>
+  <CP_Gun_ChargeLance.description>O melhor canhão eletromagnético que se pode obter. A Arasaka deixou a concorrência para trás com seu modelo mais recente, que causou certa polêmica quando a Militech a acusou de roubar os projetos no início deste ano. A arma possui um módulo removível de munição e energia, que precisa ser trocado a cada três disparos.</CP_Gun_ChargeLance.description>
+</LanguageData>

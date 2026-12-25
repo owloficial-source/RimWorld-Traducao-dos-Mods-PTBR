@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+
+
+
+<VFE_ChunkToMine>Perfuração para   {0} </VFE_ChunkToMine>
+<VFE_ChunkRandomMine>Perfurar para Chunks Aleatórios</VFE_ChunkRandomMine>
+<VFE_ChooseMine>Escolha o tipo de bloco a perfurar</VFE_ChooseMine>
+<VFE_ChooseMineDesc>Escolha o tipo de pedaço para perfurar. Você pode escolher qualquer um dos tipos de rocha do mapa, ou aleatório</VFE_ChooseMineDesc>
+<VFE_RandomRock>Bloco aleatório</VFE_RandomRock>
+<VFE_PleaseSelectOutput>Selecionar saída da máquina</VFE_PleaseSelectOutput>
+<VFE_NeedsWater>Este edifício deve ser colocado na água.</VFE_NeedsWater>
+<VFE_NeedsSand>Este edifício deve ser colocado na areia</VFE_NeedsSand>
+
+
+
+<VFE_ChangeGraphic>Gráfico Aleatório</VFE_ChangeGraphic>
+<VFE_ChangeGraphicDesc>Alterar gráfico deste edifício aleatoriamente entre aqueles disponíveis</VFE_ChangeGraphicDesc>
+
+<VFE_ChooseGraphic>Escolher Gráfico</VFE_ChooseGraphic>
+<VFE_ChooseGraphicDesc>Escolha o gráfico deste edifício através de um menu com todas as opções disponíveis</VFE_ChooseGraphicDesc>
+
+<VFE_NoGraphics>Este edifício não tem gráficos extra aleatórios para escolher. Alguns modder adicionaram a classe comp ao edifício sem gráficos alternativos, o que é estranho</VFE_NoGraphics>
+
+
+
+
+<VFE_HideRandomizeButton>Esconder os botões "Graphic Random" e "Escolha Gráfico"</VFE_HideRandomizeButton>
+<VFE_RandomBuildingsDontStartRandom>Não iniciar edifícios com gráficos aleatórios como aleatórios</VFE_RandomBuildingsDontStartRandom>
+
+<VFE.SwitchLightColor>Mudar a cor da luz</VFE.SwitchLightColor>
+<VFE.SwitchLightColorDesc>Mudar a cor da luz actual.</VFE.SwitchLightColorDesc>
+<VFE.ChangeColorTo>Mudar a cor para   {0}  </VFE.ChangeColorTo>
+<VFE.ColorSwitchPowerOff>A energia está desligada. Impossível mudar de cor.</VFE.ColorSwitchPowerOff>
+</LanguageData>

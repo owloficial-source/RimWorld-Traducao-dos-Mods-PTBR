@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Bofors 40 mm -->
+  <Turret_40mmGun.label>Bofors de 40 mm</Turret_40mmGun.label>
+  <Turret_40mmGun.description>Uma arma antiaerea de 40 mm. Deixa uma caixa de arma ao ser desmontada. Precisa de operador e nao pode disparar sobre muros. Explode quando danificada.</Turret_40mmGun.description>
+  <Artillery_40mmGun.label>Canhao de 40 mm</Artillery_40mmGun.label>
+  <Artillery_40mmGun.description>Arma Bofors de 40 mm.</Artillery_40mmGun.description>
+  <AAA_Turret_Dual40mmGun.label>Bofors duplo de 40 mm</AAA_Turret_Dual40mmGun.label>
+  <AAA_Turret_Dual40mmGun.description>Uma arma antiaerea dupla de 40 mm. Deixa caixas de arma ao ser desmontada. Precisa de operador e nao pode disparar sobre muros. Explode quando danificada.</AAA_Turret_Dual40mmGun.description>
+  <AAA_Artillery_Dual40mmGun.label>Canhao duplo de 40 mm</AAA_Artillery_Dual40mmGun.label>
+  <AAA_Artillery_Dual40mmGun.description>Metralhadora dupla Bofors de 40 mm.</AAA_Artillery_Dual40mmGun.description>
+  <AAA_Turret_Quad40mmGun.label>Bofors quadruplo de 40 mm</AAA_Turret_Quad40mmGun.label>
+  <AAA_Turret_Quad40mmGun.description>Uma arma antiaerea quadrupla de 40 mm. Deixa caixas de arma ao ser desmontada. Precisa de operador e nao pode disparar sobre muros. Explode quando danificada.</AAA_Turret_Quad40mmGun.description>
+  <AAA_Artillery_Quad40mmGun.label>Canhao quadruplo de 40 mm</AAA_Artillery_Quad40mmGun.label>
+  <AAA_Artillery_Quad40mmGun.description>Metralhadora quadrupla Bofors de 40 mm.</AAA_Artillery_Quad40mmGun.description>
+  <AAA_Crate_Bofors.label>Caixa de arma Bofors de 40 mm</AAA_Crate_Bofors.label>
+  <AAA_Crate_Bofors.description>Artilharia antiaerea Bofors de 40 mm. Muito pesada para carregar; deve ser usada para montar uma torreta.</AAA_Crate_Bofors.description>
+</LanguageData>

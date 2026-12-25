@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Gun_AL20_CP.label>Arasaka Light 20 mm</Gun_AL20_CP.label>
+  <Gun_AL20_CP.description>A arma favorita dos caçadores de ciberpsicopatas. Com quase 2 m de comprimento, este canhão dispara cartuchos de urânio empobrecido em velocidade supersônica.</Gun_AL20_CP.description>
+  <Gun_MR_CP.label>Militech Renegade</Gun_MR_CP.label>
+  <Gun_MR_CP.description>A arma favorita dos caçadores de ciberpsicopatas. Com quase 2 m de comprimento, este canhão dispara cartuchos de urânio empobrecido em velocidade supersônica.</Gun_MR_CP.description>
+  <Gun_AG1141_CP.label>Arasaka G-1141</Gun_AG1141_CP.label>
+  <Gun_AG1141_CP.description>Lançador de mísseis de 40 mm — um micromíssil muito raro, com raio de curva pequeno e resposta rápida aos movimentos do alvo. Ideal contra alvos blindados.</Gun_AG1141_CP.description>
+  <Gun_MRPGA_CP.label>Militech RPG-um</Gun_MRPGA_CP.label>
+  <Gun_MRPGA_CP.description>Lançador de granadas — o antigo conceito da bazuca recarregável voltou com este lançador de granadas-foguete de 67 mm.</Gun_MRPGA_CP.description>
+  <Gun_MAM3_CP.label>Militech AM-3</Gun_MAM3_CP.label>
+  <Gun_MAM3_CP.description>Rifle antimaterial 30 mm EHI — este rifle usa projéteis de 30 mm com urânio empobrecido e propulsão por foguete para destruir ciborgues de combate, armaduras motorizadas e mecanoides. Conta com sistema de recuo hidropneumático, freio de boca avançado, coronha absorvedora de impacto e bipé. O AM-3 inclui trava de arma inteligente ciberóptica e luneta variável de 2–10×, com opções de baixa luminosidade e imagem térmica.</Gun_MAM3_CP.description>
+  <Gun_MBMFG_CP.label>Militech BMFG</Gun_MBMFG_CP.label>
+  <Gun_MBMFG_CP.description>Canhão de plasma de 30 mm — os avanços na tecnologia de propelente eletrotérmico permitiram que muitas armas disparassem com mais força e rapidez. A Militech decidiu aplicar o mesmo princípio a uma arma grande, mas mais leve. O resultado é o BMFG, um canhão de 30 mm verdadeiramente portátil. Não deve ser disparado do ombro; recomenda-se algum tipo de implante inteligente.</Gun_MBMFG_CP.description>
+  <Gun_MM95A1_CP.label>Militech M95A1</Gun_MM95A1_CP.label>
+  <Gun_MM95A1_CP.description>Canhão eletromagnético — em um empreendimento conjunto financiado pelas Forças Armadas Unidas, a Militech levou a tecnologia dos canhões eletromagnéticos a um novo patamar. Três grandes eletroímãs alimentam a arma, que pode ser recarregada facilmente com projéteis baratos feitos de rolamentos de esferas. É apenas um pouco maior e mais desajeitada que um fuzil de assalto pesado, embora o recuo seja muito mais intenso. Como conseguiram fazer um canhão eletromagnético portátil tão pequeno é um mistério.</Gun_MM95A1_CP.description>
+</LanguageData>

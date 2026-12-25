@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+	<VEF.Factions.Contraband_Booze_GiftWarning>Dar   {ILLEGALTHING_label}   de presente viola a lei da facção   {FACTION_name}  . Isso pode afetar suas relações com eles no futuro.</VEF.Factions.Contraband_Booze_GiftWarning>
+	<VEF.Factions.Contraband_Booze_GiftIllegalWarning>Dar   {ILLEGALTHING_label}   de presente para   {ILLEGALFACTION_name}   viola a lei da facção   {FACTION_name}  . Isso pode afetar suas relações com eles no futuro.</VEF.Factions.Contraband_Booze_GiftIllegalWarning>
+
+	<VEF.Factions.Contraband_Booze_SellWarning>Vender   {ILLEGALTHING_label}   viola a lei da facção   {FACTION_name}  . Isso pode afetar suas relações com eles no futuro.</VEF.Factions.Contraband_Booze_SellWarning>
+	<VEF.Factions.Contraband_Booze_SellIllegalWarning>Vender   {ILLEGALTHING_label}   para   {ILLEGALFACTION_name}   viola a lei da facção   {FACTION_name}  . Isso pode afetar suas relações com eles no futuro.</VEF.Factions.Contraband_Booze_SellIllegalWarning>
+
+	<VEF.Factions.Contraband_Booze_LetterLabel> {FACTION_name}  está furiosa</VEF.Factions.Contraband_Booze_LetterLabel>
+	<VEF.Factions.Contraband_Booze_LetterDescGift> {FACTION_name}   descobriu que você deu   {ILLEGALTHING_label}   de presente sem o seu conhecimento. A facção considera isso ilegal, e as relações se deterioraram.</VEF.Factions.Contraband_Booze_LetterDescGift>
+	<VEF.Factions.Contraband_Booze_LetterDescSold> {FACTION_name}   descobriu que você vendeu   {ILLEGALTHING_label}   sem o seu conhecimento. A facção considera isso ilegal, e as relações se deterioraram.</VEF.Factions.Contraband_Booze_LetterDescSold>
+	
+	<VEF.Factions.Contraband_Booze_LetterDescIllegalGift> {FACTION_name}   descobriu que você deu   {ILLEGALTHING_label}   de presente para   {ILLEGALFACTION_name}   sem o seu conhecimento. A facção considera isso ilegal, e as relações se deterioraram.</VEF.Factions.Contraband_Booze_LetterDescIllegalGift>
+	<VEF.Factions.Contraband_Booze_LetterDescIllegalSold> {FACTION_name}   descobriu que você vendeu   {ILLEGALTHING_label}   para   {ILLEGALFACTION_name}   sem o seu conhecimento. A facção considera isso ilegal, e as relações se deterioraram.</VEF.Factions.Contraband_Booze_LetterDescIllegalSold>
+	
+	<VEF.Factions.Contraband_Booze_RelationInfo>A boa vontade com   {FACTION_name}   agora é   {1}  . (Alterada em   {2}  )</VEF.Factions.Contraband_Booze_RelationInfo>
+	
+	<VEF.Factions.FactionDef_Description_Contraband>Dados relativos às transações</VEF.Factions.FactionDef_Description_Contraband>
+	<VEF.Factions.FactionDef_Description_Positives>Boa vontade positiva da negociação   {0}  </VEF.Factions.FactionDef_Description_Positives>
+	<VEF.Factions.FactionDef_Description_Negatives>Boa vontade negativa da negociação   {0}  </VEF.Factions.FactionDef_Description_Negatives>
+</LanguageData>

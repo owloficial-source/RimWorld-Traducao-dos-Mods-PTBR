@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PoisonSoil.label>solo venenoso</PoisonSoil.label>
+  <PoisonMarshyTerrain.label>solo pantanoso</PoisonMarshyTerrain.label>
+  <PoisonSoilRich.label>solo fértil</PoisonSoilRich.label>
+  <PoisonMud.label>lama</PoisonMud.label>
+  <PoisonMarsh.label>pântano</PoisonMarsh.label>
+  <PoisonMossyTerrain.label>terra coberta de líquen</PoisonMossyTerrain.label>
+</LanguageData>

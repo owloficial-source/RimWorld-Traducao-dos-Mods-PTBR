@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Magazine_20mm_HighExplosive.label>Carregador HE de 20 mm</Magazine_20mm_HighExplosive.label>
+  <Magazine_20mm_HighExplosive.description>Um carregador de projéteis de 20 mm carregado com explosivos. Contém munição suficiente para vários disparos em rajada. Explode quando danificado.</Magazine_20mm_HighExplosive.description>
+  <Bullet_20mm_HighExplosive.label>Projéteis HE de 20 mm</Bullet_20mm_HighExplosive.label>
+  <Magazine_20mm_ArmorPiercing.label>Carregador perfurante de 20 mm</Magazine_20mm_ArmorPiercing.label>
+  <Magazine_20mm_ArmorPiercing.description>Um carregador de projéteis perfurantes de 20 mm. Contém munição suficiente para vários disparos em rajada. Explode quando danificado.</Magazine_20mm_ArmorPiercing.description>
+  <Bullet_20mm_ArmorPiercing.label>Projéteis perfurantes de 20 mm</Bullet_20mm_ArmorPiercing.label>
+</LanguageData>

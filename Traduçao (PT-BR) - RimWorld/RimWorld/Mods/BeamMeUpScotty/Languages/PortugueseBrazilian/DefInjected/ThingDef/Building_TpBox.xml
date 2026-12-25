@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LTF_TpBox.label>caixa de teletransporte</LTF_TpBox.label>
+  <LTF_TpBox.description>Uma estrutura feita para teletransportar animais incapacitados. Precisa estar associada a um ponto de teletransporte.</LTF_TpBox.description>
+  <LTF_TpBox.comps.CompUsable.useLabel>Vincular</LTF_TpBox.comps.CompUsable.useLabel>
+</LanguageData>

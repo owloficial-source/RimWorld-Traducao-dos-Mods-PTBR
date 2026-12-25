@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <SR_Building_BondageBed.label>cama de contenção</SR_Building_BondageBed.label>
+  <SR_Building_BondageBed.description>Uma cama usada para prender prisioneiros e impedir que causem problemas.</SR_Building_BondageBed.description>
+  <SR_Building_AdvancedBondageBed.label>cama de contenção avançada</SR_Building_AdvancedBondageBed.label>
+  <SR_Building_AdvancedBondageBed.description>Uma cama reforçada para restringir colonos em situações difíceis. Apesar da função, oferece conforto semelhante ao de uma cama comum.</SR_Building_AdvancedBondageBed.description>
+  <SR_Building_ElectricChair.label>cadeira elétrica</SR_Building_ElectricChair.label>
+  <SR_Building_ElectricChair.description>Uma cadeira equipada para aplicar choque elétrico. O modo de alta tensão pode matar o prisioneiro e exige bastante energia da rede.</SR_Building_ElectricChair.description>
+  <SR_Building_Mattress.label>colchão improvisado</SR_Building_Mattress.label>
+  <SR_Building_Mattress.description>Um colchão ruim, mas ainda melhor que nada.</SR_Building_Mattress.description>
+  <SR_SimpleBed.label>cama simples</SR_SimpleBed.label>
+  <SR_SimpleBed.description>Uma cama improvisada, um pouco desconfortável, mas econômica.</SR_SimpleBed.description>
+  <SR_NiceBed.label>cama bonita</SR_NiceBed.label>
+  <SR_NiceBed.description>Uma cama confortável e bem construída.</SR_NiceBed.description>
+  <SR_DoubleNiceBed.label>cama dupla bonita</SR_DoubleNiceBed.label>
+  <SR_DoubleNiceBed.description>Uma cama confortável que acomoda duas pessoas.</SR_DoubleNiceBed.description>
+  <SR_Building_AdvancedBondageBed.comps.CompUsableAdvancedBondageBed.useLabel>usar cama avançada</SR_Building_AdvancedBondageBed.comps.CompUsableAdvancedBondageBed.useLabel>
+  <SR_Building_BondageBed.comps.CompUsableBondageBed.useLabel>usar cama de contenção</SR_Building_BondageBed.comps.CompUsableBondageBed.useLabel>
+  <SR_Building_ElectricChair.comps.CompUsableElectricChair.useLabel>aplicar choque elétrico</SR_Building_ElectricChair.comps.CompUsableElectricChair.useLabel>
+</LanguageData>

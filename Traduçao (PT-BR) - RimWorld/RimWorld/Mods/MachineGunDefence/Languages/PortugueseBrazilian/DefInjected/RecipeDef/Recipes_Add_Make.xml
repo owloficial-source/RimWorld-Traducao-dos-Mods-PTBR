@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Caixas de armas -->
+  <Recipe_MakeCrateMaxim.label>fabricar caixa de metralhadora Maxim</Recipe_MakeCrateMaxim.label>
+  <Recipe_MakeCrateMaxim.description>Fabrica uma caixa de metralhadora Maxim. Necessaria para construir uma torreta Maxim.</Recipe_MakeCrateMaxim.description>
+  <Recipe_MakeCrateMaxim.jobString>fabricando caixa de Maxim</Recipe_MakeCrateMaxim.jobString>
+  <Recipe_MakeCrate50cal.label>fabricar caixa de metralhadora M2</Recipe_MakeCrate50cal.label>
+  <Recipe_MakeCrate50cal.description>Fabrica uma caixa de metralhadora M2. Necessaria para construir uma torreta M2.</Recipe_MakeCrate50cal.description>
+  <Recipe_MakeCrate50cal.jobString>fabricando caixa de M2</Recipe_MakeCrate50cal.jobString>
+  <Recipe_MakeCrateOerlikon.label>fabricar caixa de metralhadora de 20 mm</Recipe_MakeCrateOerlikon.label>
+  <Recipe_MakeCrateOerlikon.description>Fabrica uma caixa de metralhadora Oerlikon de 20 mm. Necessaria para construir uma torreta Oerlikon.</Recipe_MakeCrateOerlikon.description>
+  <Recipe_MakeCrateOerlikon.jobString>fabricando caixa de Oerlikon</Recipe_MakeCrateOerlikon.jobString>
+  <Recipe_MakeCrate40mm_gun.label>fabricar caixa de arma de 40 mm</Recipe_MakeCrate40mm_gun.label>
+  <Recipe_MakeCrate40mm_gun.description>Fabrica uma caixa de artilharia antiaerea Bofors de 40 mm. Necessaria para construir uma torreta Bofors.</Recipe_MakeCrate40mm_gun.description>
+  <Recipe_MakeCrate40mm_gun.jobString>fabricando caixa de 40 mm</Recipe_MakeCrate40mm_gun.jobString>
+
+  <!-- Municao -->
+  <Recipe_AAA_MachineGunAmmo_x5.label>fabricar 5 caixas de municao 7.62 mm</Recipe_AAA_MachineGunAmmo_x5.label>
+  <Recipe_AAA_MachineGunAmmo_x25.label>fabricar 25 caixas de municao 7.62 mm</Recipe_AAA_MachineGunAmmo_x25.label>
+  <Recipe_AAA_12_7mmAmmoBox_x5.label>fabricar 5 caixas de municao 12.7 mm</Recipe_AAA_12_7mmAmmoBox_x5.label>
+  <Recipe_AAA_12_7mmAmmoBox_x25.label>fabricar 25 caixas de municao 12.7 mm</Recipe_AAA_12_7mmAmmoBox_x25.label>
+  <Recipe_Magazine_20mm_HighExplosive_x5.label>fabricar 5 carregadores de 20 mm HE</Recipe_Magazine_20mm_HighExplosive_x5.label>
+  <Recipe_Magazine_20mm_HighExplosive_x25.label>fabricar 25 carregadores de 20 mm HE</Recipe_Magazine_20mm_HighExplosive_x25.label>
+  <Recipe_Magazine_20mm_ArmorPiercing_x5.label>fabricar 5 carregadores perfurantes de 20 mm</Recipe_Magazine_20mm_ArmorPiercing_x5.label>
+  <Recipe_Magazine_20mm_ArmorPiercing_x25.label>fabricar 25 carregadores perfurantes de 20 mm</Recipe_Magazine_20mm_ArmorPiercing_x25.label>
+  <Recipe_Clip_40mm_HighExplosive_x5.label>fabricar 5 clips de projéteis 40 mm HE</Recipe_Clip_40mm_HighExplosive_x5.label>
+  <Recipe_Clip_40mm_HighExplosive_x25.label>fabricar 25 clips de projéteis 40 mm HE</Recipe_Clip_40mm_HighExplosive_x25.label>
+  <Recipe_Clip_40mm_Incendiary_x5.label>fabricar 5 clips de projéteis incendiários 40 mm</Recipe_Clip_40mm_Incendiary_x5.label>
+  <Recipe_Clip_40mm_Incendiary_x25.label>fabricar 25 clips de projéteis incendiários 40 mm</Recipe_Clip_40mm_Incendiary_x25.label>
+</LanguageData>

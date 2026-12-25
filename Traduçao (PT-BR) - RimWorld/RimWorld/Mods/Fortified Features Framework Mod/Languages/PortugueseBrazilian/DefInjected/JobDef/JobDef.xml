@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<FFF_DoAutonomousBill.reportString>trabalhando em máquina autônoma.</FFF_DoAutonomousBill.reportString>
+<FFF_EjectDeactivatedMech.reportString>desativando mecanoide</FFF_EjectDeactivatedMech.reportString>
+<FFF_EnterBunkerFacility.reportString>entrando na instalação</FFF_EnterBunkerFacility.reportString>
+<FFF_FinishAutonomousBill.reportString>concluindo o processo</FFF_FinishAutonomousBill.reportString>
+<FFF_HackDeactivatedMech.reportString>invadindo mecanoide</FFF_HackDeactivatedMech.reportString>
+<FFF_MechLeave.reportString>indo embora.</FFF_MechLeave.reportString>
+<FFF_Modification.reportString>modificando TargetA.</FFF_Modification.reportString>
+<FFF_ModificationRemove.reportString>modificando TargetA.</FFF_ModificationRemove.reportString>
+<FFF_RepairSelf.reportString>reparando TargetA.</FFF_RepairSelf.reportString>
+<FFF_ResurrectMech.reportString>reiniciando TargetA.</FFF_ResurrectMech.reportString>
+<FFF_ReturnToDronePlatform.reportString>retornando à plataforma</FFF_ReturnToDronePlatform.reportString>
+</LanguageData>

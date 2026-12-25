@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<FFF_MinifiedTurret.label>torreta desmontada</FFF_MinifiedTurret.label>
+<FFF_MinifiedTurret.comps.CompUsable.useLabel>Recolher {0_label}</FFF_MinifiedTurret.comps.CompUsable.useLabel>
+</LanguageData>

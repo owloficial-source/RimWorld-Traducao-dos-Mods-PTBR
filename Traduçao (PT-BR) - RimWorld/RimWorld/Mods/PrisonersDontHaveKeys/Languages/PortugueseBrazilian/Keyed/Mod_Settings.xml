@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PDHK.owndoor.label>Peões em fuga podem abrir a própria porta</PDHK.owndoor.label>
+  <PDHK.owndoor.description>Para simular que prisioneiros/escravos encontraram uma forma de abrir a porta durante a fuga, você pode permitir que eles abram a porta da própria cela, mas não outras portas</PDHK.owndoor.description>
+  <PDHK.forprisoners.label>Aplica-se a prisioneiros</PDHK.forprisoners.label>
+  <PDHK.forslaves.label>Aplica-se a escravos</PDHK.forslaves.label>
+  <PDHK.foranomalies.label>Aplica-se a anomalias</PDHK.foranomalies.label>
+  <PDHK.nothing.label>Você deve selecionar pelo menos uma opção, pois o mod não fará nada caso contrário</PDHK.nothing.label>
+  <PDHK.logging.label>Ativar registro detalhado</PDHK.logging.label>
+  <PDHK.logging.tooltip>Mostra registros detalhados para ajudar a encontrar erros</PDHK.logging.tooltip>
+  <PDHK.version.label>Versão instalada do mod: {0}</PDHK.version.label>
+</LanguageData>

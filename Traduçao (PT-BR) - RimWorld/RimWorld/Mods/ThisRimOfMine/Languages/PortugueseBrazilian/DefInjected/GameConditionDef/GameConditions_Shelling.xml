@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GameCondition_ShellingNearby.label>bombardeio nas proximidades</GameCondition_ShellingNearby.label>
+  <GameCondition_ShellingNearby.description>Uma posição próxima está sofrendo bombardeio intenso. Tome cuidado com tiros de artilharia desviados.</GameCondition_ShellingNearby.description>
+  <GameCondition_ShellingNearby.endMessage>O bombardeio terminou.</GameCondition_ShellingNearby.endMessage>
+  <GameCondition_ShellingNearby.letterText>Uma posição próxima está sofrendo bombardeio intenso. Tome cuidado com tiros de artilharia desviados.</GameCondition_ShellingNearby.letterText>
+</LanguageData>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SR_Bound>Preso</SR_Bound>
+  <SR_Release>Liberar</SR_Release>
+  <SR_ElectricShock>Choque elétrico</SR_ElectricShock>
+  <SR_HighVoltageOn>Modo de alta tensão ativado</SR_HighVoltageOn>
+  <SR_HighVoltageOff>Modo de alta tensão desativado</SR_HighVoltageOff>
+  <SR_CommandDesignateHighVoltageLabel>Aumentar tensão</SR_CommandDesignateHighVoltageLabel>
+  <SR_CommandDesignateHighVoltageDesc>Alerta: essa tensão pode causar ferimentos graves ou morte.</SR_CommandDesignateHighVoltageDesc>
+  <SR_Release_BondageBed>Soltar {0} da cama de contenção</SR_Release_BondageBed>
+  <SR_Release_BondageChains>Soltar {0} das correntes</SR_Release_BondageChains>
+  <SR_CantUse>Não é possível usar</SR_CantUse>
+  <SR_CantRemove>Não é possível remover as correntes</SR_CantRemove>
+  <SR_Forbid>Este tipo de trabalho foi desativado</SR_Forbid>
+  <SR_NoPrisoner>Não há prisioneiro</SR_NoPrisoner>
+  <SR_NoPower>Sem energia</SR_NoPower>
+  <SR_BondageBed>Amarrar {1} à cama de contenção</SR_BondageBed>
+  <SR_BondageChains>Usar correntes em {1}</SR_BondageChains>
+  <SR_HasChains>{0} está preso(a) por correntes</SR_HasChains>
+  <SR_ElectocutionChair>Usar a cadeira elétrica em {1}</SR_ElectocutionChair>
+  <SR_ElectrocutionFailure>Sem energia; não foi possível usar a cadeira elétrica em {0}</SR_ElectrocutionFailure>
+  <SR_Reserved>{0} já foi reservado por outra pessoa</SR_Reserved>
+  <SR_NoTarget>Não há alvo</SR_NoTarget>
+  <SR_Torture>Usar instrumento de contenção em {1}</SR_Torture>
+  <SR_BrainWashing>{0} se submeteu e decidiu cooperar</SR_BrainWashing>
+  <SR_ShowBound>Mostrar informações de contenção</SR_ShowBound>
+  <SR_ShowBoundTT>Mostrar o texto de contenção quando o peão estiver preso</SR_ShowBoundTT>
+  <SR_CurrentModVersion>Versão instalada do mod: {0}</SR_CurrentModVersion>
+</LanguageData>

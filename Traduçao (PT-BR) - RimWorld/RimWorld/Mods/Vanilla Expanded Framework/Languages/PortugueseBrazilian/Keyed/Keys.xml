@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+	
+	<VanillaFactionsExpanded.EquipShield>Equipar   {0}   como escudo</VanillaFactionsExpanded.EquipShield>
+	<VanillaFactionsExpanded.EquipWarningShieldUnusable>(inutilizável com   {0}  )</VanillaFactionsExpanded.EquipWarningShieldUnusable>
+	<VanillaFactionsExpanded.EquipWarningShieldUnusableWithWeapon>(  {0}   será inutilizável)</VanillaFactionsExpanded.EquipWarningShieldUnusableWithWeapon>
+
+	<VanillaFactionsExpanded.Protects>Protege</VanillaFactionsExpanded.Protects>
+	<VanillaFactionsExpanded.Protects_Desc>Que partes do corpo o escudo protege.</VanillaFactionsExpanded.Protects_Desc>
+	
+	
+	<VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>Modificadores das relações entre facções</VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>
+	<VanillaFactionsExpanded.NumberRange> {0}  para   {1} </VanillaFactionsExpanded.NumberRange>
+	<VanillaFactionsExpanded.AllFactions>Todas as facções</VanillaFactionsExpanded.AllFactions>
+	<VanillaFactionsExpanded.AllFactionsIncludingHidden>Todas as facções, incluindo ocultas</VanillaFactionsExpanded.AllFactionsIncludingHidden>
+	<VanillaFactionsExpanded.AlwaysHostile>Sempre hostil</VanillaFactionsExpanded.AlwaysHostile>
+	<VanillaFactionsExpanded.AffectHiddenFactions>Afetar facções ocultas</VanillaFactionsExpanded.AffectHiddenFactions>
+	<VanillaFactionsExpanded.StartingGoodwill>Boa vontade inicial</VanillaFactionsExpanded.StartingGoodwill>
+	<VanillaFactionsExpanded.NaturalGoodwill>Boa vontade natural</VanillaFactionsExpanded.NaturalGoodwill>
+
+	
+	<VanillaFactionsExpanded.UsableWithShield>Compatível com escudos</VanillaFactionsExpanded.UsableWithShield>
+	<VanillaFactionsExpanded.UsableWithShield_Desc>Se esta arma pode ou não ser usada se o personagem também tiver um escudo equipado.</VanillaFactionsExpanded.UsableWithShield_Desc>
+	<VEF.Weapons.Stat_Thing_MaterialPerCharge>Materiais por carga</VEF.Weapons.Stat_Thing_MaterialPerCharge>
+	<VEF.Weapons.Stat_Thing_MaterialPerCharge_Value> {0}     {1}   por carga (total   {2}  )</VEF.Weapons.Stat_Thing_MaterialPerCharge_Value>
+    <VEF.Weapons.Stat_Thing_MaterialPerCharge_Desc>Quantidade de   {0}   consumida por carga antes que esta habilidade precise ser recarregada.</VEF.Weapons.Stat_Thing_MaterialPerCharge_Desc>
+
+	
+	<VanillaFactionsExpanded.FactionTitle>Nova facção:   {FactionName} </VanillaFactionsExpanded.FactionTitle>
+	<VanillaFactionsExpanded.ModInfo>Esta facção é adicionada por   {ModName}   e não está presente no seu jogo.</VanillaFactionsExpanded.ModInfo>
+	<VanillaFactionsExpanded.AnUnknownMod>um mod desconhecido</VanillaFactionsExpanded.AnUnknownMod>
+	<VanillaFactionsExpanded.HiddenFactionInfo>Esta facção está oculta e não aparece na sua lista de facções.</VanillaFactionsExpanded.HiddenFactionInfo>
+	<VanillaFactionsExpanded.RequiredFactionInfo>É marcado como exigido por   {ModName}  .</VanillaFactionsExpanded.RequiredFactionInfo>
+	<VanillaFactionsExpanded.NonSpawningFactionInfo>Esta facção não gera assentamentos; provavelmente você pode ignorá-la.</VanillaFactionsExpanded.NonSpawningFactionInfo>
+	<VanillaFactionsExpanded.FactionSelectOption>Selecione como deseja prosseguir:</VanillaFactionsExpanded.FactionSelectOption>
+	<VanillaFactionsExpanded.FactionButtonAdd>Adicionar a facção</VanillaFactionsExpanded.FactionButtonAdd>
+	<VanillaFactionsExpanded.FactionButtonAddFull>Adicionar a facção com acordos</VanillaFactionsExpanded.FactionButtonAddFull>
+	<VanillaFactionsExpanded.FactionButtonSkip>Não fazer nada</VanillaFactionsExpanded.FactionButtonSkip>
+	<VanillaFactionsExpanded.FactionButtonIgnore>Não perguntar novamente sobre esta facção.</VanillaFactionsExpanded.FactionButtonIgnore>
+	<VanillaFactionsExpanded.FactionMessageFailed>Não foi possível adicionar a facção.</VanillaFactionsExpanded.FactionMessageFailed>
+	<VanillaFactionsExpanded.FactionMessageFailedFull>Não foi possível criar uma facção com acordos.</VanillaFactionsExpanded.FactionMessageFailedFull>
+	<VanillaFactionsExpanded.FactionMessageSuccessFull>Facção   {FactionName}   adicionada com   {Amount}   assentamentos.</VanillaFactionsExpanded.FactionMessageSuccessFull>
+	<VanillaFactionsExpanded.FactionMessageSuccess>Adicionado   {FactionName}  .</VanillaFactionsExpanded.FactionMessageSuccess>
+	<VanillaFactionsExpanded.FactionDiscoveryRequired>Esta facção é obrigatória e deve ser adicionada ao jogo.</VanillaFactionsExpanded.FactionDiscoveryRequired>
+	<VanillaFactionsExpanded.FactionFailedMessage>Não foi possível gerar esta facção. Tente novamente ou ignore a adição dela. Ignorá-la pode causar problemas.</VanillaFactionsExpanded.FactionFailedMessage>
+	<VanillaFactionsExpanded.FactionRequired>{FACTION} não pode ser desativado{REQUIRED_multiple ? : você precisa de pelo menos {REQUIRED} facções deste tipo. : .}</VanillaFactionsExpanded.FactionRequired>
+	<VanillaFactionsExpanded.FactionRecommended>{REQUIRED_multiple ? Recomenda-se ter pelo menos {REQUIRED} facções do tipo {FACTION}, mas atualmente há apenas {COUNT}. : Recomenda-se ativar {FACTION}.}</VanillaFactionsExpanded.FactionRecommended>
+
+	<VanillaFactionsExpanded.FactionSettlementsToSpawn>Número de assentamentos a gerar (recomendado:   {0}  ):   {1}  </VanillaFactionsExpanded.FactionSettlementsToSpawn>
+	<VanillaFactionsExpanded.FactionMinDistance>Distância mínima das bases dos jogadores (recomendado:   {0}  ):   {1}  </VanillaFactionsExpanded.FactionMinDistance>
+	<VanillaFactionsExpanded.FactionButtonSpawn>Gerar assentamentos</VanillaFactionsExpanded.FactionButtonSpawn>
+	<VanillaFactionsExpanded.FactionButtonCancel>Cancelar</VanillaFactionsExpanded.FactionButtonCancel>
+
+	<VSE.Reinforcements>Reforços</VSE.Reinforcements>
+	<VSE.ReinforcementsDesc>Como suas forças sofreram perdas,   {FACTION_name}   decidiu reforçar seu grupo de ataque.</VSE.ReinforcementsDesc>
+	<VSE.CostGoodwill>custo:   {0}   boa vontade</VSE.CostGoodwill>
+
+	<VWEL_ToggleHotshotLabel>Aquecimento da arma</VWEL_ToggleHotshotLabel>
+	<VWEL_ToggleHotshotDesc>Disparos feitos enquanto o peão está em pé aquecem a arma e aumentam a cadência de tiro. O superaquecimento pode causar uma detonação.</VWEL_ToggleHotshotDesc>
+
+	<VFE_DeepDrillNo>A broca profunda não pode ser usada com   {0}  .</VFE_DeepDrillNo>
+	
+    <VEF.TeleportTo>Teleportar para   {0}  </VEF.TeleportTo>
+</LanguageData>

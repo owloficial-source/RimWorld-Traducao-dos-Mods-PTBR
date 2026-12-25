@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LTF_TpBed.label>cama de teletransporte</LTF_TpBed.label>
+  <LTF_TpBed.description>Uma estrutura feita para teletransportar humanos incapacitados. Precisa estar associada a um ponto de teletransporte.</LTF_TpBed.description>
+  <LTF_TpBed.comps.CompUsable.useLabel>Vincular</LTF_TpBed.comps.CompUsable.useLabel>
+</LanguageData>

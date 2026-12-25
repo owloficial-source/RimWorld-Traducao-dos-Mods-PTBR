@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PoisonDeer.label>Cervo</PoisonDeer.label>
+  <PoisonDeer.description>Herbívoro de criação de porte médio. Geralmente é pacífico, a menos que seja incomodado.</PoisonDeer.description>
+
+  <PoisonRat.label>Rato</PoisonRat.label>
+  <PoisonRat.description>Um roedor famoso por sujar cozinhas e espalhar doenças. Come praticamente qualquer coisa e vive em quase todos os lugares.</PoisonRat.description>
+
+  <MutantCow.label>Vaca</MutantCow.label>
+  <MutantCow.description>Um animal doméstico muito comum. Pode produzir grandes quantidades de leite ou ser abatido para fornecer carne saborosa.</MutantCow.description>
+
+  <PoisonButterfly.label>Borboleta</PoisonButterfly.label>
+  <PoisonButterfly.description>As borboletas são belos insetos voadores com grandes asas cobertas de escamas. São lagartas que completaram sua metamorfose.</PoisonButterfly.description>
+
+  <PoisonButterfly.tools.1.label>Cabeça</PoisonButterfly.tools.1.label>
+
+  <MutantCow.tools.head.label>Cabeça</MutantCow.tools.head.label>
+  <MutantCow.tools.left_hoof.label>Casco esquerdo</MutantCow.tools.left_hoof.label>
+  <MutantCow.tools.right_hoof.label>Casco direito</MutantCow.tools.right_hoof.label>
+
+  <PoisonButterfly.race.meatLabel>Carne de borboleta</PoisonButterfly.race.meatLabel>
+  <PoisonButterfly.tools.head.label>Cabeça</PoisonButterfly.tools.head.label>
+
+  <PoisonDeer.tools.left_hoof.label>Casco esquerdo</PoisonDeer.tools.left_hoof.label>
+  <PoisonDeer.tools.right_hoof.label>Casco direito</PoisonDeer.tools.right_hoof.label>
+  <PoisonDeer.tools.teeth.label>Dentes</PoisonDeer.tools.teeth.label>
+  <PoisonDeer.tools.head.label>Cabeça</PoisonDeer.tools.head.label>
+
+  <PoisonRat.tools.left_claw.label>Garra esquerda</PoisonRat.tools.left_claw.label>
+  <PoisonRat.tools.right_claw.label>Garra direita</PoisonRat.tools.right_claw.label>
+  <PoisonRat.tools.head.label>Cabeça</PoisonRat.tools.head.label>
+</LanguageData>

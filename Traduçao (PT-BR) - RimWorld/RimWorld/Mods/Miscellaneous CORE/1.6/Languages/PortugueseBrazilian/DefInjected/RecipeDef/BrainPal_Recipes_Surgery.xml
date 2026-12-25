@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<InstallBionicTacticalImplant.label>instalar BrainPal biônico</InstallBionicTacticalImplant.label>
+	<InstallBionicTacticalImplant.description>Instala um BrainPal biônico.</InstallBionicTacticalImplant.description>
+	<InstallBionicTacticalImplant.jobString>Instalando BrainPal biônico.</InstallBionicTacticalImplant.jobString>
+
+	<InstallElectronicTacticalImplant.label>instalar BrainPal eletrônico</InstallElectronicTacticalImplant.label>
+	<InstallElectronicTacticalImplant.description>Instala um BrainPal eletrônico.</InstallElectronicTacticalImplant.description>
+	<InstallElectronicTacticalImplant.jobString>Instalando BrainPal eletrônico.</InstallElectronicTacticalImplant.jobString>
+</LanguageData>

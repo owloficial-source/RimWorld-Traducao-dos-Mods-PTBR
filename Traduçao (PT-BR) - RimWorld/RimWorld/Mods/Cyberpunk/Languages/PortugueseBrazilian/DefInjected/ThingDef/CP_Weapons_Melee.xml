@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MeleeWeapon_AKnife_CP.label>faca de combate Arasaka</MeleeWeapon_AKnife_CP.label>
+  <MeleeWeapon_AKnife_CP.description>Uma faca de combate simples, porém muito resistente. Bem equilibrada, é feita de uma liga especial de ferro pesado que permite manter o fio mesmo após uso intenso.</MeleeWeapon_AKnife_CP.description>
+  <MeleeWeapon_IMIChainknife_CP.label>faca-serra IMI</MeleeWeapon_IMIChainknife_CP.label>
+  <MeleeWeapon_IMIChainknife_CP.description>A faca-serra IMI é uma motosserra motorizada em miniatura com formato semelhante a uma faca de sobrevivência. Possui duas horas de carga e tem amplo uso entre agentes de espionagem.</MeleeWeapon_IMIChainknife_CP.description>
+  <MeleeWeapon_Monoknife_CP.label>Kendachi monofaca</MeleeWeapon_Monoknife_CP.label>
+  <MeleeWeapon_Monoknife_CP.description>A Kendachi Monofaca® é uma arma branca com lâmina de cristal monomolecular incrivelmente afiada. É produzida no estilo japonês “tanto”.</MeleeWeapon_Monoknife_CP.description>
+  <MeleeWeapon_Chainknife_CP.label>faca-serra</MeleeWeapon_Chainknife_CP.label>
+  <MeleeWeapon_Chainknife_CP.description>Estas facas-serra são feitas à mão e são semelhantes ao modelo produzido pela IMI.</MeleeWeapon_Chainknife_CP.description>
+  <MeleeWeapon_PowerSword_CP.label>Kendachi Powersword</MeleeWeapon_PowerSword_CP.label>
+  <MeleeWeapon_PowerSword_CP.description>Combinando elementos do popular monofio Kendachi com um cabo motorizado, a espada de energia vibra sua lâmina de cristal molecular 2.000 vezes por minuto. Aliada a um fio microscopicamente serrilhado, esta arma literalmente atravessa qualquer coisa que encontre.</MeleeWeapon_PowerSword_CP.description>
+  <MeleeWeapon_Katana_CP.label>katana</MeleeWeapon_Katana_CP.label>
+  <MeleeWeapon_Katana_CP.description>A katana é uma das espadas japonesas tradicionais usadas pelos samurais do Japão antigo e feudal. Hoje, continua popular entre comunidades asiáticas e aqueles que se consideram ronins dos mundos coloniais.</MeleeWeapon_Katana_CP.description>
+  <MeleeWeapon_AKatana_CP.label>Arasaka Katana</MeleeWeapon_AKatana_CP.label>
+  <MeleeWeapon_AKatana_CP.description>A Arasaka cultiva suas espadas em órbita, alinhando matrizes cristalinas para produzir uma lâmina mais resistente e afiada que qualquer metal terrestre. Estas espadas não são vendidas pela Arasaka, mas concedidas aos soldados como símbolo de honra ao serem promovidos a oficiais.</MeleeWeapon_AKatana_CP.description>
+  <MeleeWeapon_MonoKatana_CP.label>Kendachi monokatana</MeleeWeapon_MonoKatana_CP.label>
+  <MeleeWeapon_MonoKatana_CP.description>A monokatana possui uma lâmina de cristal monomolecular incrivelmente afiada, no estilo de uma katana.</MeleeWeapon_MonoKatana_CP.description>
+  <MeleeWeapon_MonoKatana2_CP.label>Kendachi Mono-Two</MeleeWeapon_MonoKatana2_CP.label>
+  <MeleeWeapon_MonoKatana2_CP.description>Uma versão aprimorada da Monoblade Kendachi original, preferida por samurais corporativos em todo o mundo. A seção transversal mais espessa da lâmina é reforçada com cristal orbital contra impactos.</MeleeWeapon_MonoKatana2_CP.description>
+  <MeleeWeapon_IMIChainsword_CP.label>espada-serra IMI</MeleeWeapon_IMIChainsword_CP.label>
+  <MeleeWeapon_IMIChainsword_CP.description>Após o sucesso da faca-serra, a IMI decidiu lançar uma espada de porte completo. O equilíbrio é um pouco irregular, mas esta arma atravessa praticamente qualquer coisa que apareça em seu caminho. Ela vem com uma bainha personalizada.</MeleeWeapon_IMIChainsword_CP.description>
+  <MeleeWeapon_Chainsword_CP.label>espada-serra</MeleeWeapon_Chainsword_CP.label>
+  <MeleeWeapon_Chainsword_CP.description>Estas espadas começaram a aparecer nas mãos de piratas e saqueadores. São todas feitas à mão e acionadas por motor a combustão ou elétrico.</MeleeWeapon_Chainsword_CP.description>
+  <MeleeWeapon_Battleglove_CP.label>luva de combate Gibson Battlegear SPM-1</MeleeWeapon_Battleglove_CP.label>
+  <MeleeWeapon_Battleglove_CP.description>Esta grande manopla cobre a mão e o antebraço, aumentando a potência dos socos do usuário.</MeleeWeapon_Battleglove_CP.description>
+</LanguageData>

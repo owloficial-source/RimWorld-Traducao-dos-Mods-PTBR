@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+<FFF.CurrentOperator>Operador:</FFF.CurrentOperator>
+<FFF.RequireOperator>Requer operador</FFF.RequireOperator>
+<FFF.BunkerFacility_EnterText>Entrar na fortificação</FFF.BunkerFacility_EnterText>
+<FFF.BunkerFacility_ExitText>Sair da fortificação</FFF.BunkerFacility_ExitText>
+<FFF.DisabledUndrafted>não recrutado</FFF.DisabledUndrafted>
+
+  <FFF.MinifiedDeployable.SelectedAreaBlocked>área bloqueada</FFF.MinifiedDeployable.SelectedAreaBlocked>
+</LanguageData>

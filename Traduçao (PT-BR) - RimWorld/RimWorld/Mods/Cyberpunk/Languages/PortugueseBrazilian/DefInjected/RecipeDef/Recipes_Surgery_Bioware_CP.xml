@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <InstallGraftedMuscle.label>instalar enxerto muscular</InstallGraftedMuscle.label>
+  <InstallGraftedMuscle.description>Instala enxerto muscular.</InstallGraftedMuscle.description>
+  <InstallGraftedMuscle.jobString>Instalando enxerto muscular.</InstallGraftedMuscle.jobString>
+  <InstallSkinWeave.label>instalar trama dérmica</InstallSkinWeave.label>
+  <InstallSkinWeave.description>Instala trama dérmica.</InstallSkinWeave.description>
+  <InstallSkinWeave.jobString>Instalando trama dérmica.</InstallSkinWeave.jobString>
+  <InstallThermaskin.label>instalar termopele</InstallThermaskin.label>
+  <InstallThermaskin.description>Instala termopele.</InstallThermaskin.description>
+  <InstallThermaskin.jobString>Instalando termopele.</InstallThermaskin.jobString>
+  <InstallAdrenalBooster.label>injetar estimulador adrenal</InstallAdrenalBooster.label>
+  <InstallAdrenalBooster.description>Injeta estimulador adrenal.</InstallAdrenalBooster.description>
+  <InstallAdrenalBooster.jobString>Injetando estimulador adrenal.</InstallAdrenalBooster.jobString>
+  <InstallToxinBinders.label>injetar aglutinadores de toxinas</InstallToxinBinders.label>
+  <InstallToxinBinders.description>Injeta aglutinadores de toxinas.</InstallToxinBinders.description>
+  <InstallToxinBinders.jobString>Injetando aglutinadores de toxinas.</InstallToxinBinders.jobString>
+  <InstallNanosurgeons.label>injetar nanocirurgiões</InstallNanosurgeons.label>
+  <InstallNanosurgeons.description>Injeta nanocirurgiões.</InstallNanosurgeons.description>
+  <InstallNanosurgeons.jobString>Injetando nanocirurgiões.</InstallNanosurgeons.jobString>
+  <InstallEnhancedAntibodies.label>instalar anticorpos aprimorados</InstallEnhancedAntibodies.label>
+  <InstallEnhancedAntibodies.description>Instala anticorpos aprimorados.</InstallEnhancedAntibodies.description>
+  <InstallEnhancedAntibodies.jobString>Instalando anticorpos aprimorados.</InstallEnhancedAntibodies.jobString>
+  <InstallSpeedware.label>instalar acelerador neural</InstallSpeedware.label>
+  <InstallSpeedware.description>Instala acelerador neural.</InstallSpeedware.description>
+  <InstallSpeedware.jobString>Instalando acelerador neural.</InstallSpeedware.jobString>
+</LanguageData>

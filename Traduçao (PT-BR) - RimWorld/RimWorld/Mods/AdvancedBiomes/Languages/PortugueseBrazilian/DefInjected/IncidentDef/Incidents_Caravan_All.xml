@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Threats -->
+  <Ambush.label>emboscada</Ambush.label>
+  <Ambush.letterText>{0} foi emboscada por {1} de {2}!</Ambush.letterText>
+  <Ambush.letterLabel>Emboscada contra a caravana</Ambush.letterLabel>
+  <ManhunterAmbush.label>emboscada de animais caçadores de humanos</ManhunterAmbush.label>
+  <ManhunterAmbush.letterText>{0} foi emboscada por {1} caçadores de humanos!</ManhunterAmbush.letterText>
+  <ManhunterAmbush.letterLabel>Emboscada contra a caravana</ManhunterAmbush.letterLabel>
+  <!-- Good -->
+  <CaravanMeeting.label>encontro de caravanas</CaravanMeeting.label>
+  <!-- Bad -->
+  <CaravanDemand.label>exigência de pagamento</CaravanDemand.label>
+</LanguageData>

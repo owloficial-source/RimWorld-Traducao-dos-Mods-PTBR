@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<!-- FloatMenu -->
+	<TrainingFacility_PracticeArchery>Praticar arco e flecha</TrainingFacility_PracticeArchery>
+
+	<TrainingFacility_PracticeShooting>Praticar tiro</TrainingFacility_PracticeShooting>
+	<TrainingFacility_RangedWeaponRequired>Arma de alcance necessária</TrainingFacility_RangedWeaponRequired>
+	
+	<TrainingFacility_PracticeMartialArts>Praticar artes marciais</TrainingFacility_PracticeMartialArts>
+	<TrainingFacility_MeleeWeaponRequired>Arma corpo a corpo necessária</TrainingFacility_MeleeWeaponRequired>
+	
+	
+	<TrainingFacility_DangerousWeaponFound_ThrowingStones>A arma equipada é perigosa demais para disparar. {0} vai atirar pedras em vez disso.</TrainingFacility_DangerousWeaponFound_ThrowingStones>
+	
+	<TrainingFacility_CannotUseTooTired>Não pode usar: está cansado demais</TrainingFacility_CannotUseTooTired>
+</LanguageData>

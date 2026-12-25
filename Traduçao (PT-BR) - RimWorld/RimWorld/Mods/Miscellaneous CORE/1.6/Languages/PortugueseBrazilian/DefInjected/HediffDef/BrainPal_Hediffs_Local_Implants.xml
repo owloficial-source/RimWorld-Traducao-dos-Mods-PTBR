@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<BionicTacticalImplant.label>BrainPal biônico</BionicTacticalImplant.label>
+	<BionicTacticalImplant.labelNoun>um BrainPal biônico</BionicTacticalImplant.labelNoun>
+	<BionicTacticalImplant.description>Computador biônico avançado integrado perfeitamente ao cérebro humano.</BionicTacticalImplant.description>
+
+	<ElectronicTacticalImplant.label>BrainPal eletrônico</ElectronicTacticalImplant.label>
+	<ElectronicTacticalImplant.labelNoun>um BrainPal eletrônico</ElectronicTacticalImplant.labelNoun>
+	<ElectronicTacticalImplant.description>Computador avançado com uma interface direta com o cérebro.</ElectronicTacticalImplant.description>
+</LanguageData>

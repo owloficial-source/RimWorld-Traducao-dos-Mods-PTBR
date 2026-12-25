@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LTF_TpCatcher.label>receptor de teletransporte</LTF_TpCatcher.label>
+  <LTF_TpCatcher.description>Uma estrutura de madeira para receber chegadas por teletransporte. Precisa estar associada a um ponto de teletransporte.</LTF_TpCatcher.description>
+  <LTF_TpCatcher.comps.CompUsable.useLabel>Vincular</LTF_TpCatcher.comps.CompUsable.useLabel>
+</LanguageData>

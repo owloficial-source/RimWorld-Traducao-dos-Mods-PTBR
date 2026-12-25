@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <FFF.Drone.NoControlPlatform>plataforma de controle indisponível</FFF.Drone.NoControlPlatform>
+  <FFF.Drone.NoController>Sem controle</FFF.Drone.NoController>
+  <FFF.Drone.ControllerNotInControl>plataforma não controlada</FFF.Drone.ControllerNotInControl>
+  <FFF.Drone.ControllerNotDrafted>plataforma não recrutada</FFF.Drone.ControllerNotDrafted>
+  <FFF.Drone.ControllerNotInMap>plataforma não existe no mapa</FFF.Drone.ControllerNotInMap>
+
+  <FFF.ExplosiveOnDead>Detonará a carga explosiva após o impacto</FFF.ExplosiveOnDead>
+
+  <FFF.FillMechPlatform>Priorizar preenchimento {0}x{1}</FFF.FillMechPlatform>
+
+  <FFF.Drone.Return>Retornar à plataforma</FFF.Drone.Return>
+  <FFF.Drone.ReturnDesc>Ordena que o drone retorne à plataforma de implantação e desligue. Isso restaurará os recursos consumidos.</FFF.Drone.ReturnDesc>
+
+  <FFF.Drone.NoPlatform>A plataforma de implantação de {0} está indisponível</FFF.Drone.NoPlatform>
+
+  <FFF.DeployDrone>Implantar {0}</FFF.DeployDrone>
+  <FFF.DeployDroneDesc>Consome {0} armazenado para implantar até {1} {2} drones. Se a plataforma for destruída, todos os {3} controlados por ela desligarão. {4} opera com baterias internas e retorna automaticamente à plataforma quando a bateria estiver baixa.</FFF.DeployDroneDesc>
+
+  <FFF.AutoDeploy>Implantação automática</FFF.AutoDeploy>
+  <FFF.AutoDeployDesc>Ordena que esta plataforma implante e recolha drones automaticamente em intervalos constantes.</FFF.AutoDeployDesc>
+  <FFF.AutoDeployEnabled>Implantação automática ativada</FFF.AutoDeployEnabled>
+  <FFF.WillDeployAt>Intervalo de implantação: {0}</FFF.WillDeployAt>
+
+  <FFF.RetractDrones>Recolher todos os {0}</FFF.RetractDrones>
+  <FFF.RetractDronesDesc>Ordena que todos os {0} controlados por esta plataforma se retirem, reabastecendo o consumo de {1}.</FFF.RetractDronesDesc>
+</LanguageData>

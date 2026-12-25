@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Gun_AWSSA_CP.label>sistema de precisão Arasaka WSSA</Gun_AWSSA_CP.label>
+  <Gun_AWSSA_CP.description>Rifle de precisão 3,5 mm FF — projetado para equipes de segurança corporativa em áreas urbanas, o Arasaka WSSA semiautomático, de cano pesado, possui carregador helicoidal de 40 cartuchos de flechetes fragmentadoras sabotadas de 3,5 mm. É equipado com silenciador, supressor de clarão e luneta Zeiss 12× com mira a laser auxiliada por computador. O sistema também inclui interface inteligente e muito mais. Com peso de 3,8 kg carregado, está se tornando uma arma de precisão muito popular.</Gun_AWSSA_CP.description>
+  <Gun_ACMR2_CP.label>Arasaka CMR-2</Gun_ACMR2_CP.label>
+  <Gun_ACMR2_CP.description>Rifle de precisão 5,56 × 45 mm — uma arma muito precisa e silenciosa, com ventilação personalizada e supressor redesenhado para minimizar o ruído sem perder alcance ou precisão.</Gun_ACMR2_CP.description>
+  <Gun_BAR187_CP.label>Budget Arms R-187</Gun_BAR187_CP.label>
+  <Gun_BAR187_CP.description>Rifle de precisão 5,56 × 45 mm — a Budget Arms tenta entrar no mercado de armas de precisão com resultados risíveis. O estilo de fuzil de assalto e o carregador de 20 cartuchos agradam à clientela da empresa, que não se importa se a arma emperra ou até explode na cara, desde que seja barata e pareça legal.</Gun_BAR187_CP.description>
+  <Gun_DLIT_CP.label>Dai Lung Ice Thrower</Gun_DLIT_CP.label>
+  <Gun_DLIT_CP.description>Rifle de precisão 5,56 × 45 mm — a tentativa da Dai Lung de fazer um rifle de precisão. Na verdade, fizeram um trabalho razoável quando se supera o corpo barato da arma.</Gun_DLIT_CP.description>
+  <Gun_MMRS42_CP.label>Militech MRS-42</Gun_MMRS42_CP.label>
+  <Gun_MMRS42_CP.description>Rifle de precisão 5,56 × 45 mm — a MRS-42 é um rifle de combate muito respeitado, capaz de precisão extrema mesmo nas condições mais adversas. É muito popular entre os atiradores da Militech e profissionais do mundo todo.</Gun_MMRS42_CP.description>
+  <Gun_SASW68_CP.label>Sternmeyer ASW-68</Gun_SASW68_CP.label>
+  <Gun_SASW68_CP.description>Rifle de precisão 5,56 × 45 mm — um belo rifle de precisão da Sternmeyer. Suas origens Kalashnikov são evidentes, e ele dispara como um sonho.</Gun_SASW68_CP.description>
+  <Gun_AAXSR7_CP.label>Arasaka AXSR-7</Gun_AAXSR7_CP.label>
+  <Gun_AAXSR7_CP.description>Rifle de precisão 7,62 mm — agora, isto é uma inovação original. Cartuchos traçantes são caros e difíceis de carregar. Esta arma resolve o problema revestindo cada quinto cartucho com Teflume, um líquido bioluminescente inofensivo e extremamente adesivo, derivado de Teflon e Cyalume. O cilindro de Teflume dura 200 cartuchos (e deve ser substituído após 1.000 disparos) e o mecanismo de injeção pode ser desligado quando não for necessário.</Gun_AAXSR7_CP.description>
+  <Gun_FAC_CP.label>Federated Arms Cruseras</Gun_FAC_CP.label>
+  <Gun_FAC_CP.description>Rifle de precisão 7,62 mm — uma arma resistente para uso nos terrenos mais difíceis. Vem de fábrica com bipé.</Gun_FAC_CP.description>
+  <Gun_MACSO610_CP.label>Militech ACS O610</Gun_MACSO610_CP.label>
+  <Gun_MACSO610_CP.description>Rifle de precisão 7,62 mm — o Militech ACS é uma arma potente, com histórico comprovado e robustez suficiente para suportar o uso mais intenso. É capaz de disparar rajadas de três tiros para supressão a longa distância, além de tiros únicos extremamente precisos.</Gun_MACSO610_CP.description>
+  <Gun_SSSR34_CP.label>Sternmeyer SSR-34</Gun_SSSR34_CP.label>
+  <Gun_SSSR34_CP.description>Rifle de precisão 6 mm — ao contrário da SSR-32, capaz de disparo totalmente automático, a SSR-34 é uma arma dedicada à precisão. Seu desenho é otimizado para o conforto.</Gun_SSSR34_CP.description>
+  <Gun_SASR34_CP.label>Militech PASR-42</Gun_SASR34_CP.label>
+  <Gun_SASR34_CP.description>Rifle de precisão 6 mm — o PASR-42 é um rifle de combate muito respeitado, capaz de precisão extrema mesmo nas condições mais adversas. É muito popular entre os atiradores da Militech e profissionais do mundo todo.</Gun_SASR34_CP.description>
+  <Gun_MARBUS_CP.label>Militech Arbus</Gun_MARBUS_CP.label>
+  <Gun_MARBUS_CP.description>Rifle de precisão 7 mm — construído com materiais de última geração e equipado de fábrica com chip inteligente. É um pouco pesado, mas muito preciso e confiável.</Gun_MARBUS_CP.description>
+  <Gun_MSPW32_CP.label>Militech SPW-32</Gun_MSPW32_CP.label>
+  <Gun_MSPW32_CP.description>Rifle de precisão 9 mm — como todos os rifles de sobrevivência, desmonta-se e cabe em uma maleta de tamanho comum. Foi desenvolvido para pilotos como arma de sobrevivência e caça caso fossem abatidos e ficassem sozinhos.</Gun_MSPW32_CP.description>
+  <Gun_MATR97_CP.label>Militech ATR-97</Gun_MATR97_CP.label>
+  <Gun_MATR97_CP.description>Rifle de precisão 15 mm — embora não seja exatamente o rifle antitanque que afirma ser, é uma excelente opção para deter um ciborgue descontrolado ou até uma ACPA leve que apareça pelo caminho. Órgãos policiais e forças militares de todo o mundo consideram esta arma um valioso elemento de dissuasão na guerra contra o crime cibernético.</Gun_MATR97_CP.description>
+  <Gun_DLR604_CP.label>Dai Lung R-604</Gun_DLR604_CP.label>
+  <Gun_DLR604_CP.description>Rifle de precisão .50 BMG — e se o Barrett “50” tivesse sido projetado por uma empresa de um país em desenvolvimento? Apresentamos o Dai Lung R-604, cópia malaia do consagrado Barrett. A arma é feita de chapa estampada e aço reciclado. Acidentes não são tão comuns quanto se poderia esperar, mas costumam ser fatais — o que esperar quando um rifle calibre .50 explode na sua mão? Ainda assim, estas armas são extremamente populares entre forças armadas de países em desenvolvimento, terroristas e gangues de rua do mundo todo. É o tipo de ferramenta barata para derrubar aquele “Constable” de RimWorld que vem na sua direção.</Gun_DLR604_CP.description>
+  <Gun_AMMSRL_CP.label>Arasaka MMSR Longstrike</Gun_AMMSRL_CP.label>
+  <Gun_AMMSRL_CP.description>Rifle de precisão 10 mm — dando continuidade a seus sistemas de armas modulares, a Arasaka lançou o MMSR Longstrike. Com uma grande variedade de coronhas, extensões de cano e outros acessórios, o Longstrike é uma arma de precisão ideal, capaz de lidar com qualquer situação. O componente básico do sistema pode ser usado sozinho como uma pistola anticiborgue enorme e potente, mas não se recomenda que alguém sem pelo menos um braço cibernético tente fazê-lo: o recuo provavelmente quebrará seus pulsos.</Gun_AMMSRL_CP.description>
+  <Gun_MER12_CP.label>Militech ER-12</Gun_MER12_CP.label>
+  <Gun_MER12_CP.description>Rifle de precisão 10 mm — a Militech lançou uma arma quase idêntica ao Longstrike da Arasaka. Não é modular, mas é mais precisa. A Arasaka já está falando em processo pelo que afirma ser um modelo inicial de protótipo roubado.</Gun_MER12_CP.description>
+  <Gun_AMAD8_CP.label>Arasaka MAD-8</Gun_AMAD8_CP.label>
+  <Gun_AMAD8_CP.description>Rifle de precisão 10 mm — esta arma tem aprimoramento eletrotérmico. Altamente precisa e projetada em torno do cartucho de rifle de 10 mm desenvolvido pela Arasaka, não está à venda em nenhum mercado; a empresa declarou que não pretende disponibilizá-la. É distribuída apenas aos atiradores de elite da Arasaka.</Gun_AMAD8_CP.description>
+</LanguageData>

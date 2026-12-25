@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Gun_MNINJA_CP.label>Militech Ninja</Gun_MNINJA_CP.label>
+  <Gun_MNINJA_CP.description>Rifle 5 mm — um modelo sem estojo extremamente confiável, sem peças móveis e com silenciador integrado. O carregador totalmente plástico e o percussor elétrico tornam este fuzil de assalto incrivelmente silencioso. Perfeito para operações secretas!</Gun_MNINJA_CP.description>
+  <Gun_ABAR54_CP.label>Arasaka BAR-54</Gun_ABAR54_CP.label>
+  <Gun_ABAR54_CP.description>Fuzil de assalto 4,5 mm — este fuzil bullpup é o favorito das forças policiais e de defesa local da Orla Asiática.</Gun_ABAR54_CP.description>
+  <Gun_DLDR40_CP.label>Dai Lung DR-40</Gun_DLDR40_CP.label>
+  <Gun_DLDR40_CP.description>Fuzil de assalto 4,5 mm — um rifle barato, mas bem projetado, popular entre forças armadas de países em desenvolvimento, forças policiais e civis do mundo todo.</Gun_DLDR40_CP.description>
+  <Gun_MM31A1_CP.label>Militech M31-A1</Gun_MM31A1_CP.label>
+  <Gun_MM31A1_CP.description>Fuzil de assalto 4,5 mm — projetado para uso por forças militares em toda a Orla.</Gun_MM31A1_CP.description>
+  <Gun_AAW65_CP.label>Arasaka AW-65</Gun_AAW65_CP.label>
+  <Gun_AAW65_CP.description>Fuzil de assalto 5,56 mm — curto, robusto e ameaçador: não há outra forma de descrever este rifle. A Arasaka o projetou pensando em maximizar a letalidade e conseguiu. Seu grande supressor reduz o ruído enquanto dispara a carga de munição 5,56. Vem de fábrica com uma mira telescópica leve.</Gun_AAW65_CP.description>
+  <Gun_FAMA25_CP.label>Federated Arms MA-25</Gun_FAMA25_CP.label>
+  <Gun_FAMA25_CP.description>Fuzil de assalto 5,56 mm — barato e razoavelmente confiável, é popular entre forças armadas de países em desenvolvimento, nômades e gangues urbanas.</Gun_FAMA25_CP.description>
+  <Gun_MRLA_CP.label>fuzil de assalto Ronin da Militech</Gun_MRLA_CP.label>
+  <Gun_MRLA_CP.description>Fuzil de assalto 5,56 mm — a edição padrão Ronin da Militech é o clássico fuzil de assalto leve do campo de batalha moderno. Pesa apenas 3 kg carregado.</Gun_MRLA_CP.description>
+  <Gun_SAR892_CP.label>Sternmeyer AR-892</Gun_SAR892_CP.label>
+  <Gun_SAR892_CP.description>Fuzil de assalto 5,56 mm — um fuzil bullpup leve e excelente da Sternmeyer, mais atraente que o habitual da marca.</Gun_SAR892_CP.description>
+  <Gun_SST5_CP.label>Stolbovoy ST-5</Gun_SST5_CP.label>
+  <Gun_SST5_CP.description>Fuzil de assalto 5,56 mm — uma arma bullpup leve e resistente. A ST-5 foi projetada para suportar as condições ambientais extremas da Orla. Com um projeto inovador e lubrificantes especiais, a Stolbovoy criou uma arma confiável nas condições mais adversas, incluindo calor, frio, lama, umidade, areia, sujeira, contaminação do lubrificante e ambientes corrosivos. Um dos fuzis de assalto mais resistentes e confiáveis do mundo; segundo as tropas, “nunca quebra!”.</Gun_SST5_CP.description>
+  <Gun_AKIARA_CP.label>Arasaka Kiara</Gun_AKIARA_CP.label>
+  <Gun_AKIARA_CP.description>Fuzil de assalto 6 mm — um modelo impressionante com uma escopeta calibre 10 integrada de oito disparos.</Gun_AKIARA_CP.description>
+  <Gun_BACLAWS_CP.label>Budget Arms CLAWS</Gun_BACLAWS_CP.label>
+  <Gun_BACLAWS_CP.description>Fuzil de assalto 6 mm — a CLAWS é a versão de tiro único em polímero do sistema de armas H&amp;K CAWS. Embora o sistema original tenha sido projetado para aceitar vários tipos de munição, a CLAWS só usa cartuchos de 6 mm. A arma emperra com frequência e tem fama de explodir ao disparar em modo automático.</Gun_BACLAWS_CP.description>
+  <Gun_MM12CC_CP.label>Militech M-12CC</Gun_MM12CC_CP.label>
+  <Gun_MM12CC_CP.description>Fuzil de assalto 6 mm — rifle militar com carregador helicoidal superior de 60 cartuchos.</Gun_MM12CC_CP.description>
+  <Gun_MMKIV_CP.label>Militech MK IV</Gun_MMKIV_CP.label>
+  <Gun_MMKIV_CP.description>Fuzil de assalto 6,5 mm — rifle militar com carregador helicoidal superior de 60 cartuchos.</Gun_MMKIV_CP.description>
+  <Gun_MDRAG_CP.label>Militech Dragon</Gun_MDRAG_CP.label>
+  <Gun_MDRAG_CP.description>Fuzil de assalto 6,5 mm — rifle militar com carregador helicoidal superior de 60 cartuchos.</Gun_MDRAG_CP.description>
+  <Gun_SHRO113_CP.label>Sternmeyer HRO-113</Gun_SHRO113_CP.label>
+  <Gun_SHRO113_CP.description>Fuzil de assalto 6,5 mm — um fuzil de assalto simples, mas eficaz, da Sternmeyer.</Gun_SHRO113_CP.description>
+  <Gun_ASA456_CP.label>Arasaka SA-456</Gun_ASA456_CP.label>
+  <Gun_ASA456_CP.description>Fuzil de assalto 7 mm — o modelo mais recente da Arasaka. O carregador tipo tambor de 60 cartuchos quase o transforma em uma arma leve de assalto de esquadrão, mas o peso, o tamanho e a versatilidade ainda o mantêm na categoria de fuzil de assalto.</Gun_ASA456_CP.description>
+  <Gun_BAAR25_CP.label>Budget Arms AR-25</Gun_BAAR25_CP.label>
+  <Gun_BAAR25_CP.description>Fuzil de assalto 7 mm — sem inspiração e barato, mas pelo menos não vai explodir na sua cara (esperamos).</Gun_BAAR25_CP.description>
+  <Gun_ASA460_CP.label>Arasaka SA-460</Gun_ASA460_CP.label>
+  <Gun_ASA460_CP.description>Fuzil de assalto 7,62 mm — o irmão mais velho da SA-456, calibrado para 7,62 mm. É um pouco mais preciso graças ao cano mais longo.</Gun_ASA460_CP.description>
+  <Gun_DLBLT24_CP.label>Dai Lung BLT-24</Gun_DLBLT24_CP.label>
+  <Gun_DLBLT24_CP.description>Fuzil de assalto 7,62 mm — alguém deveria dar uma bronca séria na Dai Lung: suas armas são perigosas demais tanto para quem as usa quanto para o alvo. Este fuzil é um ótimo exemplo. A filosofia das gangues de rua parece ser “quanto maior a arma, melhor”, e esta vende como água. Dizem que também é amplamente distribuída entre rebeldes da Orla.</Gun_DLBLT24_CP.description>
+  <Gun_FABR328_CP.label>Federated Arms BR-328</Gun_FABR328_CP.label>
+  <Gun_FABR328_CP.description>Fuzil de assalto 7,62 mm — um modelo razoável da Federated Arms, embora deixe a desejar em precisão. Vem com coronha retrátil padrão.</Gun_FABR328_CP.description>
+  <Gun_MM56AR_CP.label>Militech M-56AR</Gun_MM56AR_CP.label>
+  <Gun_MM56AR_CP.description>Fuzil de assalto 7,62 mm — na verdade, é uma versão inferior à M-52AR, que usa munição mais curta, porém mais potente. Ainda assim, esta arma é mais precisa e a munição de 7,62 mm é muito mais comum. Também é um pouco mais barata, o que a torna mais adequada para combate urbano.</Gun_MM56AR_CP.description>
+  <Gun_AAR_CP.label>fuzil de reconhecimento avançado Arasaka</Gun_AAR_CP.label>
+  <Gun_AAR_CP.description>Fuzil de assalto 10 mm — o Advanced Recon é a resposta mais recente da Arasaka ao problema dos crimes cibernéticos.</Gun_AAR_CP.description>
+  <Gun_MM52AR_CP.label>Militech M-52AR</Gun_MM52AR_CP.label>
+  <Gun_MM52AR_CP.description>Fuzil de assalto 10 mm — uma arma de assalto feita para ambientes urbanos. Possui contador digital de munição e coronha retrátil (agora também disponível com coronha fixa para melhorar a aparência e o conforto). Tem a maior capacidade de munição e o maior calibre de sua classe.</Gun_MM52AR_CP.description>
+  <Gun_AX61_CP.label>Arasaka X-61</Gun_AX61_CP.label>
+  <Gun_AX61_CP.description>Canhão eletromagnético — a Arasaka criou um canhão eletromagnético verdadeiramente portátil, com tamanho e peso semelhantes aos de um fuzil de assalto grande. Usa projéteis de níquel-cádmio de 15 mm.</Gun_AX61_CP.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <AdrenalBooster_CP.label>estimulador adrenal</AdrenalBooster_CP.label>
+  <AdrenalBooster_CP.description>Uma glândula artificial que libera hormônios adrenais sob comando.</AdrenalBooster_CP.description>
+  <ToxinBinders_CP.label>aglutinadores de toxinas</ToxinBinders_CP.label>
+  <ToxinBinders_CP.description>Nanoides projetados para se ligar a toxinas e venenos no organismo.</ToxinBinders_CP.description>
+  <EnhancedAntibodies_CP.label>anticorpos aprimorados</EnhancedAntibodies_CP.label>
+  <EnhancedAntibodies_CP.description>Anticorpos personalizados capazes de combater os vírus mais poderosos.</EnhancedAntibodies_CP.description>
+  <Nanosurgeons_CP.label>nanocirurgiões</Nanosurgeons_CP.label>
+  <Nanosurgeons_CP.description>Máquinas microscópicas adaptadas para reparos cirúrgicos. Algumas vedam vasos sanguíneos danificados; outras reparam tecidos, cartilagens e ossos com microsuturas poliméricas. Isso efetivamente dobra a velocidade de cura.</Nanosurgeons_CP.description>
+</LanguageData>

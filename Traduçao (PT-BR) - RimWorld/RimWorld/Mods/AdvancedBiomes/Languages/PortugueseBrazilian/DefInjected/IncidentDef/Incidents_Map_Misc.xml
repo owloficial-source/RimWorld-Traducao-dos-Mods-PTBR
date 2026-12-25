@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Good -->
+  <VolcanoVolcanicEruption.label>erupção vulcânica</VolcanoVolcanicEruption.label>
+  <VolcanoVolcanicEruption.letterText>Um vulcão próximo entrou em erupção e começou a lançar cinzas na atmosfera.\n\nA cinza na atmosfera ocultará o sol. As temperaturas cairão e as plantas sofrerão pela falta de luz solar. Pode passar em poucos dias ou durar algumas semanas.</VolcanoVolcanicEruption.letterText>
+  <VolcanoVolcanicEruption.letterLabel>erupção vulcânica</VolcanoVolcanicEruption.letterLabel>
+  <PoisonSpores.label>esporos venenosos</PoisonSpores.label>
+  <PoisonSpores.letterText>A flora venenosa libera uma nuvem de esporos tóxicos por toda esta região.\n\nQualquer pessoa ou criatura que não esteja sob um telhado ficará lentamente envenenada quando os esporos se espalharem pela atmosfera.\n\nO evento durará de alguns dias até mais de uma estação.</PoisonSpores.letterText>
+  <PoisonSpores.letterLabel>Esporos tóxicos</PoisonSpores.letterLabel>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Shell_40mm_HighExplosive.label>Clipe de projéteis HE de 40 mm</Shell_40mm_HighExplosive.label>
+  <Shell_40mm_HighExplosive.description>Um projétil carregado com explosivos. Explode quando danificado.</Shell_40mm_HighExplosive.description>
+  <Shell_40mm_Incendiary.label>Clipe de projéteis incendiários de 40 mm</Shell_40mm_Incendiary.label>
+  <Shell_40mm_Incendiary.description>Um projétil de 40 mm carregado com substâncias incendiárias. Explode quando danificado.</Shell_40mm_Incendiary.description>
+  <Shell_20mm_HighExplosive.label>Carregador HE de 20 mm</Shell_20mm_HighExplosive.label>
+  <Shell_20mm_HighExplosive.description>Um carregador de projéteis de 20 mm carregado com explosivos. Contém munição suficiente para vários disparos em rajada. Explode quando danificado.</Shell_20mm_HighExplosive.description>
+  <Shell_20mm_ArmorPiercing.label>Carregador perfurante de 20 mm</Shell_20mm_ArmorPiercing.label>
+  <Shell_20mm_ArmorPiercing.description>Um carregador de projéteis perfurantes de 20 mm. Contém munição suficiente para vários disparos em rajada. Explode quando danificado.</Shell_20mm_ArmorPiercing.description>
+</LanguageData>

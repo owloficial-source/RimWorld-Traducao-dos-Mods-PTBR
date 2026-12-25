@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<VVE_GarageCabinet.label>armário de garagem</VVE_GarageCabinet.label>
+	<VVE_GarageCabinet.description>Um armário prático que contém diversas ferramentas extras de tamanhos e funções variados. Aumenta a velocidade de trabalho quando colocado perto de uma bancada de garagem. Cada bancada pode usar até dois armários.</VVE_GarageCabinet.description>
+	<VVE_RefuelingPump.label>bomba de reabastecimento</VVE_RefuelingPump.label>
+	<VVE_RefuelingPump.description>Uma bomba de reabastecimento que abastece automaticamente veículos movidos a químico quando estão sobre o ponto de interação. Precisa ser abastecida com combustível químico.</VVE_RefuelingPump.description>
+	<VVE_GarageBench.label>bancada de garagem</VVE_GarageBench.label>
+	<VVE_GarageBench.description>Uma estação de trabalho especializada na montagem de peças de veículos. Carros enferrujados e blocos de motor podem ser recuperados para aproveitar suas partes funcionais restantes.</VVE_GarageBench.description>
+	<VVE_TankTrap.label>bloqueio antitanque</VVE_TankTrap.label>
+	<VVE_TankTrap.description>Uma fortificação defensiva usada para deter veículos. Oferece pouca cobertura e pode ser atravessada a pé, mas veículos não conseguem passar por ela.</VVE_TankTrap.description>
+
+	<VVE_EngineBlock.label>bloco do motor</VVE_EngineBlock.label>
+	<VVE_EngineBlock.description>É a peça que faz um veículo entrar em movimento; nenhum veículo pode ser montado sem ela. Veículos muito grandes ou pesados podem precisar de mais de um.</VVE_EngineBlock.description>
+	<VVE_CarAlternator.label>alternador</VVE_CarAlternator.label>
+	<VVE_CarAlternator.description>O alternador é uma peça essencial do motor de qualquer veículo com sistemas elétricos. Sistemas muito simples podem dispensar recursos complexos, enquanto veículos maiores podem precisar de mais de um.</VVE_CarAlternator.description>
+	<VVE_CarExhaust.label>escapamento</VVE_CarExhaust.label>
+	<VVE_CarExhaust.description>Uma série de tubos, catalisadores e conexões que conduz os gases do motor para longe da cabine. Motores submetidos a grande esforço precisam de escapamentos maiores ou adicionais.</VVE_CarExhaust.description>
+	<VVE_CarSuspension.label>suspensão</VVE_CarSuspension.label>
+	<VVE_CarSuspension.description>Um conjunto de transmissões, molas e amortecedores que redireciona ou reduz as forças transmitidas pelas rodas. Quanto maior a massa e a capacidade de carga, mais suspensões são necessárias.</VVE_CarSuspension.description>
+	<VVE_CarWheel.label>roda</VVE_CarWheel.label>
+	<VVE_CarWheel.description>Uma das tecnologias mais antigas desenvolvidas pela humanidade. A roda recebe a potência do motor e a transforma em movimento. Como precisa mover o veículo e suportar seu peso, veículos maiores podem precisar de várias ou dezenas de rodas.</VVE_CarWheel.description>
+	<VVE_CarBattery.label>bateria de veículo</VVE_CarBattery.label>
+	<VVE_CarBattery.description>Uma bateria recarregável isolada com fiação que alimenta várias funções eletrônicas. Protege os sistemas contra surtos elétricos, e várias baterias podem complementar ou substituir o motor de um veículo.</VVE_CarBattery.description>
+	<VVE_CarFuelTank.label>tanque de combustível</VVE_CarFuelTank.label>
+	<VVE_CarFuelTank.description>Sistema cuidadosamente fabricado para armazenar e injetar combustível. Ideal para veículos que precisam de maior autonomia ou consumo elevado sem aumentar o risco de vazamentos ou danos ao motor.</VVE_CarFuelTank.description>
+	<VVE_CarTransmission.label>transmissão</VVE_CarTransmission.label>
+	<VVE_CarTransmission.description>Um sistema de transmissão automática dedicado, usinado em materiais resistentes e duráveis. É necessário em veículos que exigem torque imenso ou velocidades rotacionais excessivas.</VVE_CarTransmission.description>
+	<VVE_CarRadiator.label>radiador</VVE_CarRadiator.label>
+	<VVE_CarRadiator.description>Uma série de tubos, ventiladores, bombas e o próprio radiador, pronta para ser instalada em veículos sujeitos a cargas pesadas. Quanto mais o motor precisar trabalhar, mais radiadores serão necessários para mantê-lo frio.</VVE_CarRadiator.description>
+	<VVE_CarWiring.label>fiação</VVE_CarWiring.label>
+	<VVE_CarWiring.description>Fiação reforçada e usinada para melhorar a condução elétrica. Normalmente necessária em veículos que possuem muitos sistemas eletrônicos sincronizados ou sensíveis.</VVE_CarWiring.description>
+	<Bullet_Roadkill_MainTurret.label>projétil explosivo</Bullet_Roadkill_MainTurret.label>
+	<Rocket_Scytheman_MainTurret.label>foguete enxame</Rocket_Scytheman_MainTurret.label>
+	<Bullet_Bulldog_MainTurret.label>projétil explosivo</Bullet_Bulldog_MainTurret.label>
+</LanguageData>

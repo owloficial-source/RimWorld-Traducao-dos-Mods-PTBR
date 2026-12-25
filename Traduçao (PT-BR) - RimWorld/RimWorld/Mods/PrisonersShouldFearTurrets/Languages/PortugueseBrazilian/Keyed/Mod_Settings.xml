@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PSFT.forprisoners.label>Aplicar aos prisioneiros</PSFT.forprisoners.label>
+  <PSFT.forslaves.label>Aplicar aos escravos</PSFT.forslaves.label>
+  <PSFT.foraggro.label>As torretas também devem atacar prisioneiros/escravos em qualquer estado mental agressivo</PSFT.foraggro.label>
+  <PSFT.applyterror.label>As torretas causam terror nos escravos</PSFT.applyterror.label>
+  <PSFT.applyterror.description>Quando os escravos veem uma torreta ativa, eles terão pensamentos de terror, fazendo a supressão durar mais tempo</PSFT.applyterror.description>
+  <PSFT.nothing.label>Você deve selecionar pelo menos uma opção, pois do contrário o mod não fará nada</PSFT.nothing.label>
+  <PSFT.logging.label>Ativar registro detalhado</PSFT.logging.label>
+  <PSFT.logging.tooltip>Mostra registros detalhados para ajudar a encontrar erros</PSFT.logging.tooltip>
+  <PSFT.version.label>Versão instalada do mod: {0}</PSFT.version.label>
+</LanguageData>

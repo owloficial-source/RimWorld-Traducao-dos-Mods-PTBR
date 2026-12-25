@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CP_MGHelmet.label>capacete MetalGear™</CP_MGHelmet.label>
+  <CP_MGHelmet.description>Capacete de placas laminadas de epóxi, projetado para o conjunto de armadura MetalGear™.</CP_MGHelmet.description>
+  <CP_MM88_Helmet.label>capacete de combate Militech M88</CP_MM88_Helmet.label>
+  <CP_MM88_Helmet.description>O M-88 é um capacete de infantaria totalmente fechado, atualmente distribuído a unidades de operações especiais e de guarda. O microfone e os fones de comunicação são integrados, assim como um pequeno conjunto de câmeras frontais que fornece imagens para sistemas de visão noturna e pode transmiti-las a um receptor na retaguarda. A viseira funciona como um visor de informações conectado a um módulo no cinto, que aceita dados em chip, como mapas.</CP_MM88_Helmet.description>
+  <CP_MM88A2_Helmet.label>capacete de combate Militech M88A2</CP_MM88A2_Helmet.label>
+  <CP_MM88A2_Helmet.description>O M-88A2 é um modelo aprimorado de capacete de combate, com maior capacidade de proteção e análise que o M-88. Possui viseira e respirador integrados e oferece proteção completa contra agentes inaláveis. O microfone e os fones de comunicação também são integrados, assim como um pequeno conjunto de câmeras frontais que fornece imagens para sistemas de visão noturna e pode transmiti-las a um receptor na retaguarda. A viseira funciona como um visor de informações conectado a um módulo no cinto, que aceita dados em chip, como mapas.</CP_MM88A2_Helmet.description>
+  <CP_Arasaka_Helmet.label>capacete de combate Arasaka</CP_Arasaka_Helmet.label>
+  <CP_Arasaka_Helmet.description>Capacete de combate padrão da Arasaka.</CP_Arasaka_Helmet.description>
+  <CP_Smart_Helmet.label>capacete inteligente</CP_Smart_Helmet.label>
+  <CP_Smart_Helmet.description>O capacete inteligente oferece alguma proteção e usa conexões de interface inteligente para auxiliar na mira.</CP_Smart_Helmet.description>
+  <CP_Medic_Helmet.label>capacete paramédico TTI</CP_Medic_Helmet.label>
+  <CP_Medic_Helmet.description>Usados por equipes paramédicas, estes capacetes oferecem proteção, visor antiofuscante e rádio bidirecional.</CP_Medic_Helmet.description>
+  <CP_Esporma_Helmet.label>capacete ambiental Esporma</CP_Esporma_Helmet.label>
+  <CP_Esporma_Helmet.description>O capacete ambiental Esporma é indispensável em situações com gases venenosos, armas biológicas ou materiais corrosivos. Inclui um capuz com viseira e suprimento interno de oxigênio.</CP_Esporma_Helmet.description>
+  <Apparel_KevlarHelmet.label>capacete de Kevlar</Apparel_KevlarHelmet.label>
+  <Apparel_KevlarHelmet.description>um leve capacete de combate.</Apparel_KevlarHelmet.description>
+  <Apparel_Beret.label>boina</Apparel_Beret.label>
+  <Apparel_Beret.description>Um chapéu macio, redondo e de copa achatada, geralmente feito de lã tricotada à mão, algodão de crochê, feltro de lã ou fibra acrílica.</Apparel_Beret.description>
+  <Apparel_Cap.label>boné</Apparel_Cap.label>
+  <Apparel_Cap.description>Um boné é um tipo de cobertura para a cabeça. Tem copa ajustada e não possui aba ou conta apenas com uma pala. Costuma ser projetado para aquecer e, quando tem pala, proteger os olhos do sol. Há modelos de vários formatos e tamanhos.</Apparel_Cap.description>
+  <Apparel_Balaclava_CP.label>balaclava</Apparel_Balaclava_CP.label>
+  <Apparel_Balaclava_CP.description>Uma balaclava, também conhecida como capacete-balaclava ou máscara de esqui, é uma cobertura de tecido para a cabeça que deixa apenas parte do rosto exposta.</Apparel_Balaclava_CP.description>
+  <Apparel_BalaclavaS_CP.label>balaclava Sternmeyer</Apparel_BalaclavaS_CP.label>
+</LanguageData>

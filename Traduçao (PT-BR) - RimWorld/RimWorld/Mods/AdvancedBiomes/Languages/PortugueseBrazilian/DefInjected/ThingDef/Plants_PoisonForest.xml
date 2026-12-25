@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PoisonPlantTallGrass.label>Capim Alto</PoisonPlantTallGrass.label>
+  <PoisonPlantTallGrass.description>Capim alto selvagem. Retarda qualquer pessoa que se mova sobre ele.</PoisonPlantTallGrass.description>
+
+  <PoisonPlantTreeTeak.label>Teca Venenosa</PoisonPlantTreeTeak.label>
+  <PoisonPlantTreeTeak.description>Uma árvore de madeira excepcionalmente resistente que cresce em climas quentes. Por ser tão durável e resistente à água, a madeira de teca era utilizada na construção das quilhas de antigos navios à vela.</PoisonPlantTreeTeak.description>
+
+  <PoisonPlantTreeCecropia.label>Embaúba Venenosa</PoisonPlantTreeCecropia.label>
+  <PoisonPlantTreeCecropia.description>Uma das árvores mais comuns das florestas tropicais. A embaúba cresce muito rapidamente, mas fornece pouca madeira aproveitável.</PoisonPlantTreeCecropia.description>
+
+  <PoisonPlantRaspberry.label>Framboeseira Venenosa</PoisonPlantRaspberry.label>
+  <PoisonPlantRaspberry.description>Uma planta silvestre arbustiva que produz frutos deliciosos. As frutas podem ser cozidas, mas também são boas para comer cruas.</PoisonPlantRaspberry.description>
+
+  <PoisonPlantBush.label>Arbusto Venenoso</PoisonPlantBush.label>
+  <PoisonPlantBush.description>Um pequeno arbusto. Geralmente não fala.</PoisonPlantBush.description>
+
+  <PoisonPlantDandelion.label>Dentes-de-leão Venenosos</PoisonPlantDandelion.label>
+  <PoisonPlantDandelion.description>Uma pequena flor amarela que cresce em grandes grupos. Embora seja frequentemente considerada uma erva daninha, a florada dos dentes-de-leão é bastante bonita.</PoisonPlantDandelion.description>
+
+  <PoisonMushroom.label>Cogumelo Selvagem Venenoso</PoisonMushroom.label>
+  <PoisonMushroom.description>Um cogumelo selvagem comum. Tem aparência carnuda e comestível.</PoisonMushroom.description>
+
+  <PoisonAlocasia.label>Alocásia Venenosa</PoisonAlocasia.label>
+  <PoisonAlocasia.description>Uma planta tropical. Suas folhas extremamente largas são uma característica bastante conhecida das florestas tropicais.</PoisonAlocasia.description>
+
+  <PoisonBrambles.label>Arbustos Espinhosos Venenosos</PoisonBrambles.label>
+  <PoisonBrambles.description>Uma planta tropical. Suas folhas extremamente largas são uma característica bastante conhecida das florestas tropicais.</PoisonBrambles.description>
+
+  <PoisonRafflesia.label>Ráflésia Venenosa</PoisonRafflesia.label>
+  <PoisonRafflesia.description>Uma planta tropical. Suas folhas extremamente largas são uma característica bastante conhecida das florestas tropicais.</PoisonRafflesia.description>
+
+  <PoisonShrub.label>Arbusto Venenoso</PoisonShrub.label>
+  <PoisonShrub.description>Um pequeno arbusto. Geralmente não fala.</PoisonShrub.description>
+
+  <PoisonTreeCypress.label>Cipreste Venenoso</PoisonTreeCypress.label>
+  <PoisonTreeCypress.description>Uma das árvores mais comuns das florestas tropicais. O cipreste cresce muito rapidamente, mas fornece pouca madeira aproveitável.</PoisonTreeCypress.description>
+
+  <PoisonTreePalm.label>Palmeira Venenosa</PoisonTreePalm.label>
+  <PoisonTreePalm.description>Uma árvore tropical com um tronco alto e sem galhos, coroado por um conjunto de folhas muito largas. Infelizmente, essa variedade não produz cocos comestíveis.</PoisonTreePalm.description>
+
+  <PoisonTreeWillow.label>Salgueiro-chorão Venenoso</PoisonTreeWillow.label>
+  <PoisonTreeWillow.description>Uma das árvores de sombra que crescem mais rapidamente. Os salgueiros oferecem uma bela copa frondosa, mas fornecem pouca madeira aproveitável.</PoisonTreeWillow.description>
+</LanguageData>

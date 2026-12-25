@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<MiscTraining_CombatTraining.labelShort>treinamento</MiscTraining_CombatTraining.labelShort>
+	<MiscTraining_CombatTraining.pawnLabel>Treinador de combate</MiscTraining_CombatTraining.pawnLabel>
+	<MiscTraining_CombatTraining.gerundLabel>treinamento de combate</MiscTraining_CombatTraining.gerundLabel>
+	<MiscTraining_CombatTraining.description>Treine para lutar. Pode ser artes marciais ou tiro. O tipo de treinamento depende da arma usada e dos alvos disponíveis.</MiscTraining_CombatTraining.description>
+	<MiscTraining_CombatTraining.verb>treinamento de combate</MiscTraining_CombatTraining.verb>
+</LanguageData>

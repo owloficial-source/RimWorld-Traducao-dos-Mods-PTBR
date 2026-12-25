@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<ChainFence.label>cerca de tela</ChainFence.label>
+<ChainFence.description>Uma cerca de aço resistente feita com fios de aço entrelaçados.</ChainFence.description>
+  <ChainFence_Blueprint.label>cerca de tela (projeto)</ChainFence_Blueprint.label>
+  <ChainFence_Frame.label>cerca de tela (em construção)</ChainFence_Frame.label>
+  <ChainFence_Frame.description>Uma cerca de aço resistente feita com fios de aço entrelaçados.</ChainFence_Frame.description>
+<ChainFenceGate.label>portão de cerca de tela</ChainFenceGate.label>
+<ChainFenceGate.description>Um portão de cerca de aço resistente feito com fios de aço entrelaçados.</ChainFenceGate.description>
+  <ChainFenceGate_Blueprint.label>portão de cerca de tela (projeto)</ChainFenceGate_Blueprint.label>
+  <ChainFenceGate_Frame.label>portão de cerca de tela (em construção)</ChainFenceGate_Frame.label>
+  <ChainFenceGate_Frame.description>Um portão de cerca de aço resistente feito com fios de aço entrelaçados.</ChainFenceGate_Frame.description>
+  <ChainFenceGateB.label>portão de cerca de tela</ChainFenceGateB.label>
+  <ChainFenceGateB.description>Um portão de cerca de aço resistente feito com fios de aço entrelaçados.</ChainFenceGateB.description>
+  <ChainFenceGateB_Blueprint.label>portão de cerca de tela (projeto)</ChainFenceGateB_Blueprint.label>
+  <ChainFenceGateB_Frame.label>portão de cerca de tela (em construção)</ChainFenceGateB_Frame.label>
+  <ChainFenceGateB_Frame.description>Um portão de cerca de aço resistente feito com fios de aço entrelaçados.</ChainFenceGateB_Frame.description>
+<SecurityBarrier.label>barreira de segurança</SecurityBarrier.label>
+<SecurityBarrier.description>Uma barreira de segurança à altura da cintura, feita para fornecer proteção emergencial em situações de combate.</SecurityBarrier.description>
+  <SecurityBarrier_Blueprint.label>barreira de segurança (projeto)</SecurityBarrier_Blueprint.label>
+  <SecurityBarrier_Frame.label>barreira de segurança (em construção)</SecurityBarrier_Frame.label>
+  <SecurityBarrier_Frame.description>Uma barreira de segurança à altura da cintura, feita para fornecer proteção emergencial em situações de combate.</SecurityBarrier_Frame.description>
+<TechFence.label>cerca de alta segurança</TechFence.label>
+<TechFence.description>Uma cerca metálica alta, coroada com arame farpado.</TechFence.description>
+  <TechFence_Blueprint.label>cerca de alta segurança (projeto)</TechFence_Blueprint.label>
+  <TechFence_Frame.label>cerca de alta segurança (em construção)</TechFence_Frame.label>
+  <TechFence_Frame.description>Uma cerca metálica alta, coroada com arame farpado.</TechFence_Frame.description>
+<TechFenceGate.label>portão de alta segurança</TechFenceGate.label>
+<TechFenceGate.description>Um portão alto de metal para segurança.</TechFenceGate.description>
+  <TechFenceGate_Blueprint.label>portão de alta segurança (projeto)</TechFenceGate_Blueprint.label>
+  <TechFenceGate_Frame.label>portão de alta segurança (em construção)</TechFenceGate_Frame.label>
+  <TechFenceGate_Frame.description>Um portão alto de metal para segurança.</TechFenceGate_Frame.description>
+  <TechFenceGateB.label>portão de alta segurança</TechFenceGateB.label>
+  <TechFenceGateB.description>Um portão alto de metal para segurança.</TechFenceGateB.description>
+  <TechFenceGateB_Blueprint.label>portão de alta segurança (projeto)</TechFenceGateB_Blueprint.label>
+  <TechFenceGateB_Frame.label>portão de alta segurança (em construção)</TechFenceGateB_Frame.label>
+  <TechFenceGateB_Frame.description>Um portão alto de metal para segurança.</TechFenceGateB_Frame.description>
+<WoodFence.label>cerca</WoodFence.label>
+<WoodFence.description>Uma cerca de madeira simples e tradicional.</WoodFence.description>
+  <WoodFence_Blueprint.label>cerca (projeto)</WoodFence_Blueprint.label>
+  <WoodFence_Frame.label>cerca (em construção)</WoodFence_Frame.label>
+  <WoodFence_Frame.description>Uma cerca de madeira simples e tradicional.</WoodFence_Frame.description>
+<WoodFenceGate.label>portão de cerca</WoodFenceGate.label>
+<WoodFenceGate.description>Um portão feito de vigas de madeira.</WoodFenceGate.description>
+  <WoodFenceGate_Blueprint.label>portão de cerca (projeto)</WoodFenceGate_Blueprint.label>
+  <WoodFenceGate_Frame.label>portão de cerca (em construção)</WoodFenceGate_Frame.label>
+  <WoodFenceGate_Frame.description>Um portão feito de vigas de madeira.</WoodFenceGate_Frame.description>
+  <WoodFenceGateB.label>portão de cerca</WoodFenceGateB.label>
+  <WoodFenceGateB.description>Um portão feito de vigas de madeira.</WoodFenceGateB.description>
+  <WoodFenceGateB_Blueprint.label>portão de cerca (projeto)</WoodFenceGateB_Blueprint.label>
+  <WoodFenceGateB_Frame.label>portão de cerca (em construção)</WoodFenceGateB_Frame.label>
+  <WoodFenceGateB_Frame.description>Um portão feito de vigas de madeira.</WoodFenceGateB_Frame.description>
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CyP.Durability>Armas têm confiabilidade</CyP.Durability>
+  <CyP.Durability.Tooltip>As armas podem emperrar durante o combate, dependendo da durabilidade e da confiabilidade.</CyP.Durability.Tooltip>
+  <CyP.ModVersion>Versão do mod instalada: {0}</CyP.ModVersion>
+  <CyP.Unreliable>Esta arma é pouco confiável em combate e pode emperrar facilmente.</CyP.Unreliable>
+  <CyP.Standard>Esta arma é confiável em combate, mas pode emperrar ocasionalmente.</CyP.Standard>
+  <CyP.VeryReliable>Esta arma é muito confiável em combate e raramente emperra.</CyP.VeryReliable>
+  <CyP.ExtremelyReliable>Esta arma é extremamente confiável em combate e praticamente não emperra.</CyP.ExtremelyReliable>
+</LanguageData>

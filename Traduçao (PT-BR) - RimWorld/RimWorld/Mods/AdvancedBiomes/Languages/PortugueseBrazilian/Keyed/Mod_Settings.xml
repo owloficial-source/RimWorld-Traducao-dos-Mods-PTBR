@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AdB.CurrentModVersion.label>Versão instalada do mod: {0}</AdB.CurrentModVersion.label>
+  <AdB.Probability.label>Aumenta ou diminui a probabilidade durante a geração do mundo. 100% é o valor padrão.</AdB.Probability.label>
+  <AdB.PoisonForest.label>Floresta Tóxica: {0}</AdB.PoisonForest.label>
+  <AdB.Savanna.label>Savana: {0}</AdB.Savanna.label>
+  <AdB.Volcano.label>Vulcão: {0}</AdB.Volcano.label>
+  <AdB.Wasteland.label>Terra Devastada: {0}</AdB.Wasteland.label>
+  <AdB.Wetland.label>Pântano: {0}</AdB.Wetland.label>
+  <AdB.VolcanoVariety.label>Ativar variedade de vulcões</AdB.VolcanoVariety.label>
+  <AdB.VolcanoVariety.tooltip>Permite que terrenos com vulcões sejam gerados em colinas pequenas e grandes, além dos terrenos montanhosos e intransponíveis normais. Também permite que terrenos com vulcões sejam gerados em elevações superiores a 750.</AdB.VolcanoVariety.tooltip>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Spores.label>esporos tóxicos</Spores.label>
+  <Spores.description>A flora venenosa libera uma nuvem de esporos tóxicos por toda esta região. Qualquer pessoa ou criatura que não esteja sob um telhado ficará lentamente doente à medida que os esporos se espalham pela atmosfera.</Spores.description>
+  <Spores.endMessage>Os esporos tóxicos mais perigosos já se dispersaram.</Spores.endMessage>
+</LanguageData>

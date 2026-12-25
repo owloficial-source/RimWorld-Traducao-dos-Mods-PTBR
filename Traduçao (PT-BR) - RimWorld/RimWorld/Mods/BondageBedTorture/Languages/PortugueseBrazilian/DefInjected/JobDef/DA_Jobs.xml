@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <SR_Job_BondageBed.reportString>prendendo alguém à cama de contenção.</SR_Job_BondageBed.reportString>
+  <SR_Job_BondageChains.reportString>prendendo alguém com correntes.</SR_Job_BondageChains.reportString>
+  <SR_Job_ReleaseBed.reportString>soltando alguém da cama de contenção.</SR_Job_ReleaseBed.reportString>
+  <SR_Job_ReleaseChains.reportString>removendo correntes.</SR_Job_ReleaseChains.reportString>
+  <SR_Job_ElectricChair.reportString>usando a cadeira elétrica.</SR_Job_ElectricChair.reportString>
+  <SR_Job_Torture.reportString>usando instrumento de contenção.</SR_Job_Torture.reportString>
+  <SR_Job_AEUS.reportString>usando o item.</SR_Job_AEUS.reportString>
+</LanguageData>

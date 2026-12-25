@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FF_InstallJumpPackSpine.label>instalar coluna com mochila a jato</FF_InstallJumpPackSpine.label>
+  <FF_InstallJumpPackSpine.description>Instalar uma coluna com mochila a jato.</FF_InstallJumpPackSpine.description>
+  <FF_InstallJumpPackSpine.jobString>Instalando coluna com mochila a jato.</FF_InstallJumpPackSpine.jobString>
+
+  <FF_InstallMinigunArm.label>instalar braço com metralhadora</FF_InstallMinigunArm.label>
+  <FF_InstallMinigunArm.description>Instalar um braço com metralhadora.</FF_InstallMinigunArm.description>
+  <FF_InstallMinigunArm.jobString>Instalando braço com metralhadora.</FF_InstallMinigunArm.jobString>
+
+  <FF_InstallSwarmWristImplant.label>instalar pássaros assobiantes</FF_InstallSwarmWristImplant.label>
+  <FF_InstallSwarmWristImplant.description>Instalar pássaros assobiantes.</FF_InstallSwarmWristImplant.description>
+  <FF_InstallSwarmWristImplant.jobString>Instalando pássaros assobiantes.</FF_InstallSwarmWristImplant.jobString>
+  <FF_RemoveSwarmWristImplant.label>remover pássaros assobiantes</FF_RemoveSwarmWristImplant.label>
+  <FF_RemoveSwarmWristImplant.description>Remover pássaros assobiantes.</FF_RemoveSwarmWristImplant.description>
+  <FF_RemoveSwarmWristImplant.jobString>Removendo pássaros assobiantes.</FF_RemoveSwarmWristImplant.jobString>
+  <FF_InstallSwarmWrist.label>instalar pulso enxame (legado)</FF_InstallSwarmWrist.label>
+  <FF_InstallSwarmWrist.description>Instalar um pulso enxame.</FF_InstallSwarmWrist.description>
+  <FF_InstallSwarmWrist.jobString>Instalando pulso enxame.</FF_InstallSwarmWrist.jobString>
+
+  <FF_InstallEMPWristImplant.label>instalar disruptor eletromagnético</FF_InstallEMPWristImplant.label>
+  <FF_InstallEMPWristImplant.description>Instalar disruptor eletromagnético.</FF_InstallEMPWristImplant.description>
+  <FF_InstallEMPWristImplant.jobString>Instalando disruptor eletromagnético.</FF_InstallEMPWristImplant.jobString>
+  <FF_RemoveEMPWristImplant.label>remover disruptor eletromagnético</FF_RemoveEMPWristImplant.label>
+  <FF_RemoveEMPWristImplant.description>Remover disruptor eletromagnético.</FF_RemoveEMPWristImplant.description>
+  <FF_RemoveEMPWristImplant.jobString>Removendo disruptor eletromagnético.</FF_RemoveEMPWristImplant.jobString>
+
+  <FF_InstallFlamerWristImplant.label>instalar lança-chamas de pulso</FF_InstallFlamerWristImplant.label>
+  <FF_InstallFlamerWristImplant.description>Instalar um lança-chamas de pulso.</FF_InstallFlamerWristImplant.description>
+  <FF_InstallFlamerWristImplant.jobString>Instalando lança-chamas de pulso.</FF_InstallFlamerWristImplant.jobString>
+  <FF_RemoveFlamerWristImplant.label>remover lança-chamas de pulso</FF_RemoveFlamerWristImplant.label>
+  <FF_RemoveFlamerWristImplant.description>Remover lança-chamas de pulso.</FF_RemoveFlamerWristImplant.description>
+  <FF_RemoveFlamerWristImplant.jobString>Removendo lança-chamas de pulso.</FF_RemoveFlamerWristImplant.jobString>
+  <FF_InstallFlamerWrist.label>instalar pulso lança-chamas (legado)</FF_InstallFlamerWrist.label>
+  <FF_InstallFlamerWrist.description>Instalar um pulso lança-chamas.</FF_InstallFlamerWrist.description>
+  <FF_InstallFlamerWrist.jobString>Instalando pulso lança-chamas.</FF_InstallFlamerWrist.jobString>
+
+  <FF_InstallLaserWrist.label>instalar pulso laser (legado)</FF_InstallLaserWrist.label>
+  <FF_InstallLaserWrist.description>Instalar um pulso laser.</FF_InstallLaserWrist.description>
+  <FF_InstallLaserWrist.jobString>Instalando pulso laser.</FF_InstallLaserWrist.jobString>
+
+  <FF_InstallTeslaWrist.label>instalar pulso tesla (legado)</FF_InstallTeslaWrist.label>
+  <FF_InstallTeslaWrist.description>Instalar um pulso tesla.</FF_InstallTeslaWrist.description>
+  <FF_InstallTeslaWrist.jobString>Instalando pulso tesla.</FF_InstallTeslaWrist.jobString>
+
+  <FF_InstallTearGasArmImplant.label>instalar lançador de gás lacrimogêneo</FF_InstallTearGasArmImplant.label>
+  <FF_InstallTearGasArmImplant.description>Instalar um lançador de gás lacrimogêneo.</FF_InstallTearGasArmImplant.description>
+  <FF_InstallTearGasArmImplant.jobString>Instalando lançador de gás lacrimogêneo.</FF_InstallTearGasArmImplant.jobString>
+  <FF_RemoveTearGasArmImplant.label>remover lançador de gás lacrimogêneo</FF_RemoveTearGasArmImplant.label>
+  <FF_RemoveTearGasArmImplant.description>Remover lançador de gás lacrimogêneo.</FF_RemoveTearGasArmImplant.description>
+  <FF_RemoveTearGasArmImplant.jobString>Removendo lançador de gás lacrimogêneo.</FF_RemoveTearGasArmImplant.jobString>
+  <FF_InstallTearGasArm.label>instalar braço de gás lacrimogêneo (legado)</FF_InstallTearGasArm.label>
+  <FF_InstallTearGasArm.description>Instalar um braço de gás lacrimogêneo.</FF_InstallTearGasArm.description>
+  <FF_InstallTearGasArm.jobString>Instalando braço de gás lacrimogêneo.</FF_InstallTearGasArm.jobString>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BiofuelRefinery.label>refinaria</BiofuelRefinery.label>
+  <BiofuelRefinery.description>Uma refinaria química que processa matéria biológica, como madeira e plantas, para produzir combustível químico e fibras de Kevlar.</BiofuelRefinery.description>
+  <TableMachining.label>mesa de usinagem</TableMachining.label>
+  <TableMachining.description>Uma estação de trabalho para montar e desmontar maquinário, como armas ou cadáveres de mecanoides, além de fabricar Kevlar.</TableMachining.description>
+</LanguageData>

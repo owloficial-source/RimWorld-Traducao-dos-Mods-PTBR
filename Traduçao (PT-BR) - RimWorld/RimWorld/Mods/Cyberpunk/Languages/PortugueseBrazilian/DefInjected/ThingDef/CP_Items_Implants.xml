@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Speedware.label>acelerador neural</Speedware.label>
+  <Speedware.description>Ativado quando desejado, elimina boa parte da necessidade de adaptar toda a vida a um tempo de reação sobre-humano.</Speedware.description>
+  <SubdermalArmor_CP.label>blindagem subdérmica</SubdermalArmor_CP.label>
+  <SubdermalArmor_CP.description>Uma malha balística de plasteel implantada sob a pele.</SubdermalArmor_CP.description>
+  <SkinWeave_CP.label>trama dérmica</SkinWeave_CP.label>
+  <SkinWeave_CP.description>Este aprimoramento usa nanoides para entrelaçar um denso fio de plasteel nas três camadas superiores da pele. O resultado equivale a uma armadura corporal leve.</SkinWeave_CP.description>
+  <Thermaskin_CP.label>pele térmica</Thermaskin_CP.label>
+  <Thermaskin_CP.description>Cansado de sentir frio, mas não quer perder o estilo? A Thermaskin é como usar uma parka isolante sob a pele. Uma camada de material protetor e isolante é entrelaçada sob a pele por meio de nanotecnologia.</Thermaskin_CP.description>
+  <Scratchers_CP.label>garras retráteis</Scratchers_CP.label>
+  <Scratchers_CP.description>Unhas de metal ou plasteel implantadas. O fio extremamente afiado torna estas garras tão letais quanto lâminas de barbear. As Scratchers cortam na diagonal, exigindo que o usuário golpeie de lado em vez de rasgar para baixo. A maioria das pessoas pinta as garras, tornando-as indistinguíveis de unhas comuns. Não são consideradas implantes cibernéticos letais e podem ser compradas em qualquer clínica local.</Scratchers_CP.description>
+  <Rippers_CP.label>garras de combate</Rippers_CP.label>
+  <Rippers_CP.description>Uma versão mais longa e pesada das Scratchers. As duas articulações superiores de cada dedo são substituídas por uma bainha de plasteel que abriga garras de carbo-vidro de 7,5 cm.</Rippers_CP.description>
+  <Wolvers_CP.label>garras de pulso</Wolvers_CP.label>
+  <Wolvers_CP.description>As Wolvers são as lâminas implantadas mais longas e letais, posicionadas ao longo das costas da mão. Quando a mão se fecha em punho, lâminas finas e triangulares se estendem e travam no lugar, permanecendo expostas por cerca de 30 cm até a mão ser relaxada.</Wolvers_CP.description>
+  <BigKnucks_CP.label>socos reforçados</BigKnucks_CP.label>
+  <BigKnucks_CP.description>Ossos dos dedos reforçados, que dão ao punho o impacto de uma soqueira de latão.</BigKnucks_CP.description>
+  <GraftedMuscle_CP.label>músculo enxertado</GraftedMuscle_CP.label>
+  <GraftedMuscle_CP.description>Músculo cultivado em tanque para ser enxertado sobre os músculos existentes.</GraftedMuscle_CP.description>
+  <Faceplate_CP.label>placa facial</Faceplate_CP.label>
+  <Faceplate_CP.description>A placa facial padrão cobre todo o rosto e tem aberturas para comer, respirar e enxergar. O plasteel blindado é entrelaçado com excelentes fibras musculares de miomar e é relativamente flexível. Conexões nervosas faciais permitem mudanças limitadas de expressão. Esta modificação não precisa ser feia: muitas pessoas acham seus contornos prateados bastante atraentes.</Faceplate_CP.description>
+  <Cowlplate_CP.label>placa craniana</Cowlplate_CP.label>
+  <Cowlplate_CP.description>Uma placa corporal que cobre o crânio. Ela é presa ao couro cabeludo por miniparafusos e lembra as ridículas calotas cranianas de histórias ruins de ficção científica ou fantasia.</Cowlplate_CP.description>
+  <Torsoplate_CP.label>placa torácica</Torsoplate_CP.label>
+  <Torsoplate_CP.description>A placa torácica cobre todo o tronco, da parte superior à inferior, tanto na frente quanto nas costas. Juntas de expansão nas laterais, na virilha e na cintura permitem movimentos livres.</Torsoplate_CP.description>
+  <Optishield_CP.label>optivisor blindado</Optishield_CP.label>
+  <Optishield_CP.description>Este visor espelhado e à prova de balas é integrado a compartimentos na testa e no arco orbital sobre o olho. A lente espelhada envolve a órbita ocular para protegê-la.</Optishield_CP.description>
+  <CyberLiver_CP.label>fígado cibernético T-Maxx</CyberLiver_CP.label>
+  <CyberLiver_CP.description>Divirta-se por mais tempo com o fígado cibernético T-Maxx. Unidades de filtragem Micropore, equipadas com o novo processo de difusão eletroquímica T-Maxx, filtram o álcool e a maioria dos venenos e drogas cardiovasculares.</CyberLiver_CP.description>
+  <CyberLiver2_CP.label>fígado cibernético T-Maxx II</CyberLiver2_CP.label>
+  <CyberLiver2_CP.description>O fígado cibernético T-Maxx II aprimora a versão anterior com um prático sistema de desvio de fluidos, que o torna ainda mais eficaz.</CyberLiver2_CP.description>
+  <CyberHeart_CP.label>coração Pacesetter Sport</CyberHeart_CP.label>
+  <CyberHeart_CP.description>Este coração com turbobomba de ação rápida é para quem tem bom preparo físico. Ele aumenta consideravelmente a circulação e, com isso, o desempenho físico.</CyberHeart_CP.description>
+  <CyberHeart2_CP.label>coração Pacesetter 2000</CyberHeart2_CP.label>
+  <CyberHeart2_CP.description>O Pacesetter 2000 é o ápice dos órgãos artificiais de alto desempenho. A sobrecarga deste coração sofisticado dá um impulso ao corpo quando necessário.</CyberHeart2_CP.description>
+  <CyberLung_CP.label>pulmão aprimorado</CyberLung_CP.label>
+  <CyberLung_CP.description>Este pulmão é cyber-aprimorado com filtros sintéticos e turbocompressores de oxigênio.</CyberLung_CP.description>
+  <CyberLung2_CP.label>aprimorado pulmão série 2</CyberLung2_CP.label>
+  <CyberLung2_CP.description>O ELS-2 vai além do pulmão aprimorado original: substitui todo o sistema respiratório por uma arquitetura aprimorada de sintéticos e plasteel.</CyberLung2_CP.description>
+</LanguageData>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+
+
+
+	<VGE_StatsReport_Over40>mais de 40oC</VGE_StatsReport_Over40>	
+	<VGE_StatsReport_Below0>abaixo de 0oC</VGE_StatsReport_Below0>
+	<VGE_StatsReport_Armoured>blindados</VGE_StatsReport_Armoured>
+	<VGE_StatsReport_NoSunlight>sem luz solar</VGE_StatsReport_NoSunlight>
+	<VGE_StatsReport_Water>na água</VGE_StatsReport_Water>
+	<VGE_StatsReport_NotWater>em terras secas</VGE_StatsReport_NotWater>
+	<VGE_StatsReport_Outside>exterior</VGE_StatsReport_Outside>
+	<VGE_StatsReport_Inside>interior</VGE_StatsReport_Inside>
+	<VGE_StatsReport_InLight>acima de 50% iluminado</VGE_StatsReport_InLight>
+	<VGE_StatsReport_InDarkness>abaixo de 50% iluminado</VGE_StatsReport_InDarkness>
+	<VGE_StatsReport_InPain>dor</VGE_StatsReport_InPain>
+	<VGE_StatsReport_InPollution>em terreno poluído</VGE_StatsReport_InPollution>
+	<VGE_StatsReport_ColonyMap>no mapa das colónias</VGE_StatsReport_ColonyMap>
+	<VGE_StatsReport_OutsideColonyMap>mapa da colónia exterior</VGE_StatsReport_OutsideColonyMap>
+	<VGE_StatsReport_AnyLightSensitivity>sensibilidade à luz</VGE_StatsReport_AnyLightSensitivity>
+	<VGE_StatsReport_InVacuum>no vácuo</VGE_StatsReport_InVacuum>
+	<VGE_StatsReport_InSpace>no Espaço</VGE_StatsReport_InSpace>
+	<VGE_StatsReport_InPlanet>no planeta</VGE_StatsReport_InPlanet>
+	
+	<VGE_EggPregnancy>Os ovos da {0} foram fertilizados! O processo de colocação de ovos continuará até que um ovo fértil seja colocado.</VGE_EggPregnancy>
+	<VGE_EggPregnancyLabel> {0}   fertilizado!</VGE_EggPregnancyLabel>
+	
+	<VGE_EggLaid>A {0} pôs um ovo! Mantenha-o quente e protegido.</VGE_EggLaid>
+	<VGE_EggLaidLabel>{0} pôs um ovo!</VGE_EggLaidLabel>
+	
+	<VGE_EggHatched> {0}   chocou de um ovo!</VGE_EggHatched>
+	<VGE_EggHatchedLabel>{0} chocou!</VGE_EggHatchedLabel>
+	
+	<VGE_Male_Egg>Os machos não põem ovos.</VGE_Male_Egg>
+	
+	<VGE_PregnancyFactor>Gene do fator de gravidez:   {0}   velocidade de gestação</VGE_PregnancyFactor>
+
+	<VGE_ForGenderOnly>Apenas o gene {0}.</VGE_ForGenderOnly>
+</LanguageData>

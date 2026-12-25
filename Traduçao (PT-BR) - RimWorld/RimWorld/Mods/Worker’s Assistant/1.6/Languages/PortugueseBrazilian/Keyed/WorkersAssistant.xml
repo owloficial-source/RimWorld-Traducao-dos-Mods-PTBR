@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WA_ToggleLabel>Permitir assistência</WA_ToggleLabel>
+  <WA_ToggleDescription>Permite que outros peões capazes de realizar este trabalho, incluindo mecanoides, auxiliem o trabalhador que usa esta bancada. Os assistentes ocupam células livres próximas e usam suas próprias estatísticas de velocidade de trabalho. O trabalhador original determina a qualidade base; os assistentes que estiverem trabalhando quando o produto ou a construção for concluído podem melhorar a qualidade em um nível, de acordo com sua habilidade e com a configuração de qualidade. Desativado por padrão.</WA_ToggleDescription>
+  <WA_EnabledInspect>Assistência ativada (até {0})</WA_EnabledInspect>
+  <WA_MaxAssistants>Máximo de assistentes por bancada ou construção: {0}</WA_MaxAssistants>
+  <WA_Contribution>Contribuição de cada assistente: {0} da própria velocidade de trabalho</WA_Contribution>
+  <WA_QualityContribution>Contribuição dos assistentes para a qualidade: {0}</WA_QualityContribution>
+  <WA_QualityTooltip>Chance de melhorar o resultado do trabalhador principal em um nível de qualidade com um assistente de habilidade 20. Apenas assistentes que estiverem trabalhando quando o produto ou a construção for concluído contam. Habilidades menores reduzem a contribuição proporcionalmente; vários assistentes se combinam com retornos decrescentes. Com 100%, um assistente de habilidade 20 garante um nível extra, até lendário. Com 0%, o bônus é desativado.</WA_QualityTooltip>
+  <WA_WorkLabel>auxiliar na produção</WA_WorkLabel>
+  <WA_WorkVerb>auxiliar na produção</WA_WorkVerb>
+  <WA_WorkGerund>auxiliando na produção em</WA_WorkGerund>
+  <WA_ConstructionToggleDescription>Permite que peões próximos, incluindo mecanoides capazes, auxiliem o construtor principal depois que todos os materiais forem entregues. Os assistentes precisam atender aos requisitos de construção. Esta configuração é preservada quando o projeto vira uma estrutura. Os mesmos limites de assistentes e configurações de velocidade e qualidade são aplicados. Desativado por padrão.</WA_ConstructionToggleDescription>
+</LanguageData>

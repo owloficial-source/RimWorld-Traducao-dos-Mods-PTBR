@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<VVE_DoBillsGarageBench.label>fabricar coisas na bancada de garagem</VVE_DoBillsGarageBench.label>
+	<VVE_OpenGarages.label>abrir garagens</VVE_OpenGarages.label>
+	<VVE_CloseGarages.label>fechar garagens</VVE_CloseGarages.label>
+	<VVE_RestoreWreck.label>restaurar destroços de veículos</VVE_RestoreWreck.label>
+</LanguageData>

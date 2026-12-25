@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CRC.ModVersion>Versão instalada do mod: {0}</CRC.ModVersion>
+  <CRC.SettingPointsPerColonist>Pontos de ameaça base por colono</CRC.SettingPointsPerColonist>
+  <CRC.SettingPercentBuildingWealth>Porcentagem da riqueza das construções utilizada</CRC.SettingPercentBuildingWealth>
+  <CRC.SettingPercentArmour>Porcentagem do valor utilizada para armaduras</CRC.SettingPercentArmour>
+  <CRC.SettingPercentIndustrialWeapons>Porcentagem do valor utilizada para armas industriais ou superiores</CRC.SettingPercentIndustrialWeapons>
+  <CRC.SettingPercentPreIndustrialWeapons>Porcentagem do valor utilizada para armas pré-industriais</CRC.SettingPercentPreIndustrialWeapons>
+  <CRC.SettingPercentReleaseableAnimalPower>Porcentagem da força dos animais de combate a ser utilizada</CRC.SettingPercentReleaseableAnimalPower>
+  <CRC.SettingPercentColonyMechsPower>Porcentagem da força dos mecanoides da colônia a ser utilizada</CRC.SettingPercentColonyMechsPower>
+  <CRC.SettingDebugLogging>Mostrar saída de depuração no registro</CRC.SettingDebugLogging>
+  <CRC.SettingPreIndustrialArmor>Usar a porcentagem de armas pré-industriais também para armaduras pré-industriais</CRC.SettingPreIndustrialArmor>
+  <CRC.SettingFair>Justo</CRC.SettingFair>
+  <CRC.SettingThisIsFine>Está tudo bem</CRC.SettingThisIsFine>
+  <CRC.SettingFeelsBadMan>Que situação</CRC.SettingFeelsBadMan>
+  <CRC.SettingPainTrain>Trem da dor</CRC.SettingPainTrain>
+</LanguageData>

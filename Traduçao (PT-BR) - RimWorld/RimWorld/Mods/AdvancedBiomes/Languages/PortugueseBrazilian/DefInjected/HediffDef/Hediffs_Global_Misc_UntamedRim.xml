@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PoisonBuildup.label>acúmulo de veneno</PoisonBuildup.label>
+  <PoisonBuildup.stages.0.label>inicial-oculto</PoisonBuildup.stages.0.label>
+  <PoisonBuildup.stages.1.label>inicial</PoisonBuildup.stages.1.label>
+  <PoisonBuildup.stages.2.label>leve</PoisonBuildup.stages.2.label>
+  <PoisonBuildup.stages.3.label>moderado</PoisonBuildup.stages.3.label>
+  <PoisonBuildup.stages.4.label>grave</PoisonBuildup.stages.4.label>
+  <PoisonBuildup.stages.5.label>extremo</PoisonBuildup.stages.5.label>
+  <PoisonBuildup.description>acúmulo de veneno</PoisonBuildup.description>
+  <PoisonBuildup.stages.initialhidden.label>inicial-oculto</PoisonBuildup.stages.initialhidden.label>
+  <PoisonBuildup.stages.initial.label>initial</PoisonBuildup.stages.initial.label>
+  <PoisonBuildup.stages.minor.label>leve</PoisonBuildup.stages.minor.label>
+  <PoisonBuildup.stages.moderate.label>moderado</PoisonBuildup.stages.moderate.label>
+  <PoisonBuildup.stages.serious.label>grave</PoisonBuildup.stages.serious.label>
+  <PoisonBuildup.stages.extreme.label>extremo</PoisonBuildup.stages.extreme.label>
+</LanguageData>
