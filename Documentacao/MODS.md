@@ -1,4 +1,4 @@
-# Catálogo de traduções — RimWorld PT-BR 🇧🇷
+# Catálogo de traduções dos Mods — RimWorld PT-🇧🇷
 
 Este catálogo apresenta os mods contemplados pelo projeto de tradução para português brasileiro.
 

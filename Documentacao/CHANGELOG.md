@@ -1,5 +1,5 @@
 # Histórico de atualizações
-## RimWorld Tradução PT-BR
+## RimWorld Tradução dos Mods PT-BR
 
 Este documento registra as alterações, correções e melhorias realizadas no projeto.
 

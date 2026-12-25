@@ -1,4 +1,4 @@
-# RimWorld — Tradução PT-BR 🇧🇷
+# RimWorld — Tradução dos Mods PT-BR 🇧🇷
 
 Projeto comunitário dedicado à tradução de mods de **RimWorld** para português brasileiro.
 
@@ -79,7 +79,7 @@ O objetivo é manter as traduções cada vez mais completas, consistentes e natu
 
 ---
 
-**Projeto:** RimWorld Tradução PT-BR  
+**Projeto:** RimWorld Tradução dos Mods PT-BR  
 **Idioma:** Português Brasileiro  
 **Plataforma:** RimWorld  
 **Responsável:** owloficial-source
