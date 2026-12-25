@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<JobDef>
+  <BetterReload.reportString>recarregando TargetA.</BetterReload.reportString>
+  <ReloadFromInventory.reportString>recarregando TargetA.</ReloadFromInventory.reportString>
+  <Unload.reportString>descarregando TargetA.</Unload.reportString>
+</JobDef>

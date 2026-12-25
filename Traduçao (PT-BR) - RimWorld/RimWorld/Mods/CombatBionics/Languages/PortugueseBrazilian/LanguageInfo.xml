@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageInfo>
+  <friendlyNameNative>Português brasileiro</friendlyNameNative>
+  <friendlyNameEnglish>Brazilian Portuguese</friendlyNameEnglish>
+  <canBeTiny>false</canBeTiny>
+  <credits>
+    <li Class="CreditRecord_Role">
+      <roleKey>Credit_Translator</roleKey>
+      <creditee>Combat Bionics Portuguese Translation</creditee>
+    </li>
+  </credits>
+</LanguageInfo>

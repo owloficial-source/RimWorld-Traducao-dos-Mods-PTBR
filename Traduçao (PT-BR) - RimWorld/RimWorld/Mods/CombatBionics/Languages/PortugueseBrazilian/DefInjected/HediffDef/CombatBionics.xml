@@ -1,43 +1,73 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <FF_JumpPackSpine.label>coluna com mochila a jato</FF_JumpPackSpine.label>
-  <FF_JumpPackSpine.labelNoun>uma coluna com mochila a jato</FF_JumpPackSpine.labelNoun>
-  <FF_JumpPackSpine.description>Uma coluna com mochila a jato instalada.</FF_JumpPackSpine.description>
-
-  <FF_MinigunArm.label>braço com metralhadora</FF_MinigunArm.label>
-  <FF_MinigunArm.labelNoun>um braço com metralhadora</FF_MinigunArm.labelNoun>
-  <FF_MinigunArm.description>Um braço com metralhadora instalado.</FF_MinigunArm.description>
-
-  <FF_SwarmWristImplant.label>pássaros assobiantes</FF_SwarmWristImplant.label>
-  <FF_SwarmWristImplant.labelNoun>um implante de pássaros assobiantes</FF_SwarmWristImplant.labelNoun>
-  <FF_SwarmWristImplant.description>Um implante de pássaros assobiantes instalado.</FF_SwarmWristImplant.description>
-  <FF_SwarmWrist.label>pulso enxame (legado)</FF_SwarmWrist.label>
-  <FF_SwarmWrist.labelNoun>um pulso enxame</FF_SwarmWrist.labelNoun>
-  <FF_SwarmWrist.description>Um pulso enxame instalado.</FF_SwarmWrist.description>
-
-  <FF_EMPWristImplant.label>interrupção eletromagnética</FF_EMPWristImplant.label>
-  <FF_EMPWristImplant.labelNoun>um disruptor eletromagnético</FF_EMPWristImplant.labelNoun>
-  <FF_EMPWristImplant.description>Um disruptor eletromagnético instalado.</FF_EMPWristImplant.description>
-
-  <FF_FlamerWristImplant.label>lança-chamas de pulso</FF_FlamerWristImplant.label>
-  <FF_FlamerWristImplant.labelNoun>um lança-chamas de pulso</FF_FlamerWristImplant.labelNoun>
-  <FF_FlamerWristImplant.description>Um lança-chamas de pulso instalado.</FF_FlamerWristImplant.description>
+<?xml version='1.0' encoding='utf-8'?>
+<HediffDef>
+  <FF_EMPWristImplant.comps.0.verbProps.0.label>distrutor de PEM</FF_EMPWristImplant.comps.0.verbProps.0.label>
+  <FF_EMPWristImplant.comps.0.verbs.0.label>distrutor de PEM</FF_EMPWristImplant.comps.0.verbs.0.label>
+  <FF_EMPWristImplant.description>Um distrutor de PEM instalado.</FF_EMPWristImplant.description>
+  <FF_EMPWristImplant.label>distrutor de PEM</FF_EMPWristImplant.label>
+  <FF_EMPWristImplant.labelNoun>um distrutor de PEM</FF_EMPWristImplant.labelNoun>
+  <FF_FlamerWrist.comps.0.tools.0.label>punho</FF_FlamerWrist.comps.0.tools.0.label>
+  <FF_FlamerWrist.comps.0.verbProps.0.label>lança-chamas de pulso</FF_FlamerWrist.comps.0.verbProps.0.label>
+  <FF_FlamerWrist.comps.0.verbProps.0.visualLabel>lança-chamas de pulso</FF_FlamerWrist.comps.0.verbProps.0.visualLabel>
+  <FF_FlamerWrist.comps.0.verbs.0.label>pulso lança-chamas</FF_FlamerWrist.comps.0.verbs.0.label>
+  <FF_FlamerWrist.description>Um pulso lança-chamas instalado.</FF_FlamerWrist.description>
   <FF_FlamerWrist.label>pulso lança-chamas (legado)</FF_FlamerWrist.label>
   <FF_FlamerWrist.labelNoun>um pulso lança-chamas</FF_FlamerWrist.labelNoun>
-  <FF_FlamerWrist.description>Um pulso lança-chamas instalado.</FF_FlamerWrist.description>
-
+  <FF_FlamerWristImplant.comps.0.tools.0.label>lança-chamas de pulso</FF_FlamerWristImplant.comps.0.tools.0.label>
+  <FF_FlamerWristImplant.comps.0.verbProps.0.label>lança-chamas de pulso</FF_FlamerWristImplant.comps.0.verbProps.0.label>
+  <FF_FlamerWristImplant.comps.0.verbProps.0.visualLabel>lança-chamas de pulso</FF_FlamerWristImplant.comps.0.verbProps.0.visualLabel>
+  <FF_FlamerWristImplant.comps.0.verbs.0.label>lança-chamas de pulso</FF_FlamerWristImplant.comps.0.verbs.0.label>
+  <FF_FlamerWristImplant.description>Um lança-chamas de pulso instalado.</FF_FlamerWristImplant.description>
+  <FF_FlamerWristImplant.label>lança-chamas de pulso</FF_FlamerWristImplant.label>
+  <FF_FlamerWristImplant.labelNoun>um lança-chamas de pulso</FF_FlamerWristImplant.labelNoun>
+  <FF_JumpPackSpine.comps.0.verbProps.0.label>saltar</FF_JumpPackSpine.comps.0.verbProps.0.label>
+  <FF_JumpPackSpine.comps.0.verbProps.0.visualLabel>coluna com mochila a jato</FF_JumpPackSpine.comps.0.verbProps.0.visualLabel>
+  <FF_JumpPackSpine.comps.0.verbs.0.label>saltar</FF_JumpPackSpine.comps.0.verbs.0.label>
+  <FF_JumpPackSpine.description>Uma coluna com mochila a jato instalada.</FF_JumpPackSpine.description>
+  <FF_JumpPackSpine.label>coluna com mochila a jato</FF_JumpPackSpine.label>
+  <FF_JumpPackSpine.labelNoun>uma coluna com mochila a jato</FF_JumpPackSpine.labelNoun>
+  <FF_LaserWrist.comps.0.tools.0.label>punho</FF_LaserWrist.comps.0.tools.0.label>
+  <FF_LaserWrist.comps.0.verbProps.0.label>pulso laser</FF_LaserWrist.comps.0.verbProps.0.label>
+  <FF_LaserWrist.comps.0.verbs.0.label>pulso laser</FF_LaserWrist.comps.0.verbs.0.label>
+  <FF_LaserWrist.description>Um pulso laser instalado.</FF_LaserWrist.description>
   <FF_LaserWrist.label>pulso laser (legado)</FF_LaserWrist.label>
   <FF_LaserWrist.labelNoun>um pulso laser</FF_LaserWrist.labelNoun>
-  <FF_LaserWrist.description>Um pulso laser instalado.</FF_LaserWrist.description>
-
-  <FF_TeslaWrist.label>pulso tesla (legado)</FF_TeslaWrist.label>
-  <FF_TeslaWrist.labelNoun>um pulso tesla</FF_TeslaWrist.labelNoun>
-  <FF_TeslaWrist.description>Um pulso tesla instalado.</FF_TeslaWrist.description>
-
-  <FF_TearGasArmImplant.label>lançador de gás lacrimogêneo</FF_TearGasArmImplant.label>
-  <FF_TearGasArmImplant.labelNoun>um lançador de gás lacrimogêneo</FF_TearGasArmImplant.labelNoun>
-  <FF_TearGasArmImplant.description>Um lançador de gás lacrimogêneo instalado.</FF_TearGasArmImplant.description>
+  <FF_MinigunArm.comps.0.tools.0.label>punho</FF_MinigunArm.comps.0.tools.0.label>
+  <FF_MinigunArm.comps.0.verbProps.0.label>braço de minigun</FF_MinigunArm.comps.0.verbProps.0.label>
+  <FF_MinigunArm.comps.0.verbProps.0.visualLabel>braço de minigun</FF_MinigunArm.comps.0.verbProps.0.visualLabel>
+  <FF_MinigunArm.comps.0.verbs.0.label>braço de minigun</FF_MinigunArm.comps.0.verbs.0.label>
+  <FF_MinigunArm.description>Um braço de minigun instalado.</FF_MinigunArm.description>
+  <FF_MinigunArm.label>braço de minigun</FF_MinigunArm.label>
+  <FF_MinigunArm.labelNoun>um braço de minigun</FF_MinigunArm.labelNoun>
+  <FF_SwarmWrist.comps.0.tools.0.label>punho</FF_SwarmWrist.comps.0.tools.0.label>
+  <FF_SwarmWrist.comps.0.verbProps.0.label>pássaros sibilantes</FF_SwarmWrist.comps.0.verbProps.0.label>
+  <FF_SwarmWrist.comps.0.verbs.0.label>pássaros sibilantes</FF_SwarmWrist.comps.0.verbs.0.label>
+  <FF_SwarmWrist.comps.1.tools.0.label>punho</FF_SwarmWrist.comps.1.tools.0.label>
+  <FF_SwarmWrist.comps.1.verbProps.0.label>pulso enxame</FF_SwarmWrist.comps.1.verbProps.0.label>
+  <FF_SwarmWrist.description>Um pulso enxame instalado.</FF_SwarmWrist.description>
+  <FF_SwarmWrist.label>pulso enxame</FF_SwarmWrist.label>
+  <FF_SwarmWrist.labelNoun>um pulso enxame</FF_SwarmWrist.labelNoun>
+  <FF_SwarmWristImplant.comps.0.verbProps.0.label>pássaros sibilantes</FF_SwarmWristImplant.comps.0.verbProps.0.label>
+  <FF_SwarmWristImplant.comps.0.verbProps.0.visualLabel>pássaros sibilantes</FF_SwarmWristImplant.comps.0.verbProps.0.visualLabel>
+  <FF_SwarmWristImplant.comps.0.verbs.0.label>pássaros sibilantes</FF_SwarmWristImplant.comps.0.verbs.0.label>
+  <FF_SwarmWristImplant.description>Pássaros sibilantes instalados.</FF_SwarmWristImplant.description>
+  <FF_SwarmWristImplant.label>pássaros sibilantes</FF_SwarmWristImplant.label>
+  <FF_SwarmWristImplant.labelNoun>um pássaros sibilantes</FF_SwarmWristImplant.labelNoun>
+  <FF_TearGasArm.comps.0.tools.0.label>punho</FF_TearGasArm.comps.0.tools.0.label>
+  <FF_TearGasArm.comps.0.verbProps.0.label>braço de gás lacrimogêneo</FF_TearGasArm.comps.0.verbProps.0.label>
+  <FF_TearGasArm.comps.0.verbs.0.label>braço de gás lacrimogêneo</FF_TearGasArm.comps.0.verbs.0.label>
+  <FF_TearGasArm.description>Um braço de gás lacrimogêneo instalado.</FF_TearGasArm.description>
   <FF_TearGasArm.label>braço de gás lacrimogêneo (legado)</FF_TearGasArm.label>
   <FF_TearGasArm.labelNoun>um braço de gás lacrimogêneo</FF_TearGasArm.labelNoun>
-  <FF_TearGasArm.description>Um braço de gás lacrimogêneo instalado.</FF_TearGasArm.description>
-</LanguageData>
+  <FF_TearGasArmImplant.comps.0.verbProps.0.label>braço de gás lacrimogêneo</FF_TearGasArmImplant.comps.0.verbProps.0.label>
+  <FF_TearGasArmImplant.comps.0.verbProps.0.visualLabel>lançador de gás lacrimogêneo</FF_TearGasArmImplant.comps.0.verbProps.0.visualLabel>
+  <FF_TearGasArmImplant.comps.0.verbs.0.label>lançador de gás lacrimogêneo</FF_TearGasArmImplant.comps.0.verbs.0.label>
+  <FF_TearGasArmImplant.description>Um lançador de gás lacrimogêneo instalado.</FF_TearGasArmImplant.description>
+  <FF_TearGasArmImplant.label>lançador de gás lacrimogêneo</FF_TearGasArmImplant.label>
+  <FF_TearGasArmImplant.labelNoun>um lançador de gás lacrimogêneo</FF_TearGasArmImplant.labelNoun>
+  <FF_TeslaWrist.comps.0.tools.0.label>punho</FF_TeslaWrist.comps.0.tools.0.label>
+  <FF_TeslaWrist.comps.0.verbProps.0.label>pulso tesla</FF_TeslaWrist.comps.0.verbProps.0.label>
+  <FF_TeslaWrist.comps.0.verbs.0.label>pulso tesla</FF_TeslaWrist.comps.0.verbs.0.label>
+  <FF_TeslaWrist.description>Um pulso tesla instalado.</FF_TeslaWrist.description>
+  <FF_TeslaWrist.label>pulso tesla (legado)</FF_TeslaWrist.label>
+  <FF_TeslaWrist.labelNoun>um pulso tesla</FF_TeslaWrist.labelNoun>
+</HediffDef>

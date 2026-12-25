@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LanguageData>
-  <FF_SwarmMissile.label>míssil enxame</FF_SwarmMissile.label>
+<?xml version='1.0' encoding='utf-8'?>
+<DamageDef>
   <FF_SwarmMissile.deathMessage>{0} morreu em uma explosão.</FF_SwarmMissile.deathMessage>
-</LanguageData>
+  <FF_SwarmMissile.label>míssil enxame</FF_SwarmMissile.label>
+</DamageDef>
